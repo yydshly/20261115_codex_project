@@ -13,7 +13,7 @@ INK="#29483c"; MUTED="#5b7052"; BG="#f3f1e8"; PALE="#e3e9d9"; LINE="#b8c6aa"; AC
 # Existing attributed thumbnails are inputs; publication never redraws the guide.
 def esc(x):return html.escape(str(x),quote=True)
 def deep(t):
-    if t["id"]=="opus":return "opus.html"
+    if t["id"]=="opus":return "../details/opus/web/index.html"
     if t["id"]=="lemo":return "../../0010-lemo-opuscar-trial/episodes/wind-in-the-garden/review.html"
     if t["id"]=="effectcraft":return "../../0014-effectcraft-trial/README.md"
     if t["project"].startswith("0001"):
