@@ -1,0 +1,12 @@
+{
+  "name": "pixelfx-garden-trial",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node server.mjs",
+    "check": "node ../scripts/check.mjs && node ../scripts/check-world.mjs",
+    "build": "node ../scripts/build.mjs",
+    "render": "node ../scripts/render.mjs",
+    "render:world": "node ../scripts/render-world.mjs"
+  }
+}

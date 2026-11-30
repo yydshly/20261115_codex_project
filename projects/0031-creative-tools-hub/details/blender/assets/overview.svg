@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="820" viewBox="0 0 1500 820" role="img" aria-labelledby="title desc"><title id="title">AI、Blender MCP、Blender与素材的分工</title><desc id="desc">原创原理图：AI理解要求，通过MCP连接操作Blender；场景信息、图像和执行结果返回AI，素材另行提供。非实际运行截图。</desc><defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10" fill="#73875e"/></marker></defs><rect width="1500" height="820" fill="#f3f1e8"/><g font-family="Microsoft YaHei, sans-serif" fill="#304f40">
+<text x="65" y="67" font-size="21" fill="#7b876b" text-anchor="start">0023 / BLENDER MCP · MCP FOR BLENDER</text>
+<text x="62" y="143" font-size="50" fill="#304f40" text-anchor="start">三维场景的对话控制入口</text>
+<text x="65" y="203" font-size="25" fill="#6d8061" text-anchor="start">先理解分工，再判断它能帮助我们做哪一步。</text>
+<rect x="65" y="270" width="430" height="220" rx="5" fill="#faf9f1" stroke="#bac6ad"/>
+<text x="89" y="311" font-size="22" fill="#929b79" text-anchor="start">01</text>
+<text x="89" y="363" font-size="34" fill="#304f40" text-anchor="start">AI</text>
+<text x="89" y="412" font-size="22" fill="#63785a" text-anchor="start">理解意图，拆解步骤</text>
+<text x="89" y="449" font-size="22" fill="#63785a" text-anchor="start">写脚本，依据结果继续判断</text>
+<rect x="535" y="270" width="430" height="220" rx="5" fill="#faf9f1" stroke="#bac6ad"/>
+<text x="559" y="311" font-size="22" fill="#929b79" text-anchor="start">02</text>
+<text x="559" y="363" font-size="34" fill="#304f40" text-anchor="start">Blender MCP</text>
+<text x="559" y="412" font-size="22" fill="#63785a" text-anchor="start">传递查询与操作命令</text>
+<text x="559" y="449" font-size="22" fill="#63785a" text-anchor="start">返回场景信息、图像和结果</text>
+<rect x="1005" y="270" width="430" height="220" rx="5" fill="#faf9f1" stroke="#bac6ad"/>
+<text x="1029" y="311" font-size="22" fill="#929b79" text-anchor="start">03</text>
+<text x="1029" y="363" font-size="34" fill="#304f40" text-anchor="start">Blender</text>
+<text x="1029" y="412" font-size="22" fill="#63785a" text-anchor="start">操作几何、材质、灯光与相机</text>
+<text x="1029" y="449" font-size="22" fill="#63785a" text-anchor="start">保存三维工程并渲染画面</text>
+<path d="M500 380 L528 380" stroke="#73875e" stroke-width="2.5" marker-end="url(#arrow)"/>
+<path d="M970 380 L998 380" stroke="#73875e" stroke-width="2.5" marker-end="url(#arrow)"/>
+<path d="M1220 495 L1220 555 L280 555 L280 495" fill="none" stroke="#8c9d78" stroke-width="2.5" marker-end="url(#arrow)"/>
+<text x="750" y="541" font-size="23" fill="#6c805f" text-anchor="middle">查看结果 → 判断问题 → 定向修改</text>
+<rect x="65" y="602" width="1370" height="99" rx="4" fill="#e4ead9"/>
+<text x="90" y="643" font-size="25" fill="#304f40" text-anchor="start">素材输入：已有或生成的模型、纹理、环境光</text>
+<text x="90" y="679" font-size="21" fill="#6d8061" text-anchor="start">资源由对应素材库或生成服务提供，再进入Blender场景。</text>
+<text x="65" y="765" font-size="20" fill="#7d876c" text-anchor="start">本库原创原理图 · 非作者效果截图 · 固定源码 b6a2ce3 · 本轮尚未连接或执行Blender</text>
+</g></svg>

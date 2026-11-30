@@ -1,0 +1,76 @@
+{
+  "date": "2026-11-17",
+  "repository": "https://github.com/pbakaus/impeccable",
+  "author": "Paul Bakaus",
+  "commit": "d41d9860b0094dcb68030657da63461212835aaa",
+  "commitDate": "2026-11-16T00:41:50Z",
+  "packageVersion": "4.9.2",
+  "license": "Apache-2.0",
+  "read": [
+    "https://github.com/pbakaus/impeccable/blob/d41d9860b0094dcb68030657da63461212835aaa/README.md",
+    "https://github.com/pbakaus/impeccable/blob/d41d9860b0094dcb68030657da63461212835aaa/LICENSE",
+    "https://github.com/pbakaus/impeccable/blob/d41d9860b0094dcb68030657da63461212835aaa/NOTICE.md",
+    "https://github.com/pbakaus/impeccable/blob/d41d9860b0094dcb68030657da63461212835aaa/package.json",
+    "https://github.com/pbakaus/impeccable/blob/d41d9860b0094dcb68030657da63461212835aaa/skill/SKILL.src.md",
+    "https://github.com/pbakaus/impeccable/blob/d41d9860b0094dcb68030657da63461212835aaa/skill/reference/audit.md",
+    "https://github.com/pbakaus/impeccable/blob/d41d9860b0094dcb68030657da63461212835aaa/skill/reference/clarify.md",
+    "https://github.com/pbakaus/impeccable/blob/d41d9860b0094dcb68030657da63461212835aaa/skill/reference/distill.md"
+  ],
+  "officialDocs": [
+    "https://impeccable.style/",
+    "https://impeccable.style/cases/neo-mirai/",
+    "https://impeccable.style/docs/audit/",
+    "https://impeccable.style/docs/clarify/",
+    "https://impeccable.style/docs/context/"
+  ],
+  "media": [
+    {
+      "name": "Guesthouse without Impeccable",
+      "url": "https://raw.githubusercontent.com/pbakaus/impeccable/d41d9860b0094dcb68030657da63461212835aaa/docs/images/readme-without.webp",
+      "width": 1440,
+      "height": 1080,
+      "source": "https://github.com/pbakaus/impeccable/blob/d41d9860b0094dcb68030657da63461212835aaa/README.md"
+    },
+    {
+      "name": "Guesthouse with Impeccable",
+      "url": "https://raw.githubusercontent.com/pbakaus/impeccable/d41d9860b0094dcb68030657da63461212835aaa/docs/images/readme-with.webp",
+      "width": 1440,
+      "height": 891,
+      "source": "https://github.com/pbakaus/impeccable/blob/d41d9860b0094dcb68030657da63461212835aaa/README.md"
+    },
+    {
+      "name": "Neo Mirai implemented-page fold",
+      "url": "https://impeccable.style/assets/cases/neo-mirai/live-fold.webp",
+      "width": 1440,
+      "height": 1100,
+      "source": "https://impeccable.style/cases/neo-mirai/"
+    },
+    {
+      "name": "Neo Mirai full-page mockup",
+      "url": "https://impeccable.style/assets/openai_image_2_hifi.jpg",
+      "width": 864,
+      "height": 1821,
+      "source": "https://impeccable.style/cases/neo-mirai/",
+      "attribution": "Official case says the mockup and brand toolkit were generated with OpenAI GPT Image2."
+    }
+  ],
+  "claims": {
+    "authorStatement": "Guesthouse pair: same Fable5.1 model and same14-room Ligurian-coast guesthouse brief. Not independently rerun.",
+    "observation": "Different visual compositions in published static images. Neo Mirai live page opened and speaker-set2 control clicked; speaker view changed.",
+    "notAControlledTest": "Images differ in dimensions. Neo mockup covers whole page while live-fold screenshot covers opening sections.",
+    "promptScope": "Public try-it command quoted; complete original conversation and guesthouse prompts not obtained."
+  },
+  "comparison": {
+    "unslopRepository": "https://github.com/heydamir/unslop",
+    "unslopCommit": "620163eedb3529d9cd23a3994ed8d287d06f760d",
+    "status": "Organization and use-case comparison only, not a controlled quality ranking."
+  },
+  "existingLocalReference": "projects/0017-design-reference-atlas/web/data/analysis-036-068.json",
+  "implementationScope": "Original local explanatory page and unexecuted task. No installed skill or real audit.",
+  "mediaSavedToWorkspace": false,
+  "upstreamInstalled": false,
+  "hooksEnabled": false,
+  "liveEnabled": false,
+  "upstreamScriptsRun": false,
+  "sourceCaveat": "Pinned README describes a Live Apply local-agent fallback that disables approvals/sandbox. Not executed here; research is not authorization to run that path."
+}

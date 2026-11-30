@@ -1,0 +1,4 @@
+# Captured research and license snapshots retain their source EOF formatting.
+details/** whitespace=-blank-at-eof
+# A patch is evidence data; its context/addition whitespace is significant.
+details/**/*.diff -whitespace

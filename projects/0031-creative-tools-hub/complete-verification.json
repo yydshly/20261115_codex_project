@@ -1,0 +1,73 @@
+{
+  "date": "2026-11-30",
+  "scope": "Completeness repair of existing 15-library research, not new upstream model or skill execution.",
+  "remote_baseline": "6b6e198e7695f06ae736ca6e370441543ca58c95",
+  "source_libraries": 15,
+  "source_projects": 14,
+  "source_files": 228,
+  "reused_public_projects": [
+    "0001-animation-skills-atlas",
+    "0012-world-building-lab"
+  ],
+  "static_export_checks": {
+    "tools": 15,
+    "source_projects": 14,
+    "routes": 5,
+    "pages": 96,
+    "opus_cases": 3,
+    "captured_source_files": 228,
+    "references": 937,
+    "guide_sha256": "e41c8fdbdf549304220d70487aa102d532c85ca87bc9f52538c721a221ae7c7f",
+    "dimensions": [
+      3200,
+      10440
+    ],
+    "media_files": 13,
+    "total_bytes": 64775134,
+    "failures": []
+  },
+  "repository_tests": {
+    "run": 42,
+    "result": "pass",
+    "skipped": 1
+  },
+  "browser_checks": [
+    {
+      "name": "All 12 complete study pages",
+      "result": "loaded; desktop layout has no document overflow"
+    },
+    {
+      "name": "Opus",
+      "result": "Three originals switch authors, source URLs, goals and full prompts; remake expands with separate credit. LexnLin metadata readyState4, duration84.096."
+    },
+    {
+      "name": "Multi-case native controls",
+      "result": "Rea report tab, HyperFrames third case, ComfyUI video case, Unslop Meadow, Impeccable design tab, Anthropic blog and third mechanism switch."
+    },
+    {
+      "name": "GSAP",
+      "result": "Version3.15.1 loaded; actual timeline advanced to0.32s; pause and restrained mode work."
+    },
+    {
+      "name": "Lemo",
+      "result": "V1/V2 metadata24s; native synchronous play starts both. Real-time V2 canvas1280x720 loads without captured JS errors."
+    },
+    {
+      "name": "PixelFX",
+      "result": "World canvas loads; comparison renders three640x360 canvases and same-time control stops at4.0s."
+    },
+    {
+      "name": "EffectCraft",
+      "result": "Two native6s players both readyState4."
+    },
+    {
+      "name": "Mobile390x844",
+      "result": "Coverage and Opus document widths375px, no horizontal overflow; viewport reset."
+    }
+  ],
+  "boundaries": [
+    "External author media retains original remote URLs and fallback; not all remote movies were replayed in full this round.",
+    "Historical author observations, output measurements, and unexecuted drafts retain their original dates and limits.",
+    "Immutable source snapshots and explicit exclusions are documented in research-coverage.json."
+  ]
+}

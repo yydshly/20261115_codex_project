@@ -1,0 +1,145 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>HyperFrames · 先看效果，再理解价值</title><link rel="stylesheet" href="styles.css"></head><body><main>
+<nav><span>知源 · 工具研究</span><a href="https://github.com/heygen-com/hyperframes" target="_blank" rel="noopener noreferrer">HYPERFRAMES ↗</a></nav>
+<header><p class="eyebrow">0022 / 下一个库 · 从网页到视频</p><h1>先看他们怎样把内容变成一支片。</h1><p>三个官方样片，从人物讲解、数据图表到产品介绍。看过效果，再判断 HyperFrames 能接入我们哪一步，以及我们会怎样改写制作要求。</p></header>
+<div class="tabs" role="tablist" aria-label="选择官方样片"><button id="tab-0" role="tab" aria-selected="true" aria-controls="case-panel" data-case="0">01 · 人物与信息</button><button id="tab-1" role="tab" aria-selected="false" aria-controls="case-panel" tabindex="-1" data-case="1">02 · 数据变画面</button><button id="tab-2" role="tab" aria-selected="false" aria-controls="case-panel" tabindex="-1" data-case="2">03 · 短片与片头</button></div>
+<article id="case-panel" role="tabpanel" aria-labelledby="tab-0">
+<div class="heading"><div><h2 id="case-title"></h2><p id="author" class="author"></p></div><span class="badge">01 / 先看官方效果</span></div>
+<figure class="screen"><video id="sample-video" controls playsinline preload="metadata" aria-label="HyperFrames官方样片"></video><figcaption class="media-caption"><div><strong>HeyGen / HyperFrames 官方发布</strong><span> · 非我们的制作</span></div><a id="source-video" target="_blank" rel="noopener noreferrer">原视频 ↗</a></figcaption><p class="media-error" id="media-error" hidden>当前网络未能加载视频，可进入下方署名来源页观看。</p></figure>
+<button class="moment" id="play-sample" style="margin-top:14px">播放当前样片</button><div class="workflow" id="moments" role="group" aria-label="定位样片片段"></div>
+<p id="embed-note" class="boundary"></p><div class="under-video"><p id="effect"></p><a id="source-page" target="_blank" rel="noopener noreferrer">官方来源与完整说明 ↗</a></div>
+<section class="study value" aria-labelledby="value-title"><div><p class="eyebrow">02 / 看完之后，说明价值</p><h2 id="value-title">对我们的具体价值</h2><p id="value"></p></div><div><h3>一句话理解：视频编排与导出</h3><p><strong>它是一个用网页代码编排素材、制作动画并导出视频的框架。</strong>人物、配音、自然影像和三维素材由我们准备，或通过相应服务生成；它负责把这些内容组织成片。</p></div></section>
+<p class="boundary" id="boundary"></p>
+<section id="understanding" class="paper understanding" aria-labelledby="understanding-title"><p class="eyebrow">把刚才的理解说具体</p><h3 id="understanding-title">给它一段数字人口播，会发生什么？</h3><div class="workflow" aria-label="口播编排例子"><span>讲到数字 → 图表出现</span><span>讲到案例 → 切到图片或视频</span><span>讲完 → 回到人物</span></div><p><strong>可以修改：</strong>素材的位置、出现时间、动画和字幕。编排完成后，导出 MP4。</p><p><strong>我们需要准备：</strong>人物口播、配音、图片、实拍或三维场景素材，也可以使用相应服务先生成这些内容。</p><p>对我们的价值，是把已经有的内容组织成一支能讲清楚、还能继续修改的视频。上面的三个官方案例展示了这一方向；这个口播流程是帮助理解的例子，尚未做成本机小样。</p></section>
+<div class="flow"><section class="paper" aria-labelledby="source-title"><p class="eyebrow">03 / 我们参考什么</p><h3 id="source-title">官方任务与提示词</h3><span class="label" id="source-type"></span><blockquote class="quote" id="excerpt" lang="en"></blockquote><span class="label">英文为原文节选；下方为独立中文概括</span><p id="source-summary"></p><div class="links"><a id="prompt-source" target="_blank" rel="noopener noreferrer">固定版本原文 ↗</a></div></section><section class="paper" aria-labelledby="goal-title"><p class="eyebrow">04 / 我们想做什么</p><h3 id="goal-title">我们的目标</h3><p class="goal" id="goal"></p><span class="goal-status">制作输入已整理 · 尚未执行</span><p id="next"></p></section></div>
+<section class="mapping" aria-labelledby="mapping-title"><h3 id="mapping-title">参考后，保留什么、改变什么？</h3><table><thead><tr><th scope="col">官方示例里的做法</th><th scope="col">我们的取舍与补充</th></tr></thead><tbody id="changes"></tbody></table></section>
+<section class="prompt" aria-labelledby="prompt-title"><p class="eyebrow">05 / 整理成我们的制作输入</p><h3 id="prompt-title">改写后的提示词</h3><p>本轮原创草案，尚未调用 HyperFrames 制作或导出；下面的输入与上方官方样片分别标注。</p><label class="sr-only" for="our-prompt">当前案例的原创制作提示词</label><textarea id="our-prompt" readonly spellcheck="false"></textarea><button id="select-prompt">选中提示词</button><output id="selection-status" aria-live="polite">选中后按 Ctrl+C 复制。</output></section>
+</article>
+<section class="study" aria-labelledby="fit-title"><p class="eyebrow">把它放回我们的工具选择</p><h2 id="fit-title">什么时候值得用它？</h2><div class="workflow" aria-label="制作分工"><span>已有口播 / 视频 / 图片 / 数据</span><b>→</b><span>HyperFrames 编排与动画</span><b>→</b><span>可编辑工程 + MP4</span></div><div class="fit-table"><table><thead><tr><th scope="col">我们的任务</th><th scope="col">采用判断 · 尚待本机制作验证</th></tr></thead><tbody><tr><td>已有 HTML / CSS / GSAP 画面</td><td>优先评估：素材接近它的创作格式，可尝试转为按时间渲染的视频工程。</td></tr><tr><td>数字人或真人口播</td><td>作为后期编排候选，处理字幕、插图、图表和切换；人物素材另行准备。</td></tr><tr><td>现有 Remotion 成片流程</td><td>继续沿用。输入与编辑需求更适合 HTML 时，再做同案比较。</td></tr><tr><td>自然、写实或3D世界的生成</td><td>完整场景需要对应制作工具；可将完成的场景影像接入这里编排和输出。</td></tr></tbody></table></div><p class="recommend">本轮判断：值得作为“网页内容、数据和已有媒体转视频”的补充候选。下一步用一个明确小样验证编辑与导出体验，再决定是否采用。</p><p class="boundary">与前几项的关系：案例库帮助找参考；PixelFX提供像素动态素材；EffectCraft与HyperFrames都可做视频编排，前者本轮验证了图层和关键帧导出，后者这轮先评估HTML创作与渲染路线。这不表示它们的功能完全互斥。</p></section>
+<section class="study" id="next-library" aria-labelledby="next-library-title"><p class="eyebrow">接着看什么</p><h2 id="next-library-title">还有，先衔接已有研究。</h2><p class="boundary">相关15库清单中，HyperFrames之后是Remotion和Remotion Skills；这两项已在我们的动画图谱里做过研究与样片，先保留回看入口。</p><div class="links" style="margin-top:15px"><a href="https://yydshly.github.io/20261115_codex_project/demos/0001-animation-skills-atlas/summary.html" target="_blank" rel="noopener noreferrer">回看Remotion效果与总结 ↗</a><a href="https://yydshly.github.io/20261115_codex_project/demos/0031-creative-tools-hub/studies/blender.html">查看Blender MCP效果与原理 ↗</a></div><p class="boundary">下一项Blender MCP（现名MCP for Blender）已整理作者演示、连接原理与使用价值，按上方入口继续阅读。本轮仍未安装、连接或执行本机Blender。</p></section>
+<details class="scope"><summary>实际验证、版本、素材来源与限制</summary><p>研究日期2026-11-17，源码固定为 b29e40d707d6942953265e0dfc90a18fd98f654e。已读官方仓库、三个案例文档与Apache-2.0许可；通过浏览器实播并观察三个示例的选定片段。源码固定不代表远端视频字节也被锁定。</p><p>数字人样片观察到30秒附近的信息展示与42秒附近的人物字幕；图表示例观察到柱形与计数标签；产品片播放到结尾，并回看4.5秒。人物与图表样片已在本页播放；产品片在官方页可播，本页嵌入持续缓冲，保留官方观看入口。没有完整逐帧审核或音频听审。框架安装、CLI导出、中文字幕、确定性、改稿耗时与迁移均未本机实测；三份提示词尚未执行。</p><p>样片和海报从官方媒体与文档域名远程加载，来源在每条下方标明；没有下载或分发本地视频副本。官方示例含独立素材与服务，不能把完整画面的每个元素都归因于框架代码。数字人生成需相应HeyGen账号及额度，具体条件以官方文档为准。</p><p>原仓库使用Apache-2.0，具体人物、声音和第三方影像的权利另行核对。本页无远程脚本、统计、账号、上传或自动播放，未公开部署。本轮曾因F盘空间不足先在授权D盘目录完成整理；空间恢复后，完整文件已回写研究总库。未执行磁盘清理。</p><p><a href="../OUR_BRIEF.md">三份目标与完整改写</a> · <a href="../verification.json">验证记录</a> · <a href="https://github.com/heygen-com/hyperframes/blob/b29e40d707d6942953265e0dfc90a18fd98f654e/LICENSE" target="_blank" rel="noopener noreferrer">固定版本许可 ↗</a></p></details>
+<footer><a href="https://hyperframes.heygen.com/examples" target="_blank" rel="noopener noreferrer">官方效果集合 ↗</a><a href="https://github.com/heygen-com/hyperframes" target="_blank" rel="noopener noreferrer">官方仓库 ↗</a><span>2026-11-17 · 本库原创中文整理</span></footer><noscript>本页需要JavaScript切换三条案例。也可打开官方效果集合，或项目中的OUR_BRIEF.md阅读完整整理。</noscript>
+</main><script id="case-data" type="application/json">[
+  {
+    "id": "presenter",
+    "tab": "01 · 人物与信息",
+    "title": "人物讲述，画面接过解释",
+    "officialTitle": "Code2Video Bench, presented by an avatar",
+    "source": "https://hyperframes.heygen.com/guides/avatar-presenter",
+    "pinnedSource": "https://github.com/heygen-com/hyperframes/blob/b29e40d707d6942953265e0dfc90a18fd98f654e/docs/guides/avatar-presenter.mdx",
+    "media": "https://static.heygen.ai/hyperframes-oss/homepage/showcase/hq/explainer-code2video-bench-v1.mp4",
+    "poster": "https://static.heygen.ai/hyperframes-oss/homepage/showcase/poster/explainer-code2video-bench-v1.jpg",
+    "duration": "1:28",
+    "observedTime": 42.64,
+    "effect": "实播片段中，人物在户外讲述，画面也会切到网页和信息展示，并配有字幕。观看者的注意可以在人、内容和说明之间转移。",
+    "value": "适合我们把数字人口播扩展成讲解视频：安排人物何时出现、何时让位给图片、图表和关键词，再统一字幕与导出。人物视频由 HeyGen 或我们已有的素材提供，HyperFrames 负责周围的编排。",
+    "boundary": "官方数字人路线需要 HeyGen 账号和相应额度；也可以直接使用已有口播。本轮没有调用数字人生成，没有验证中文音画同步。",
+    "sourceType": "官方任务示例 · 不是这支样片公开的完整制作提示词",
+    "excerpt": "Then show each feature full screen with captions, and bring the presenter back to close.",
+    "sourceSummary": "官方用30秒产品更新说明结构：人物开场，随后全屏展示各项功能并配字幕，最后人物回来收尾。这里参考的是出场与切换结构，不把这段通用例子当作上方基准讲解片的原始配方。",
+    "goal": "用我们已有的中文口播，做一段20秒的“怎样感受风”讲解：人物建立入口，草木、水面和衣角的变化承担解释。",
+    "changes": [
+      [
+        "人物开场、信息全屏、人物收尾",
+        "保留注意力交接；将产品功能换成风对实体的作用。"
+      ],
+      [
+        "字幕与人物、图形同时编排",
+        "改为克制的中文字幕、低饱和自然色，给自然细节留观看时间。"
+      ],
+      [
+        "通用任务没有我们的素材与验收条件",
+        "补充使用已有同步口播，保留原声音，核对字幕、遮挡与一次改稿。"
+      ]
+    ],
+    "prompt": "使用 HyperFrames，把我们提供的已有中文同步口播与自然素材，编排成20秒、1920×1080、25fps的讲解视频。主题是“你要写风，就不能只写风”。\n\n素材：使用已经确认的口播片段、草地受风、衣角和树冠三个画面。先核对素材时长与实际口播，不生成新人物或新声音。缺素材时列出缺项。\n结构：0—4秒由人物建立体验入口；4—15秒跟随口播切到衣角、草浪和树冠，最多突出一个关键词；15—20秒回到人物或展开完整田野，让环境承接他的感受。根据真实语速微调切点。\n风格：米白、灰绿、自然光，细线和留白；字幕两行以内，不遮脸或自然作用的关键位置。\n制作：人物、字幕、辅助图片和时间安排保持可编辑，素材固定为项目文件。先给预览，再导出MP4。\n验收：全文、数字和字幕时点正确，切换与实际语义一致；保留纯口播与合成版的同时间对照。按反馈只改一项字幕位置或切点，记录修改及重新导出耗时。",
+    "next": "先验证20秒已有口播的编排，人物生成与后期合成分别记录。"
+  },
+  {
+    "id": "chart",
+    "tab": "02 · 数据变画面",
+    "title": "让数据按理解的顺序出现",
+    "officialTitle": "Chart languages",
+    "source": "https://hyperframes.heygen.com/prompting/data-and-maps",
+    "pinnedSource": "https://github.com/heygen-com/hyperframes/blob/b29e40d707d6942953265e0dfc90a18fd98f654e/docs/prompting/data-and-maps.mdx",
+    "media": "https://static.heygen.ai/hyperframes-oss/docs/images/prompting/chart-languages.mp4#t=0.1",
+    "poster": "",
+    "duration": "0:12",
+    "observedTime": 2.8,
+    "effect": "实播中，柱形依次长出，数值标签随之变化；上一项仍在完成时，下一项开始出现。它把一张静态表格变成有节奏的数据说明。",
+    "value": "适合把我们的研究统计、对比结果或后续批量数据，编排成可修改的图表短片。价值在数据、标注和时间安排可以一起调整；仍要由我们解释数字代表什么。",
+    "boundary": "样片中的语言比例是官方演示输入，本轮没有核实它是否来自真实调查，不作为真实统计引用。未实测批量生成或修改耗时。",
+    "sourceType": "官方公开的样片任务 · 文档说明该片按其上方提示词渲染",
+    "excerpt": "Use the `data-chart` registry block. No audio.",
+    "sourceSummary": "官方要求12秒横屏图表，给出标题、五种语言的示例数值、依次展开和标签计数，并指定data-chart模块、无音频。数字内容与运动方式分别说明。",
+    "goal": "用上一个库已经核对的703条记录，做12秒研究说明：207条标为不完整，496条未标节选，让读者理解“记录数不等于完整配方数”。",
+    "changes": [
+      [
+        "指定图表模块和明确数值",
+        "保留：使用data-chart作为起点，输入固定数据。"
+      ],
+      [
+        "演示语言比例和百分号",
+        "改为我们的真实核对计数；单位为条，不混用比例或性能数据。"
+      ],
+      [
+        "逐项揭示与标签计数",
+        "补充总数与分组关系、数据版本、措辞限制及最后的阅读结论。"
+      ]
+    ],
+    "prompt": "使用 HyperFrames 制作12秒、1920×1080、30fps的研究数据短片，无音频。主题是“案例数量，不等于完整配方数量”。\n\n数据来源：我们对 Awesome Opus Videos 固定提交92aee2f的实际核对。总记录703条，其中“标为不完整”207条、“未标节选”496条。两组相加703。不要把496条写成“完整提示词”。\n画面：0—3秒显示703条总记录；3—8秒按相同数值尺度依次展开两个分组条形，数字计数到207与496；8—12秒保持可读，出现“先看案例，再核对提示词范围”。底部保留版本和核对日期2026-11-16。\n风格：米白背景、灰绿与浅褐配色，中文宋体标题与清楚的数字，克制的过渡。用data-chart模块作为起点，并按两组计数语义调整布局；不要引入虚构数据。\n实现：数据在制作阶段固定，文案、数值、颜色和出现时间可修改；保留HTML工程与MP4预览。\n验收：703=207+496，标签与画面对应，496始终写作“未标节选”；所有文字在12秒内可读。改一次分组颜色并重新导出，记录实际修改与导出耗时。",
+    "next": "先用现有核对数据做一条小样，再决定是否值得加入批量研究报告流程。"
+  },
+  {
+    "id": "launch",
+    "tab": "03 · 短片与片头",
+    "title": "把文案、图形和素材组织成一支片",
+    "officialTitle": "Inkwell, made with HyperFrames",
+    "source": "https://hyperframes.heygen.com/guides/hyperframes-vs-remotion",
+    "pinnedSource": "https://github.com/heygen-com/hyperframes/blob/b29e40d707d6942953265e0dfc90a18fd98f654e/docs/guides/hyperframes-vs-remotion.mdx",
+    "media": "https://static.heygen.ai/hyperframes-oss/docs/films/vs-hyperframes-v1.mp4",
+    "poster": "https://hyperframes.heygen.com/public/images/films/vs-hyperframes-v1.jpg",
+    "duration": "0:15",
+    "observedTime": [
+      4.5,
+      15
+    ],
+    "effect": "实播到结尾，并回看4.5秒：蓝色底上的功能短句搭配键盘图形，结尾回到白底标志与标语。文字、图形和场景颜色一起服务产品说明。",
+    "value": "适合用HTML/CSS与动画时间线组织片头、标题、图片和既有视频，形成可编辑的成片。我们已有Remotion工作流；当输入主要是网页或现成网页动画时，HyperFrames值得作为补充评估。",
+    "boundary": "此片来自HyperFrames官方的单次Remotion对照；它不能证明某个工具普遍画质更高或更省时。本轮不迁移现有Remotion工程。",
+    "sourceType": "官方公开的同案任务 · 两个工具分别做同一15秒产品视频",
+    "excerpt": "Logo reveal, three short feature lines, then an end card with the tagline.",
+    "sourceSummary": "官方任务是给虚构笔记应用Inkwell制作15秒横屏产品介绍，包含标志揭示、三条功能文字和结尾标语，并要求最终MP4。我们参考结构，不沿用其虚构品牌或广告文案。",
+    "goal": "将已有《风来小庭》成片整理成15秒作品介绍，用标题与三处自然细节引导观看，保留原有的自然节奏。",
+    "changes": [
+      [
+        "标志、三条信息、结尾标语",
+        "保留三段结构，改为作品名、自然细节与结尾邀请。"
+      ],
+      [
+        "产品发布的快速信息传达",
+        "改为缓慢、留白的作品介绍，让文字服务已有影像。"
+      ],
+      [
+        "明确时长与最终MP4",
+        "补充素材不变形、字幕不抢主体、图层可编辑及同帧改稿核对。"
+      ]
+    ],
+    "prompt": "使用 HyperFrames，把我们提供的《风来小庭》已有成片编排成一支15秒、1920×1080、24fps的作品介绍。保留底片已有风格，先交付可编辑工程与MP4预览。\n\n素材：使用我们确认的已有成片及其已核对的声音素材，不重新生成庭院或人物。缺少合适的15秒片段时先列出候选切点供查看。\n结构：0—4秒轻缓出现作品名“风来小庭”；4—11秒随片中实际出现的衣角、草木或水面，分别给出不超过六字的观察提示，一次只出现一处；11—15秒留出完整场景，出现“在这里，多停一会儿”。画面没有对应细节时不硬加提示。\n风格：灰绿与米白，细字、少量透明底、缓慢淡入淡出；文字避开人物与细节，底片不拉伸、不裁掉关键动作。\n实现：标题、提示、底片与音频的时间可独立修改。预览通过后导出MP4，并保留源文件。\n验收：逐帧查看文字入出场，确认自然细节仍有观看时间。保留无新增文字与有文字的同帧对照；进行一次标题位置和颜色修改，记录实际编辑与重新导出耗时。",
+    "next": "只做既有成片的15秒编排小样，与现有Remotion方案比较编辑体验后再决定采用。"
+  }
+]</script><script>
+const cases=JSON.parse(document.getElementById('case-data').textContent),$=id=>document.getElementById(id),tabs=[...document.querySelectorAll('[data-case]')],video=$('sample-video');let active=0;
+const points=[[['人物与字幕',41],['信息画面',30]],[['逐项展开',3],['数据标签',10]],[['功能图形',4.5],['结尾标语',14]]];
+function render(index){active=index;const item=cases[index];video.pause();for(const tab of tabs){const selected=Number(tab.dataset.case)===index;tab.setAttribute('aria-selected',String(selected));tab.tabIndex=selected?0:-1;}$('case-panel').setAttribute('aria-labelledby',`tab-${index}`);
+for(const[id,key]of[['case-title','title'],['effect','effect'],['value','value'],['boundary','boundary'],['source-type','sourceType'],['excerpt','excerpt'],['source-summary','sourceSummary'],['goal','goal'],['next','next']])$(id).textContent=item[key];
+$('embed-note').textContent=index===2?'这支产品片已在官方页播放到结束。本页若持续缓冲，请从下方“官方来源与完整说明”观看。':'';
+$('author').textContent=`${item.officialTitle} · ${item.duration}`;$('source-page').href=item.source;$('source-video').href=item.media;$('prompt-source').href=item.pinnedSource;$('media-error').hidden=true;
+if(item.poster)video.poster=item.poster;else video.removeAttribute('poster');video.src=item.media;
+$('changes').replaceChildren(...item.changes.map(pair=>{const row=document.createElement('tr');for(const text of pair){const cell=document.createElement('td');cell.textContent=text;row.append(cell);}return row;}));
+$('moments').replaceChildren(...points[index].map(([name,time])=>{const button=document.createElement('button');button.textContent=`定位：${name} · ${time}秒`;button.className='moment';button.disabled=video.readyState<1;button.addEventListener('click',()=>{video.pause();video.currentTime=time;video.scrollIntoView({block:'center'});});return button;}));
+$('our-prompt').value=item.prompt;$('our-prompt').scrollTop=0;$('selection-status').textContent='选中后按 Ctrl+C 复制。';}
+$('play-sample').addEventListener('click',()=>{video.play().catch(()=>{$('media-error').hidden=false;});});
+video.addEventListener('loadedmetadata',()=>{for(const button of document.querySelectorAll('.moment'))button.disabled=false;});video.addEventListener('error',()=>{$('media-error').hidden=false;});
+for(const tab of tabs){tab.addEventListener('click',()=>render(Number(tab.dataset.case)));tab.addEventListener('keydown',event=>{if(event.ctrlKey||event.altKey||event.metaKey)return;let next=active;if(event.key==='ArrowRight')next=(active+1)%cases.length;else if(event.key==='ArrowLeft')next=(active+cases.length-1)%cases.length;else if(event.key==='Home')next=0;else if(event.key==='End')next=cases.length-1;else return;event.preventDefault();render(next);tabs[next].focus();});}
+$('select-prompt').addEventListener('click',()=>{$('our-prompt').focus();$('our-prompt').select();$('selection-status').textContent='已选中，可按 Ctrl+C 复制；触屏可长按选取。';});render(0);
+</script></body></html>

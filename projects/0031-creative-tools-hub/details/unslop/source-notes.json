@@ -1,0 +1,61 @@
+{
+  "date": "2026-11-17",
+  "repository": "https://github.com/heydamir/unslop",
+  "author": "Damir Sokolovsky (@heydamir)",
+  "commit": "620163eedb3529d9cd23a3994ed8d287d06f760d",
+  "commitDate": "2026-11-15T00:55:18Z",
+  "license": "CC BY 4.0",
+  "licenseURL": "https://github.com/heydamir/unslop/blob/620163eedb3529d9cd23a3994ed8d287d06f760d/LICENSE",
+  "read": [
+    "https://github.com/heydamir/unslop/blob/620163eedb3529d9cd23a3994ed8d287d06f760d/README.md",
+    "https://github.com/heydamir/unslop/blob/620163eedb3529d9cd23a3994ed8d287d06f760d/skills/unslop/SKILL.md",
+    "https://github.com/heydamir/unslop/blob/620163eedb3529d9cd23a3994ed8d287d06f760d/skills/unslop/references/refs.md",
+    "https://github.com/heydamir/unslop/blob/620163eedb3529d9cd23a3994ed8d287d06f760d/skills/unslop/references/signs.md",
+    "https://github.com/heydamir/unslop/blob/620163eedb3529d9cd23a3994ed8d287d06f760d/skills/unslop/references/tokens.md",
+    "https://github.com/heydamir/unslop/blob/620163eedb3529d9cd23a3994ed8d287d06f760d/skills/unslop/references/visuals.md"
+  ],
+  "media": [
+    {
+      "name": "Author story contact sheet",
+      "url": "https://raw.githubusercontent.com/heydamir/unslop/620163eedb3529d9cd23a3994ed8d287d06f760d/skills/unslop/references/refs/story-dashboard-frames.webp",
+      "width": 2400,
+      "height": 1200,
+      "layout": "4 columns x2 rows of square frames",
+      "shownFrames": [
+        1,
+        2,
+        5,
+        8
+      ],
+      "modification": "CSS viewport excerpts only; original image file unchanged. Full remote source linked."
+    },
+    {
+      "name": "Author dashboard finished screenshot",
+      "url": "https://raw.githubusercontent.com/heydamir/unslop/620163eedb3529d9cd23a3994ed8d287d06f760d/skills/unslop/references/refs/unslop-dashboard-after.webp",
+      "width": 1600,
+      "height": 1600,
+      "modification": "Displayed remotely without image modification."
+    },
+    {
+      "name": "Author Meadow footer screenshot",
+      "url": "https://raw.githubusercontent.com/heydamir/unslop/620163eedb3529d9cd23a3994ed8d287d06f760d/skills/unslop/references/refs/meadow-3d.webp",
+      "width": 1920,
+      "height": 1200,
+      "modification": "Displayed remotely without image modification; no before-page supplied or fabricated."
+    }
+  ],
+  "attribution": {
+    "authorWorks": "All three images are published author works, not outputs from our run.",
+    "ours": "Chinese interpretation, interactive reading page, original principle diagram, local copy suggestion and unexecuted full-page task.",
+    "notClaimed": "A full skill run, installation, application functionality, semantic equality of chart data, full story-video playback, exact reproduction, 3D assets or measurable UX/time improvement."
+  },
+  "sourceLimit": "The original collection post could not be fetched this round (403). Subject is explicitly identified as heydamir/unslop; no access restrictions bypassed.",
+  "promptScope": "The reviewed materials provide skill guidance and references. Complete original conversations and all prompts used for finished author images were not obtained.",
+  "localExample": {
+    "sourceProject": "projects/0026-comfyui-value-guide/web/index.html",
+    "status": "Heading/intro excerpt plus our proposed wording, shown only in this new study page. Original page not rewritten."
+  },
+  "mediaSavedToWorkspace": false,
+  "skillInstalled": false,
+  "upstreamScriptsExecuted": false
+}

@@ -1,0 +1,39 @@
+{
+  "date": "2026-11-17",
+  "commit": "b6a2ce30c14636a562b5549684d9db6fc01f29ab",
+  "scope": "Author video selected portions and source-code/documentation review; no local MCP or Blender execution.",
+  "authorDemoPlayed": true,
+  "selectedTimes": [
+    24.134957,
+    34.988467
+  ],
+  "audioReviewed": false,
+  "fullFrameAudit": false,
+  "mcpConfigured": false,
+  "blenderCommandsExecuted": false,
+  "generated3DScene": false,
+  "adaptedPromptExecuted": false,
+  "remoteMediaDownloaded": false,
+  "uiChecks": [
+    "Original author watch-page playback observed24—35s. Local embedded player loaded the correct title/thumbnail, then showed a YouTube sign-in verification gate. Embed removed; original author link retained. No sign-in or alternative media retrieval attempted.",
+    "All6 mechanism buttons changed the expected title and explanation.",
+    "Task selection selected511 of511 characters; textarea readonly.",
+    "390px viewport: documentWidth375, no horizontal overflow; no iframe retained.",
+    "1280px viewport: documentWidth1265, correct look-step title and pinned source link.",
+    "Viewport override reset; preview marked as deliverable and shown."
+  ],
+  "staticChecks": {
+    "inlineJavaScriptSyntax": "node --check passed",
+    "sixMechanismSteps": 6,
+    "embeddedData": "matches page-data.json",
+    "readingOrder": "author effect then value, mechanism, reference, goal and adaptation",
+    "svg": "XML parsed",
+    "localLinks": "present",
+    "remoteScripts": 0,
+    "localBlenderNetworkCalls": 0,
+    "finalMediaMode": "Author watch-page links only; gated video embed removed."
+  },
+  "localPreview": "https://yydshly.github.io/20261115_codex_project/demos/0031-creative-tools-hub/studies/blender.html",
+  "repositorySync": "12 research files were copied and SHA256-compared; registry and generated README checked with23 projects.",
+  "platformLimit": "YouTube privacy-enhanced embed required sign-in verification. Per user instruction, page now prioritizes principles and value with original author source link."
+}

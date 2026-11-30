@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="820" viewBox="0 0 1500 820" role="img" aria-labelledby="title desc"><title id="title">Rea-Video从参考拆解到后续制作的分工</title><desc id="desc">本库原创原理示意。输入参考视频，Rea-Video组织镜头与证据，输出报告和VIDEO.md；生成、拍摄和编排由后续工具完成，非本机运行效果。</desc><defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0 L10 5 L0 10" fill="#82916d"/></marker></defs><rect width="1500" height="820" fill="#f3f1e8"/><g font-family="Microsoft YaHei,sans-serif" fill="#304f40">
+<text x="65" y="65" font-size="22" fill="#7b866a">0024 / REA-VIDEO</text>
+<text x="62" y="142" font-size="51" fill="#304f40">先拆片，再决定怎么做。</text>
+<text x="65" y="204" font-size="25" fill="#687d5f">学习镜头、节奏和方法，把参考整理成后续可使用的任务。</text>
+<rect x="65" y="271" width="320" height="220" rx="4" fill="#faf9f1" stroke="#bfcab2"/>
+<text x="87" y="317" font-size="22" fill="#99a080">01</text>
+<text x="87" y="369" font-size="29" fill="#304f40">参考视频</text>
+<text x="87" y="417" font-size="21" fill="#62785b">观察画面与运动</text>
+<text x="87" y="451" font-size="21" fill="#62785b">使用有权分析的输入</text>
+<path d="M391 379 L409 379" stroke="#82916d" stroke-width="2" marker-end="url(#arr)"/>
+<rect x="415" y="271" width="320" height="220" rx="4" fill="#faf9f1" stroke="#bfcab2"/>
+<text x="437" y="317" font-size="22" fill="#99a080">02</text>
+<text x="437" y="369" font-size="29" fill="#304f40">Rea-Video</text>
+<text x="437" y="417" font-size="21" fill="#62785b">镜头、测量与复核</text>
+<text x="437" y="451" font-size="21" fill="#62785b">事实、推断与未知分开</text>
+<path d="M741 379 L759 379" stroke="#82916d" stroke-width="2" marker-end="url(#arr)"/>
+<rect x="765" y="271" width="320" height="220" rx="4" fill="#faf9f1" stroke="#bfcab2"/>
+<text x="787" y="317" font-size="22" fill="#99a080">03</text>
+<text x="787" y="369" font-size="29" fill="#304f40">报告 + VIDEO.md</text>
+<text x="787" y="417" font-size="21" fill="#62785b">给人看，也给AI读</text>
+<text x="787" y="451" font-size="21" fill="#62785b">时间线、素材与复做路线</text>
+<path d="M1091 379 L1109 379" stroke="#82916d" stroke-width="2" marker-end="url(#arr)"/>
+<rect x="1115" y="271" width="320" height="220" rx="4" fill="#faf9f1" stroke="#bfcab2"/>
+<text x="1137" y="317" font-size="22" fill="#99a080">04</text>
+<text x="1137" y="369" font-size="29" fill="#304f40">后续制作工具</text>
+<text x="1137" y="417" font-size="21" fill="#62785b">拍摄、模型、三维或代码</text>
+<text x="1137" y="451" font-size="21" fill="#62785b">生成素材，编排并导出</text>
+<text x="65" y="558" font-size="28" fill="#304f40">我们保留的方法</text>
+<rect x="65" y="591" width="320" height="75" rx="3" fill="#e5ead9"/>
+<text x="85" y="638" font-size="24" fill="#5b7453">看得见的画面</text>
+<rect x="415" y="591" width="320" height="75" rx="3" fill="#e5ead9"/>
+<text x="435" y="638" font-size="24" fill="#5b7453">工具测得的信号</text>
+<rect x="765" y="591" width="320" height="75" rx="3" fill="#e5ead9"/>
+<text x="785" y="638" font-size="24" fill="#5b7453">待复核的推断</text>
+<rect x="1115" y="591" width="320" height="75" rx="3" fill="#e5ead9"/>
+<text x="1135" y="638" font-size="24" fill="#5b7453">自己的目标与取舍</text>
+<text x="65" y="727" font-size="23" fill="#6d7e62">作者对照中的复刻生成另有下游工具参与；本轮只研究原理与公开示例。</text>
+<text x="65" y="775" font-size="19" fill="#808970">原创分工示意 · 非作者效果截图或本机生成结果 · 固定源码 07dd587 · 2026-11-17</text>
+</g></svg>

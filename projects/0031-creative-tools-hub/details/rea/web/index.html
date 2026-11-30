@@ -1,0 +1,122 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Rea-Video · 把参考片拆成制作方案</title><link rel="stylesheet" href="styles.css"></head><body><main>
+<nav><span>知源 · 工具研究</span><a href="https://github.com/JuneYaooo/rea-video" target="_blank" rel="noopener noreferrer">REA-VIDEO ↗</a></nav>
+<header><p class="eyebrow">0024 / 补齐原清单 · 视频拆解与参考学习</p><h1>把参考视频，<br>拆成看得懂的制作路线。</h1><p>先看作者公开的复做对照，再看拆解报告长什么样。重点是理解画面如何组织、需要什么素材，以及下一步该交给拍摄、生成、三维还是代码工具。</p></header>
+<div class="tabs" role="tablist" aria-label="选择作者案例"><button id="tab-0" data-media="0" role="tab" aria-controls="media-panel" aria-selected="true">01 · 作者效果对照</button><button id="tab-1" data-media="1" role="tab" aria-controls="media-panel" aria-selected="false" tabindex="-1">02 · 拆解报告样例</button></div>
+<section id="media-panel" role="tabpanel" aria-labelledby="tab-0"><div class="heading"><div><h2 id="case-title"></h2><p id="case-name" class="author"></p></div><span class="badge">01 / 先看作者公开案例</span></div><p id="case-identity" class="author-identity"></p>
+<figure id="screen" class="screen"><video id="sample-video" controls playsinline preload="metadata" aria-label="作者公开的对照或参考视频"></video><figcaption class="media-caption"><div><strong id="video-caption"></strong><span> · 原仓库远程媒体</span></div><a id="case-source" target="_blank" rel="noopener noreferrer">作者说明与出处 ↗</a></figcaption><p id="media-error" class="media-error" hidden>当前网络未能加载视频，可进入署名的作者出处查看。</p></figure>
+<button id="play-video" class="moment" style="margin-top:14px">播放当前视频</button><div id="moment-buttons" class="workflow" role="group" aria-label="定位案例片段"></div><p class="report-note">定位按钮只切换到对应画面；点击播放可看运动。</p><div class="under-video"><p id="case-observed"></p></div><p id="case-claim" class="boundary"></p>
+<details id="sheet-details" class="source-section"><summary>展开作者的同帧对照图</summary><img id="sheet-image" class="poster-sheet" alt="Rea-Video作者公开的四版同帧对照图，非本轮制作" loading="lazy"><p class="sheet-caption">来源为原仓库paper_sheet.jpg，保持原图；第三方原作与复刻只用于分析比较。</p></details></section>
+<section class="study value" aria-labelledby="value-title"><div><p class="eyebrow">02 / 对我们的价值</p><h2 id="value-title">先弄清楚怎么做，再安排制作。</h2><p>我们现在会逐片看画面、记镜头、整理参考。它把这些工作组织成镜头时间线、证据、素材清单与复做方案，方便把参考交给后续工具。是否更准、更省时，还需要用同一支片本机比较。</p></div><div><h3>一句话理解</h3><p><strong>它是视频分析与制作规划工具。</strong>核心产物是拆解报告和VIDEO.md记录；新画面仍由拍摄、视频模型、Blender或代码工具制作，再进行编排和导出。</p></div></section>
+<section class="study" aria-labelledby="outputs-title"><p class="eyebrow">03 / 先看它实际提供什么</p><h2 id="outputs-title">给人看的报告，给AI读的拆片包。</h2><div class="output-grid"><div class="output-card"><h3>报告：帮助我们理解</h3><p>画面与叙事作用、镜头时点、字幕与声音、制作方式的推断，以及按步骤复做的建议。</p><a href="https://github.com/JuneYaooo/rea-video/blob/07dd587119e884f7c50fbfae92e47840de86bea5/docs/cases/dual_role/report_en.md" target="_blank" rel="noopener noreferrer">打开作者的实际样例报告 ↗</a><p class="report-note">这里引用作者已有输出，本轮没有重新运行CLI生成报告。</p></div><div class="output-card"><h3>VIDEO.md：方便后续接着做</h3><pre class="file-tree">VIDEO.md              概览与目录地图
+video/timeline.md     每镜头一行
+video/shots/*.md      逐镜细节与依据
+video/remake.md       复做路线与素材要求</pre><p class="report-note">上方是作者文档描述的目录示意，非本轮生成文件。VIDEO.md属于分析记录，视频工程需要后续制作。</p></div></div></section>
+<section class="report-area" aria-labelledby="report-title"><p class="eyebrow">04 / 拆解的价值，具体落在哪儿？</p><h3 id="report-title">把看到的、推断的和下一步分开。</h3><p class="report-note">以下四条是另一支约19秒混合片的作者报告摘要，可切换上方“拆解报告样例”观看。时间与内容引用固定报告；并非本轮工具输出。</p><div class="report-buttons" role="group" aria-label="查看报告镜头摘要"><button data-shot="0" aria-pressed="true">S01 · 报告画面</button><button data-shot="1" aria-pressed="false">S02 · 人物提问</button><button data-shot="2" aria-pressed="false">S03 · 人物回应</button><button data-shot="3" aria-pressed="false">S04 · 截图展示</button></div><div class="report-detail" aria-live="polite"><h4 id="shot-title"></h4><div class="evidence-row"><span>画面内容</span><p id="shot-seen"></p></div><div class="evidence-row"><span>作者报告推断</span><p id="shot-inferred"></p></div><div class="evidence-row"><span>复做路线</span><p id="shot-remake"></p></div><div class="evidence-row"><span>仍需注意</span><p id="shot-note"></p></div><a href="https://github.com/JuneYaooo/rea-video/blob/07dd587119e884f7c50fbfae92e47840de86bea5/docs/cases/dual_role/report_en.md#shot-list" target="_blank" rel="noopener noreferrer">核对作者原始报告 ↗</a></div><p class="report-note">VIDEO.md用带“~”的字段标记制作方式和素材来源等推断，并保留置信度、备选与复核标记。这些判断需要回到原片核实。</p></section>
+<section class="study" aria-labelledby="how-title"><p class="eyebrow">05 / 工作原理与分工</p><h2 id="how-title">从参考到成片，中间仍有几步。</h2><div class="capability-flow"><span>输入参考视频</span><b>→</b><span>分镜、测量、看图／听审复核</span><b>→</b><span>报告与制作方案</span><b>→</b><span>对应工具制作、剪辑与导出</span></div><table><thead><tr><th scope="col">这一步</th><th scope="col">负责什么</th></tr></thead><tbody><tr><td>Rea-Video</td><td>检测镜头、记录时间与画面信号，组织字幕／声音等分析，汇总推断、未知项与复做建议。</td></tr><tr><td>看图模型、Agent与人工复核</td><td>检查工具难以确定的画面和相互矛盾的线索，纠正判断；画面分析不等于已经听审声音。</td></tr><tr><td>素材与制作工具</td><td>准备真实截图、录屏、角色与场景；按需求拍摄，或使用视频生成、Blender、Remotion等路线。</td></tr><tr><td>编排与验片</td><td>把新素材放回时间线，处理字幕、声音和转场，再对照目标检查并修改。</td></tr></tbody></table><p class="recommend">对我们更适合的用法：把它放在“参考学习与制作任务整理”这一环，衔接已有的三维、生成和视频编排流程。它提供可继续使用的记录方式，艺术方向与具体取舍仍由我们决定。</p></section>
+<div class="flow"><section class="paper" aria-labelledby="reference-title"><p class="eyebrow">06 / 作者说明与使用线索</p><h3 id="reference-title">先理解它的产物</h3><blockquote class="quote" lang="en">rea-video doesn't render a video.</blockquote><span class="label">作者README中的原文节选</span><p>作者说明：逐镜判断可能的制作方式，再给拍摄方案、反推提示词或代码路线。四版动画对照使用了另外的复刻生成链路。这里没有公开每个版本的完整原始提示词，不能从成片准确取回原作者的原始输入。</p><a href="https://github.com/JuneYaooo/rea-video/blob/07dd587119e884f7c50fbfae92e47840de86bea5/README.md#faq" target="_blank" rel="noopener noreferrer">固定README与边界说明 ↗</a></section><section class="paper" aria-labelledby="goal-title"><p class="eyebrow">07 / 我们的目标</p><h3 id="goal-title">把自己的风景片，整理成下一次创作的依据。</h3><p class="goal">先分析《风来小庭》的实际镜头与注意力转移，再规划20秒雨后庭院，保留人物入口与自然展开的关系。</p><span class="goal-status">原创输入草案 · 尚未执行</span><p>将事实、推断和未知分开，写清需要的新素材与工具，再决定如何制作。先理解可借鉴的方法，而不只是替换人物和场景名称。</p></section></div>
+<section class="mapping" aria-labelledby="mapping-title"><h3 id="mapping-title">参考后，保留什么、改变什么？</h3><table><thead><tr><th scope="col">作者工作方式</th><th scope="col">我们的取舍与补充</th></tr></thead><tbody><tr><td>按镜头记录时间、画面与制作路线</td><td>保留记录结构；另标人物如何把注意力交给自然，以及单镜头内的变化。</td></tr><tr><td>保留节奏与运镜，再替换指定元素</td><td>取其观看关系与表现方法，将风的体验转成雨后体验，重写人物、构图、配色与声音。</td></tr><tr><td>输出报告、反推提示词与复做建议</td><td>补充证据等级、未知项与素材缺口；明确反推提示词是建议，不是原始提示词，也不是已生成结果。</td></tr></tbody></table></section>
+<section class="prompt" aria-labelledby="prompt-title"><p class="eyebrow">08 / 整理成我们的输入</p><h3 id="prompt-title">拆解与改写提示词</h3><p>本轮原创草案，未安装Rea-Video、未分析自有视频，也未调用生成模型。</p><label class="sr-only" for="our-prompt">我们的拆解与改写提示词</label><textarea id="our-prompt" readonly spellcheck="false"></textarea><button id="select-prompt">选中提示词</button><output id="selection-status" aria-live="polite">选中后按Ctrl+C复制。</output></section>
+<details class="scope"><summary>实际验证、来源差异与限制</summary><p>2026-11-17，固定源码提交07dd587119e884f7c50fbfae92e47840de86bea5。已读README、复刻说明、VIDEO.md文档、混合片样例报告及pipeline.py、videomd.py相关代码。作者对照已实播观察，画面中“我们的复刻”属于作者团队，非本轮作品。</p><p>作者把报告给人看、VIDEO.md给AI与程序读。源码分开生成时间线与逐镜文件，并保留推断、备选与复核字段。反推制作方式和提示词不是原始工程证据；低置信和冲突需要复核。声音来源不能仅靠看图判断。</p><p>上游文字有差异：README对混合片概述提到同场景可一次生成；其详细报告给出4个生成单元。本页引用固定报告的镜头结构，不据这类数量估算实际生成成本。作者也说明仓库样片经过重压缩，重新运行可能与已发布报告不同。</p><p>四版动画由作者说明的Rea-Video拆解与capsule-cinema等下游生成共同完成；第三方原作与OiiOii版本由作者为比较而展示。代码Apache-2.0许可不代替具体影像、声音和角色的使用条件。本页只远程显示原仓库媒体，不保存或再分发媒体副本。</p><p>本轮未安装CLI、下载分析模型、运行自有片拆解、核对作者评测集或测试复做成功率／修改耗时。没有新报告、编辑工程或成片。只做源码、文档与选定示例观察。公开演示URL未配置。</p><p><a href="../source-notes.json">固定来源与观察记录</a> · <a href="../verification.json">验证范围</a> · <a href="../OUR_BRIEF.md">完整原创任务书</a> · <a href="https://github.com/JuneYaooo/rea-video/blob/07dd587119e884f7c50fbfae92e47840de86bea5/LICENSE" target="_blank" rel="noopener noreferrer">上游许可 ↗</a></p></details>
+<footer><a href="https://github.com/JuneYaooo/rea-video" target="_blank" rel="noopener noreferrer">原仓库 ↗</a><a href="https://yydshly.github.io/20261115_codex_project/demos/0031-creative-tools-hub/studies/blender.html">回看Blender MCP研究</a><p>本轮补齐Rea-Video。原15项清单尚待专题研究：GSAP、ComfyUI、Unslop、Impeccable、Anthropic Skills。</p><p>2026-11-17 · 本库原创中文整理</p></footer>
+</main><script id="page-data" type="application/json">
+{
+  "media": [
+    {
+      "id": "comparison",
+      "title": "同一段结构，换角色与场景",
+      "name": "纸艺／水彩动画四版对照",
+      "url": "https://github.com/JuneYaooo/rea-video/raw/07dd587119e884f7c50fbfae92e47840de86bea5/docs/cases/remake/paper_compare.mp4",
+      "source": "https://github.com/JuneYaooo/rea-video/blob/07dd587119e884f7c50fbfae92e47840de86bea5/README.md#remakes",
+      "duration": "30秒",
+      "portrait": false,
+      "identity": "四栏依次是原片、OiiOii复刻、Rea-Video作者团队复刻、作者团队的元素替换版。画面里的“我们的复刻”指作者团队；四栏都不是本轮作品。",
+      "observed": "已实播观察：开场四版都有人物与铅笔；结尾前三栏是暖色画纸场景，右下替换为小狐狸与极光星空。角色造型和局部画面有差别。",
+      "claim": "作者说明其复刻链路使用Rea-Video拆解，再经capsule-cinema与另外的图像／视频模型生成。不要把完整对照效果全部归因于分析库。",
+      "moments": [
+        [
+          "开场关系",
+          1
+        ],
+        [
+          "中段变化",
+          14
+        ],
+        [
+          "结尾替换",
+          29
+        ]
+      ],
+      "sheet": "https://github.com/JuneYaooo/rea-video/raw/07dd587119e884f7c50fbfae92e47840de86bea5/docs/cases/remake/paper_sheet.jpg"
+    },
+    {
+      "id": "report",
+      "title": "先看参考片，再看报告拆出了什么",
+      "name": "混合人物与界面短片 · 作者拆解样例",
+      "url": "https://github.com/JuneYaooo/rea-video/raw/07dd587119e884f7c50fbfae92e47840de86bea5/docs/cases/videos/dual_role.mp4",
+      "source": "https://github.com/JuneYaooo/rea-video/blob/07dd587119e884f7c50fbfae92e47840de86bea5/docs/cases/dual_role/report_en.md",
+      "duration": "约19秒",
+      "portrait": true,
+      "identity": "这里是作者用于分析的参考片。下方镜头摘要来自作者公开报告，不是本轮重新运行Rea-Video得到的结果。",
+      "observed": "已实播观察：1.8秒处为室内人物拿手机，4.6秒处为三张截图的横排版式。与作者报告的对应画面相符；原始制作方式仍属于报告推断。",
+      "claim": "制作方式属于报告推断。公开视频经过仓库重压缩，作者提示：直接用这份样片重跑，结果可能不同。",
+      "moments": [
+        [
+          "报告画面",
+          0.5
+        ],
+        [
+          "人物画面",
+          1.8
+        ],
+        [
+          "三图展示",
+          4.6
+        ]
+      ],
+      "sheet": ""
+    }
+  ],
+  "shots": [
+    {
+      "id": "01",
+      "time": "0.0—1.4秒",
+      "seen": "深灰版式中展示诊断报告截图。",
+      "inferred": "作者报告将其归为代码／模板画面，素材可能包含截图或录屏。",
+      "remake": "准备我们自己的真实截图，再用代码做排版与推近。",
+      "note": "画面中存在截图是可观察内容；其具体制作工具与原始工程并未由本轮确认。"
+    },
+    {
+      "id": "02",
+      "time": "1.4—2.8秒",
+      "seen": "夜间客厅里，一位短发人物拿着手机提问。",
+      "inferred": "作者报告判断为AI生成的人物镜头。",
+      "remake": "若用生成路线，需要原创角色参考和表演要求；采用自行拍摄也可服务相同叙事作用。",
+      "note": "从成片判断“AI生成”有不确定性，不能等同于取得原始制作记录。"
+    },
+    {
+      "id": "03",
+      "time": "2.8—3.9秒",
+      "seen": "另一位人物在室内回应问题。",
+      "inferred": "作者报告同样判断为AI人物镜头，并提出角色与场景连续性的要求。",
+      "remake": "将回答与后面的证据画面衔接，让观众看到解释依据。",
+      "note": "这是报告分析和复做建议，不是可保证还原原作的完整配方。"
+    },
+    {
+      "id": "04",
+      "time": "3.9—5.8秒",
+      "seen": "版式中横向排列三张截图，并有推近呈现。",
+      "inferred": "作者报告归为代码／模板与真实图像素材的组合。",
+      "remake": "截图由我们提供，排版、缩放与字幕可交给现有代码视频工具。",
+      "note": "复做路线应随我们的素材与目标选择，保留方法而非照搬画面。"
+    }
+  ],
+  "prompt": "使用 Rea-Video 分析我们提供的《风来小庭》24秒自有短片，本阶段只做拆解与制作规划。\n\n目标：理解人物怎样建立情绪入口、镜头怎样把注意力交给自然，以及风如何通过衣角、草木和水面显现。以输入片实际时长和画面为准，不预设镜头数量。\n输出：给人看的报告，以及VIDEO.md、镜头时间线和逐镜细节。记录画面内容、切换点、镜头运动、字幕与可确认的声音；没有听审或没有音轨时如实标明。\n证据：把画面能看到的、工具测得的、AI推断的和仍不知道的分开。原始模型、源码或提示词无法确认时写“未知”；反推提示词标为复做建议。区分真正切镜与单镜头内的运动或注意力转移。\n使用价值：逐段说明哪种表现值得保留、需要哪些自有素材，以及可能交给拍摄、视频模型、Blender或Remotion等哪一条制作路线；列出判断依据。\n我们的新目标：沿用“人物入口→自然作用→完整场景”的观看关系，规划一支20秒雨后庭院短片。人物在屋檐边接雨，注意转到叶尖滴水、水纹与湿石，最后展开庭院整体。具体角色、构图、配色和声音按我们的素材重新设计。\n改写：整理参考中保留的方法、需要改变的元素与新增要求，给出待制作的分镜和提示词，不将其写成已生成结果。列出素材缺项与不确定处。\n验收：时间标注能对回原片，制作方式推断有依据，未知项不强行补全。保留原片／报告／原创任务之间的对应关系；后续制作再记录修改与导出耗时。"
+}
+</script><script>
+const data=JSON.parse(document.getElementById('page-data').textContent),$=id=>document.getElementById(id),video=$('sample-video'),tabs=[...document.querySelectorAll('[data-media]')],shotButtons=[...document.querySelectorAll('[data-shot]')];let active=0;
+function showMedia(index){active=index;const item=data.media[index];video.pause();for(const tab of tabs){const selected=Number(tab.dataset.media)===index;tab.setAttribute('aria-selected',String(selected));tab.tabIndex=selected?0:-1;}$('media-panel').setAttribute('aria-labelledby',`tab-${index}`);$('case-title').textContent=item.title;$('case-name').textContent=`${item.name} · ${item.duration}`;$('case-identity').textContent=item.identity;$('case-observed').textContent=item.observed;$('case-claim').textContent=item.claim;$('case-source').href=item.source;$('video-caption').textContent=item.name;$('screen').classList.toggle('portrait',item.portrait);$('media-error').hidden=true;video.src=item.url;$('sheet-details').open=false;$('sheet-details').hidden=!item.sheet;if(item.sheet)$('sheet-image').src=item.sheet;else $('sheet-image').removeAttribute('src');$('moment-buttons').replaceChildren(...item.moments.map(([name,time])=>{const button=document.createElement('button');button.className='moment';button.textContent=`定位：${name} · ${time}秒`;button.disabled=video.readyState<1;button.addEventListener('click',()=>{if(video.readyState<1)return;video.pause();video.currentTime=time;video.scrollIntoView({block:'center'});});return button;}));}
+function showShot(index){const item=data.shots[index];for(const button of shotButtons)button.setAttribute('aria-pressed',String(Number(button.dataset.shot)===index));$('shot-title').textContent=`镜头${item.id} · ${item.time}`;for(const key of ['seen','inferred','remake','note'])$(`shot-${key}`).textContent=item[key];}
+video.addEventListener('loadedmetadata',()=>{for(const button of $('moment-buttons').querySelectorAll('button'))button.disabled=false;});video.addEventListener('error',()=>{$('media-error').hidden=false;});$('play-video').addEventListener('click',()=>video.play().catch(()=>{$('media-error').hidden=false;}));
+for(const tab of tabs){tab.addEventListener('click',()=>showMedia(Number(tab.dataset.media)));tab.addEventListener('keydown',event=>{if(event.ctrlKey||event.altKey||event.metaKey)return;let next=active;if(event.key==='ArrowRight'||event.key==='ArrowLeft')next=1-active;else if(event.key==='Home')next=0;else if(event.key==='End')next=1;else return;event.preventDefault();showMedia(next);tabs[next].focus();});}
+for(const button of shotButtons)button.addEventListener('click',()=>showShot(Number(button.dataset.shot)));$('our-prompt').value=data.prompt;$('select-prompt').addEventListener('click',()=>{$('our-prompt').focus();$('our-prompt').select();$('selection-status').textContent='已选中，可按Ctrl+C复制。';});showMedia(0);showShot(0);
+</script></body></html>

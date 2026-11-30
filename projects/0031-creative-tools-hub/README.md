@@ -4,6 +4,10 @@
 
 [统一网页入口](https://yydshly.github.io/20261115_codex_project/demos/0031-creative-tools-hub/) · [汇总图放大阅读](https://yydshly.github.io/20261115_codex_project/demos/0031-creative-tools-hub/map.html) · [发布与验收记录](publication.md)
 
+[逐库完整覆盖清单](https://yydshly.github.io/20261115_codex_project/demos/0031-creative-tools-hub/coverage.html) · [遗漏原因与本次补齐](COMPLETENESS_AUDIT.md)：15个库对应14个原研究项目，12份完整专题导出与两个既有公开项目相连。逐项列出案例、对照、完整任务、交互和验证；已存在的研究与尚未执行的任务分开。
+
+[Awesome Opus Videos完整三案例专题](https://yydshly.github.io/20261115_codex_project/demos/0031-creative-tools-hub/studies/opus.html)：包含@LexnLin的倒悬建筑与瀑布、@anduraio的绘画感与风、@NathanWilbanks_的火与烟。逐项保留原作／站方复刻播放器、具体价值、参考原文、我们的目标与完整改写提示词；改写仍为未执行草案。
+
 ## 我们形成的理解与价值
 
 这些库覆盖参考分析、素材、模型生成、动作、视频编排、三维空间和工作方法。PixelFX提供像素动态，GSAP控制已有对象怎样动，ComfyUI组织模型步骤，Blender MCP连接操作，Three.js渲染实时空间，Skills保存工作说明与资料。
@@ -37,7 +41,7 @@ SHA-256：`e41c8fdbdf549304220d70487aa102d532c85ca87bc9f52538c721a221ae7c7f`。
 | 构建三维空间 | Blender MCP、Three.js |
 | 改设计，沉淀方法 | Unslop、Impeccable、Anthropic Skills |
 
-公开页自包含15项阅读内容、15份阶段资料及本库三段试制视频，不依赖未发布项目目录或其他本机服务。完整Remotion图谱沿用原有公开入口；作者原视频保留原站播放和来源，不复制完整原片。
+公开页保留15项用途总览，接入原网页、多案例与交互、43份研究／比较／任务全文、228个必要源文件及13个本地研究视频文件。视频中11个为本站试制或对照，另两段为明确署名的CC BY4.0作者节选研究对照；不复制完整作者影片。Remotion／Skills复用0001公开图谱，Three.js复用0012已公开世界；不依赖其他本机服务。
 
 ## 实测与边界
 
@@ -49,15 +53,17 @@ HyperFrames缩图取自官方讲解片42.6秒；GSAP和Blender图继续明确标
 
 ## 构建与复核
 
-`scripts/build.py --publication`使用Python标准库导出静态站点，从带包级和逐文件SHA-256的Release归档恢复三段**本库试制视频**。不会安装Pillow、调用模型、运行上游技能或重绘引导图。
+`scripts/build.py --publication`使用Python标准库导出静态站点，从带包级和逐文件SHA-256的两份Release归档恢复13个研究视频文件。`scripts/build_details.py`按`research-coverage.json`逐项校验并保留原专题，生成研究全文、资料目录和覆盖清单。不会安装Pillow、调用模型、运行上游技能或重绘引导图。
 
 ```powershell
 python projects/0031-creative-tools-hub/scripts/build.py --publication
 python projects/0031-creative-tools-hub/scripts/check_publication.py
 ```
 
-可用`--media-archive <本机归档>`指定已有媒体包，仍执行全部哈希校验。站点只复制明确白名单，排除缓存、日志、本机会话与完整第三方工程。`dist/`与媒体ZIP不提交Git；视频通过Release归档恢复。
+可用`--media-archive <本机归档>`及`--detail-media-archive <补充归档>`指定已有媒体包，仍执行全部哈希校验。站点只复制明确清单，排除缓存、日志、本机会话与完整第三方工程。被排除的历史工程引用逐项公开说明，不再统一抹为“阶段工程记录”。`dist/`与媒体ZIP不提交Git；视频通过Release归档恢复。新增完整资料后项目预算为96MiB，当前约65MB。
 
 更新研究文字时编辑research.json。可选的`scripts/render_local.py`用于本机继续整理图文，需要Pillow和微软雅黑；本轮发布不执行它，原图哈希由发布检查锁定。
 
 网页已公开部署，登记表demo_url在正式页面验证通过后回填。提交、Actions与上线交互验收见[发布记录](publication.md)和[首次线上核验](online-verification.json)。
+
+本次完整性修复的[源资料清单](research-coverage.json)与[验证记录](complete-verification.json)分别保留。在总库根目录运行`python projects/0031-creative-tools-hub/scripts/audit_sources.py --source-root <原研究项目目录>`可只读对比原项目；新增或变更的正文／案例／网页／素材会列为待复核，未提供原项目时不会假称完成源资料核对。

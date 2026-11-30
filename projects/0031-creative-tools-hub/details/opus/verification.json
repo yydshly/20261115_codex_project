@@ -1,0 +1,289 @@
+{
+  "date": "2026-11-16",
+  "source": "https://github.com/yihui-dev/awesome-opus5-5-videos",
+  "commit": "92aee2f586ac0715cb3cbcb6384834f98a33383d",
+  "dataSha256": "1730416fe1e036fac54fb40a7d939fad439649abda9e7e56fd91fc6134933f51",
+  "counts": {
+    "records": 703,
+    "nonemptyPromptField": 703,
+    "markedPartial": 207,
+    "notMarkedPartial": 496,
+    "hasRemakeAndUrl": 418,
+    "withoutRemake": 285,
+    "uniqueNormalizedTexts": 683,
+    "duplicateTextGroups": 12,
+    "extraRecordsFromRepeatedText": 20,
+    "categories": {
+      "explainer": 116,
+      "motion": 369,
+      "interactive": 101,
+      "3d": 117
+    },
+    "uniqueSlugs": 703,
+    "originalPostLinks": 703
+  },
+  "scope": "Pinned data counts were audited. Consult browser and presentation fields for the separately dated playback/UI scope; no adapted prompt was executed.",
+  "interpretation": [
+    "A nonempty prompt field may contain a post description rather than a complete instruction.",
+    "496 means not marked partial, not manually certified complete.",
+    "418 means a recorded remake URL, not 418 playback or reproduction tests.",
+    "Text deduplication folds NFKC, case and whitespace only; it does not infer plagiarism or visual similarity."
+  ],
+  "browser": {
+    "date": "2026-11-17",
+    "played": true,
+    "scope": "Selected portions of the three original and three publisher-remake videos, observed via CUA. No audio review or frame-by-frame full-film audit.",
+    "cases": [
+      {
+        "slug": "lexnlin-241739",
+        "date": "2026-11-17",
+        "originalTime": 17.52,
+        "remakeTime": 17.9,
+        "readyState": 4,
+        "method": "CUA playback and visible frame observation; selected portions, not a complete frame-by-frame review."
+      },
+      {
+        "slug": "anduraio-570761",
+        "date": "2026-11-17",
+        "originalTime": 16.49,
+        "remakeTime": 16.7,
+        "readyState": 4,
+        "method": "CUA playback and visible frame observation; selected portions, not a complete frame-by-frame review."
+      },
+      {
+        "slug": "nathanwilbanks-981110",
+        "date": "2026-11-17",
+        "originalTime": 31.57,
+        "remakeTime": 31.06,
+        "readyState": 4,
+        "method": "CUA playback and visible frame observation; selected portions, not a complete frame-by-frame review."
+      }
+    ],
+    "historicalAttempt": {
+      "date": "2026-11-16",
+      "played": false,
+      "rejection": "Automatic approval review failed to initialize because the environment reported insufficient disk space (os error 112). The Skillry browser action was not executed; no browser workaround was attempted."
+    },
+    "localPreview": "https://yydshly.github.io/20261115_codex_project/demos/0031-creative-tools-hub/studies/opus.html"
+  },
+  "selectedCases": [
+    {
+      "slug": "lexnlin-241739",
+      "author": "LexnLin",
+      "post_url": "https://x.com/LexnLin/status/2103194052850241739",
+      "skillry_url": "https://skillry.dev/ai-videos/opus-5-5/lexnlin-241739",
+      "prompt_partial": false,
+      "has_remake": true,
+      "category": "interactive",
+      "tech_tags": [
+        "threejs",
+        "shader"
+      ],
+      "characterCount": 602,
+      "wordCount": 82,
+      "promptFile": "https://github.com/yihui-dev/awesome-opus5-5-videos/blob/92aee2f586ac0715cb3cbcb6384834f98a33383d/prompts/lexnlin-241739.md",
+      "title": "一个值得慢慢探索的世界",
+      "shortTitle": "01 · 三维世界",
+      "type": "空间与镜头",
+      "sourceType": "指令式描述 · 上游未标为节选",
+      "excerpt": "Create a cinematic browser-based 3D world that can be explored freely with a camera",
+      "sourceSummary": "原文要求自由探索的浏览器三维世界，用宏大景观、奇异建筑与遗迹形成神秘、惊叹的观看体验；强调氛围、构图与视觉发现。它没有具体交付预算和验收方式。",
+      "effect": "实播片段里能看到悬浮的巨大建筑、山谷、树木、瀑布与移动镜头，建筑作为地标组织前后空间。",
+      "comparison": "站方复刻保留了悬浮建筑、山地和瀑布的方向；所观察片段的建筑表面、植被与地形细节更简化。相近的创意描述，仍会产生不同的画面。",
+      "value": "帮助我们先定义“人在世界里怎样观看”，再安排地标与空间关系。可以借来组织我们的庭院和镜头，不必照搬宏大奇观。",
+      "goal": "做一个人愿意停留的小型雨后庭院，让观众沿人物的注意，感受雨滴、湿石与水面的联系。",
+      "changes": [
+        [
+          "自由镜头与视觉发现",
+          "保留：缓慢环看，并增加固定机位，便于比较修改。"
+        ],
+        [
+          "宏大建筑、奇异遗迹与史诗感",
+          "改为：一屋、一径、一池、两树；以亲近自然的停留体验为中心。"
+        ],
+        [
+          "宽泛的氛围要求",
+          "补充：雨的遮挡、涟漪、湿润反光、人物回应与15秒验收。"
+        ]
+      ],
+      "prompt": "在浏览器里制作一个可以缓慢观察的小型 3D 雨后庭院，先交付可运行小样和一段 15 秒固定机位演示。\n\n体验：一个人因为喜欢雨后空气而在屋檐边停下，伸手感受最后几滴雨，视线转向水池；镜头沿他的注意展开庭院，保留愿意停留的亲近感。\n范围：一间小屋、一条石径、一处浅水池、两棵树和一位原创人物。保持可信的比例、材质和光照。\n环境：提供干燥、下雨、雨后三种可切换状态。屋檐遮挡雨；雨滴落水产生涟漪；叶尖滴水；湿石路反光。同一场雨的方向、强度与水面反馈保持连贯。\n镜头：允许缓慢环看，另保留一个可复用的固定机位。15秒演示从人物接雨开始，再把注意转向水纹、石径和庭院整体。\n验收：给出同机位的干燥与雨后对照，检查屋檐下是否误下雨、涟漪是否来自落点、湿润是否改变材质。记录运行环境、实测帧率、素材来源、未完成项和下一轮修改耗时。\n先完成上述范围，再根据实看结果决定扩展。",
+      "media": {
+        "original": "https://media.skillry.dev/opus-5-5/lexnlin-241739/original.mp4",
+        "remake": "https://media.skillry.dev/opus-5-5/lexnlin-241739/remake.mp4",
+        "poster": "https://media.skillry.dev/opus-5-5/lexnlin-241739/original.cb53056c77.webp",
+        "remakePoster": "https://media.skillry.dev/opus-5-5/lexnlin-241739/remake.25578cbc6a.webp",
+        "originalDuration": "1:24",
+        "remakeDuration": "1:00",
+        "source": "Public video elements observed on the linked Skillry page; no local media copy."
+      },
+      "playbackObservation": {
+        "date": "2026-11-17",
+        "originalTime": 17.52,
+        "remakeTime": 17.9,
+        "readyState": 4,
+        "method": "CUA playback and visible frame observation; selected portions, not a complete frame-by-frame review."
+      },
+      "adaptationStatus": "Draft only; not executed or rendered."
+    },
+    {
+      "slug": "anduraio-570761",
+      "author": "anduraio",
+      "post_url": "https://x.com/anduraio/status/2103860609712570761",
+      "skillry_url": "https://skillry.dev/ai-videos/opus-5-5/anduraio-570761",
+      "prompt_partial": true,
+      "has_remake": true,
+      "category": "interactive",
+      "tech_tags": [
+        "threejs",
+        "shader",
+        "canvas"
+      ],
+      "characterCount": 442,
+      "wordCount": 76,
+      "promptFile": "https://github.com/yihui-dev/awesome-opus5-5-videos/blob/92aee2f586ac0715cb3cbcb6384834f98a33383d/prompts/anduraio-570761.md",
+      "title": "风怎样经过草地与一个人",
+      "shortTitle": "02 · 绘画感与风",
+      "type": "风格与自然回应",
+      "sourceType": "作者系列介绍 · 上游标为不完整",
+      "excerpt": "Painterly stylised 3D. Soft cel shading, wind in the grass, hazy blue distance, hand-painted skies.",
+      "sourceSummary": "原文介绍同一人物、同一世界的系列浏览器游戏，给出绘画感三维、柔和卡通明暗、草中之风、蓝色雾远景与手绘天空等风格线索；没有公开完整制作指令。",
+      "effect": "实播中可见骑马人物、草地、围栏、树木和暖色天空。近景草地与远山形成层次，人物和环境保持统一的卡通轮廓与色彩。",
+      "comparison": "站方复刻保留了骑马、草地、暖色天空与轮廓线；所观察片段中树的几何轮廓、草的密度和空间布局有差异。这里能参考风格，不能由此推定相同运动系统。",
+      "value": "把“绘画感”拆成明暗、轮廓、颜色与远近层次，再把“风”写成草木和衣料的具体回应。这能帮助我们写出可检查的风格要求。",
+      "goal": "做一段 20 秒的草地自然短片：人物因喜欢迎风而停步，注意力从衣角移向草浪，最后展开整片田野。",
+      "changes": [
+        [
+          "绘画感三维、柔和明暗与朦胧远景",
+          "保留：统一的原创人物、低饱和颜色和可辨的近中远层次。"
+        ],
+        [
+          "骑马游戏与挑战字幕",
+          "改为：步行停留的自然体验，动作围绕人物与风的关系展开。"
+        ],
+        [
+          "草中有风这一风格线索",
+          "补充：同一阵风依次影响衣角、近草和树冠，并规定镜头交接。"
+        ]
+      ],
+      "prompt": "制作一段 20 秒、16:9 的绘画感 3D 草地短片，表达一个人愿意停下感受风的自在。先做小范围可运行场景，再导出预览。\n\n人物：一位原创成年旅人，穿素色外套，因喜欢迎风的感觉而停步，轻微转身迎风；动作克制。\n场景：一条草地小径、一棵树、远处低山。柔和卡通明暗、低饱和草绿、暖灰天空、略带蓝灰的远景；人物和环境采用一致的绘画处理。\n自然：一阵风先掀动人物衣角，再压低身边的草，草浪向树下传递，树冠随后响应。保持可读的风向和先后节奏，避免所有草同时同幅摇摆。\n镜头：0—5秒建立停步迎风的关系；5—12秒沿人物视线接到草浪；12—20秒缓慢展开树与田野，让人物退到画面边缘，保留他带来的自在感。\n验收：不用“风”的字幕也能看懂风从哪里来、经过什么；人物动作确实与风有关。保留固定机位的无风/有风对照。记录运行环境、素材来源、未完成项及修改耗时。",
+      "media": {
+        "original": "https://media.skillry.dev/opus-5-5/anduraio-570761/original.mp4",
+        "remake": "https://media.skillry.dev/opus-5-5/anduraio-570761/remake.mp4",
+        "poster": "https://media.skillry.dev/opus-5-5/anduraio-570761/original.0a8c19ca2d.webp",
+        "remakePoster": "https://media.skillry.dev/opus-5-5/anduraio-570761/remake.5b69654754.webp",
+        "originalDuration": "0:30",
+        "remakeDuration": "0:30",
+        "source": "Public video elements observed on the linked Skillry page; no local media copy."
+      },
+      "playbackObservation": {
+        "date": "2026-11-17",
+        "originalTime": 16.49,
+        "remakeTime": 16.7,
+        "readyState": 4,
+        "method": "CUA playback and visible frame observation; selected portions, not a complete frame-by-frame review."
+      },
+      "adaptationStatus": "Draft only; not executed or rendered."
+    },
+    {
+      "slug": "nathanwilbanks-981110",
+      "author": "NathanWilbanks_",
+      "post_url": "https://x.com/NathanWilbanks_/status/2103881538592981110",
+      "skillry_url": "https://skillry.dev/ai-videos/opus-5-5/nathanwilbanks-981110",
+      "prompt_partial": true,
+      "has_remake": true,
+      "category": "explainer",
+      "tech_tags": [
+        "threejs",
+        "shader",
+        "audio"
+      ],
+      "characterCount": 1078,
+      "wordCount": 199,
+      "promptFile": "https://github.com/yihui-dev/awesome-opus5-5-videos/blob/92aee2f586ac0715cb3cbcb6384834f98a33383d/prompts/nathanwilbanks-981110.md",
+      "title": "火的真实感，来自哪些关系",
+      "shortTitle": "03 · 火与烟",
+      "type": "写实质感与复核",
+      "sourceType": "作者效果与流程说明 · 上游标为不完整",
+      "excerpt": "the most realistic fire it could build using ONLY javascript",
+      "sourceSummary": "作者介绍用 JavaScript 制作火与烟，提到体积烟、火焰颜色、离线镜头与反复看帧修改。它是一段结果与流程说明，未给出完整仿真代码；帧率和物理真实性等属于作者声明。",
+      "effect": "实播片段可见暗处的木柴火堆、向上升起的烟，火光照亮附近石块和地面。亮暗、烟的轮廓与镜头距离共同形成质感。",
+      "comparison": "站方复刻也有火堆、烟、石圈和近景；所观察片段中火焰亮部更集中，木柴形状、火星和地面照明不同。看起来像火，不等于证明了物理仿真或性能。",
+      "value": "给“写实火焰”建立视觉检查项：火焰层次、烟的消散、受光的地面与木柴。还可借鉴看帧、指出具体问题、再修改的工作方式。",
+      "goal": "在我们的庭院夜景中做一个小火盆，以火光与人的停留建立温度感，先验证火、烟与周围物体的关系。",
+      "changes": [
+        [
+          "尽量写实的火与烟",
+          "保留：烟向上消散，火焰有亮暗层次，光照影响周围物体。"
+        ],
+        [
+          "大型技术与性能声明",
+          "改为：一个小火盆的可观察目标，性能以本机实测记录为准。"
+        ],
+        [
+          "反复看帧修改的流程",
+          "补充：固定机位开火/关火对照、缺陷清单与一次修改记录。"
+        ]
+      ],
+      "prompt": "在已有 3D 庭院夜景中增加一个小火盆，交付一段 15 秒固定机位小样，目标是让人感到火的温度与庭院的安静。\n\n画面：一位原创人物在火盆旁停下，把手靠近火光；镜头随后把注意交给火、烟和被照亮的石面。人物动作简短，不遮住火。\n火焰：有明亮核心与较暗外缘，形状持续变化，不循环出明显重复花纹。\n烟与环境：烟从热源向上升起，随微风缓慢偏移并逐渐散开；火光随燃烧明暗改变木柴、石面和人物近侧的亮度，远处仍保持夜色。\n范围：一个火盆、少量木柴、一圈石块与现有庭院局部。采用适合当前环境的实现方法，明确说明实际方法，不把视觉近似称为已验证的物理仿真。\n验收：同机位比较开火/关火；检查火焰是否贴片感明显、烟是否像硬块、地面是否只有固定橙色圆斑。选3个时间点看帧，列出最显眼的问题，完成一次针对性修改并记录耗时。记录设备、分辨率、实测帧率和素材来源。",
+      "media": {
+        "original": "https://media.skillry.dev/opus-5-5/nathanwilbanks-981110/original.mp4",
+        "remake": "https://media.skillry.dev/opus-5-5/nathanwilbanks-981110/remake.mp4",
+        "poster": "https://media.skillry.dev/opus-5-5/nathanwilbanks-981110/original.5401acd5a9.webp",
+        "remakePoster": "https://media.skillry.dev/opus-5-5/nathanwilbanks-981110/remake.759f63af9d.webp",
+        "originalDuration": "0:38",
+        "remakeDuration": "0:39",
+        "source": "Public video elements observed on the linked Skillry page; no local media copy."
+      },
+      "playbackObservation": {
+        "date": "2026-11-17",
+        "originalTime": 31.57,
+        "remakeTime": 31.06,
+        "readyState": 4,
+        "method": "CUA playback and visible frame observation; selected portions, not a complete frame-by-frame review."
+      },
+      "adaptationStatus": "Draft only; not executed or rendered."
+    }
+  ],
+  "presentation": {
+    "date": "2026-11-17",
+    "order": [
+      "original effect",
+      "specific value",
+      "source excerpt and independent summary",
+      "our goal",
+      "reference-to-adaptation mapping",
+      "our complete adapted prompt"
+    ],
+    "adaptedPrompts": 3,
+    "adaptedPromptsExecuted": 0,
+    "mediaDelivery": "Remote public URLs observed on the source pages; no local video/poster download.",
+    "localUiChecks": [
+      "Original LexnLin video advanced past 32 seconds; readyState 4.",
+      "Three case titles, goals, source types and prompts switch together.",
+      "Publisher remake source loads when its details are expanded.",
+      "Switching cases pauses previous playback and collapses remake.",
+      "Nathan prompt selection: 368 of 368 characters.",
+      "390px viewport: document scrollWidth375, no horizontal overflow; visible original poster and all three tabs.",
+      "1280px viewport: document scrollWidth1265, no horizontal overflow.",
+      "No captured browser console errors in the final preview.",
+      "Preview marked as deliverable and displayed to the user; viewport override reset."
+    ],
+    "registryCheck": "passed:21 current projects; registry and generated README in sync",
+    "limitations": [
+      "File URL cannot be controlled by browser URL policy; local HTTP preview used instead.",
+      "Initial restricted-shell loopback server was unavailable; replaced with approved loopback-only server.",
+      "No adapted prompt has been executed; no new media rendered."
+    ]
+  },
+  "webStaticCheck": {
+    "inlineJavaScriptSyntax": "passed: node --check",
+    "embeddedCuratedData": "passed: matches selected-cases.json",
+    "remoteScripts": 0,
+    "automaticPlayback": false,
+    "mediaPolicy": "Original video metadata/poster remote; publisher remake video is lazy-loaded when opened.",
+    "sourceExcerpts": "passed: exact substring of pinned source; each at most25 English words",
+    "readingOrder": "passed: original video before value, source, goal and adapted prompt"
+  },
+  "dataToMarkdownFileMatch": true,
+  "markdownFileCount": 703
+}

@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light"><title>Anthropic Skills · 把工作方法变成可复用技能</title><link rel="stylesheet" href="styles.css"><script src="app.js" defer></script></head>
+<body><main>
+<nav aria-label="页面导航"><span>工具研究手记</span><a href="https://github.com/anthropics/skills" target="_blank" rel="noopener noreferrer">Anthropic 官方仓库</a></nav>
+<header><p class="eyebrow">Anthropic Skills</p><h1>把工作方法变成可复用技能</h1><p class="lead">先看官方发布的网页对照，再看它怎样帮助我们反复做好同一类工作。</p></header>
+<section aria-labelledby="effects-title">
+<h2 id="effects-title">先看作者的效果</h2>
+<p class="note">Anthropic 官方文章，2025 年 11 月 12 日。这是历史示例；不是本轮运行结果，也不是当前仓库提交的重测。</p>
+<div class="choices" aria-label="选择官方对照案例"><button type="button" data-case="saas" aria-pressed="true">项目管理首页</button><button type="button" data-case="blog" aria-pressed="false">博客页面</button></div>
+<div class="comparison">
+<figure><div class="image-surface"><img id="before" class="loading" src="https://assets.claude.com/5096e4e90054d8456dce2c8caa8c39e55e912119.png" alt="官方未使用技能的项目管理首页：浅底、紫色渐变标题和界面占位图"></div><figcaption><strong>未使用技能</strong><span id="before-desc">浅底、紫色强调，左侧标题配右侧界面占位图。</span><a id="before-link" href="https://assets.claude.com/5096e4e90054d8456dce2c8caa8c39e55e912119.png" target="_blank" rel="noopener noreferrer">查看完整原图</a></figcaption></figure>
+<figure><div class="image-surface"><img id="after" class="loading" src="https://assets.claude.com/0b9a125ecab8f3a75aaf877ac838dc371185ed5e.png" alt="官方使用技能的项目管理首页：深底、宽大的居中标题与彩色光晕"></div><figcaption><strong>使用前端设计技能</strong><span id="after-desc">深色背景和光晕，大标题成为首屏中心。</span><a id="after-link" href="https://assets.claude.com/0b9a125ecab8f3a75aaf877ac838dc371185ed5e.png" target="_blank" rel="noopener noreferrer">查看完整原图</a></figcaption></figure>
+</div>
+<p id="media-status" class="note" role="status">正在加载官方原图……</p>
+<p id="observation" class="observation">可见变化：标题的大小、形状、位置和背景组织都变了。两版品牌名也不同，因此应当作为两次生成的设计差异来理解，不能据此推断同一网页的返修过程。</p>
+<p class="credit">图片 © Anthropic，远程引用，未保存副本。<a href="https://claude.com/resources/articles/improving-frontend-design-through-skills" target="_blank" rel="noopener noreferrer">官方文章与公开提示词</a>。作者称各组使用相同任务提示，后一版额外加入技能。本轮只观察图片；没有独立重跑、评估业务功能或测量省时。静态图也不能证明动画效果。</p>
+</section>
+<section class="study" aria-labelledby="value-title"><h2 id="value-title">对我们最有用的地方</h2>
+<p class="statement">把我们反复确认的做事方式保存下来，让助手遇到相似任务时有明确的工作依据。</p>
+<p>例如你已经多次明确：研究一个库，要先展示作者效果，再说对我们的价值；参考文字、我们的目标和改写也要分清。把这些要求整理成技能，下次研究就能复用这套顺序与检查点，减少重新解释。</p>
+<div class="workflow" aria-label="我们的研究流程"><span>作者效果与出处</span><b>→</b><span>我们的用途与取舍</span><b>→</b><span>原创任务与实际验证</span></div>
+<p>它提供的是一组官方技能范例。技能可以包含做事说明、参考材料和可执行脚本；真正的网页、文档或视频仍由助手配合相应工具制作。对我们，先参考组织方法，挑反复出现的任务整理，比一次引入整套更合适。</p>
+<table><thead><tr><th>我们的重复工作</th><th>可以保存什么</th><th>仍需实际检查什么</th></tr></thead><tbody>
+<tr><td>库研究页</td><td>效果优先的顺序、来源格式、原文与改写的边界</td><td>素材能否打开，说明是否对应画面</td></tr>
+<tr><td>短片与世界场景</td><td>已确认的风格、分镜要求、改稿记录和验收步骤</td><td>生成工具、镜头连续性、成片与修改耗时</td></tr>
+<tr><td>文档与页面交付</td><td>模板、导出办法、文件与链接检查脚本</td><td>真实内容、渲染结果、交互和运行依赖</td></tr>
+</tbody></table>
+<p class="note">这些是本库对应用途的判断，还没有通过同任务有／无技能实验确认收益。Unslop、Impeccable偏重界面设计任务；这里展示的是更广泛的技能组织方式，三者存在重叠。</p>
+</section>
+<section class="study" aria-labelledby="mechanism-title"><h2 id="mechanism-title">它怎样工作</h2>
+<p>可以把技能理解成一份按需查阅的工作手册。官方工程文章介绍了逐层读取的方式：</p>
+<div class="choices" aria-label="选择技能层次"><button type="button" data-layer="metadata" aria-pressed="true">先识别任务</button><button type="button" data-layer="instructions" aria-pressed="false">再读工作说明</button><button type="button" data-layer="resources" aria-pressed="false">需要时取资料与脚本</button></div>
+<div id="layer-detail" class="detail" aria-live="polite"><h3>名称与用途说明</h3><p>先用简短的名称和描述判断是否相关。例如“库研究页”技能说明何时使用、会交付什么。</p><p class="note">本库原创原理说明，并非本轮安装或执行记录。</p></div>
+<p>脚本适合处理可重复的机械步骤；风格判断、事实核对和工具选择仍需结合任务。读取哪些文件、能否执行脚本，也取决于宿主支持、可用工具与依赖，不能只复制一个目录就认定可以运行。</p>
+<p class="links"><a href="https://www.anthropic.com/research/equipping-agents-for-the-real-world-with-agent-skills" target="_blank" rel="noopener noreferrer">官方机制说明</a><a href="../assets/overview.svg" target="_blank">本库原理引导图</a></p>
+</section>
+<section class="study" aria-labelledby="examples-title"><h2 id="examples-title">从官方范例能参考什么</h2>
+<table><thead><tr><th>范例</th><th>可参考的组织方法</th><th>本轮范围</th></tr></thead><tbody>
+<tr><td><a href="https://github.com/anthropics/skills/blob/e4bb5d960d87126ff3b3a8af1a104b7db67560ba/skills/frontend-design/SKILL.md" target="_blank" rel="noopener noreferrer">frontend-design</a></td><td>围绕具体内容确定设计方向，再检查与任务是否一致</td><td>读说明；历史图片不能代表当前文本的效果</td></tr>
+<tr><td><a href="https://github.com/anthropics/skills/blob/e4bb5d960d87126ff3b3a8af1a104b7db67560ba/skills/pdf/SKILL.md" target="_blank" rel="noopener noreferrer">pdf</a></td><td>把一般操作与表单等专门资料分开，按任务引用</td><td>读入口说明，未处理或生成PDF</td></tr>
+<tr><td><a href="https://github.com/anthropics/skills/blob/e4bb5d960d87126ff3b3a8af1a104b7db67560ba/skills/webapp-testing/SKILL.md" target="_blank" rel="noopener noreferrer">webapp-testing</a></td><td>把检查步骤与服务器辅助脚本放在一起</td><td>读说明，未运行上游脚本</td></tr>
+</tbody></table>
+<p>对我们最直接的参考是“工作说明＋按需资料＋重复检查”。现有页面和文档已有约定时，应先沿用并补足，不为了使用技能而重建一遍。</p>
+</section>
+<section class="study" aria-labelledby="reference-title"><h2 id="reference-title">作者参考文字</h2>
+<p>2025年的官方文章公开了前端设计指导片段，围绕字体、配色、动效与背景说明目标。完整原文在文章中；本页不把它当成全部生成会话。</p>
+<blockquote lang="en">the brief's own words always win</blockquote>
+<p class="note">上句节选自本轮固定提交的 frontend-design 说明，意为“任务中明确的要求优先”。这是当前仓库文字，与2025年的示例提示词分开记录。<a href="https://github.com/anthropics/skills/blob/e4bb5d960d87126ff3b3a8af1a104b7db67560ba/skills/frontend-design/SKILL.md" target="_blank" rel="noopener noreferrer">查看原文</a></p>
+<h3>我们的目标与取舍</h3>
+<p>目标是稳定产出易理解、能回查的研究页。保留明确任务和分步检查；把官方示例里的审美方向换成我们已确认的页面风格；新增效果来源、验证状态和改稿记录。不会把“使用技能”本身当成质量证据。</p>
+<div class="prompt"><h3>整理后的原创任务草案</h3><p>用于说明我们可以怎样复用工作方法；尚未执行，也未写成或安装全局技能。</p>
+<label class="sr-only" for="brief">原创研究页任务草案</label><textarea id="brief" readonly>请在现有研究总库中整理指定项目，沿用已确认的页面风格与索引规则。
+
+先展示作者可访问的实际效果，注明出处、日期与观察范围；没有演示时说明原理，不虚构素材或成片。
+
+结合画面解释它对我们的一项具体用途：解决什么重复工作，需要什么工具，还要检查什么。区分作者声明、我们的推断和实际验证。
+
+若参考提示词或说明，分别展示原文短节选与出处、我们的目标、保留与改变的要求，以及原创改写。没有公开的输入直接说明；未执行的改写标为草案。
+
+只修改本项目及必要索引。页面保留来源、署名、素材加载失败提示和可用原图入口。用本机现有工具检查切换、键盘操作及手机布局，记录验证结果。
+
+重复的文件、索引和链接检查优先复用现有脚本；需要新脚本时只处理明确步骤。完成后报告实际产物与未验证部分，不估算未经测量的提升或省时。</textarea>
+<button id="select-brief" type="button">全选草案文字</button><output id="brief-status" aria-live="polite"></output></div>
+</section>
+<details class="scope"><summary>来源、版本与本轮验证范围</summary><p>2026-11-17读取仓库提交 e4bb5d960d87126ff3b3a8af1a104b7db67560ba（2026-11-16）。阅读README、模板及三个范例入口，核对部分许可。官方历史图片和当前源码分别记录。</p><p>本轮建立静态研究页并检查阅读交互；未安装Anthropic技能、运行上游脚本、重跑作者生成、制作真实技能或测量改稿收益。上游文件仅作为研究资料。</p><p>已核对frontend-design、pdf与skill-creator在该提交的LICENSE.txt为Apache-2.0；许可副本随项目保留。这不替代对其他文件或网站素材逐项核对。官方图片仅远程展示，不推定可任意再分发。</p><p><a href="../source-notes.json">来源记录</a> · <a href="../verification.json">本轮验证</a> · <a href="../UPSTREAM-LICENSE.txt">所核对技能的许可副本</a></p></details>
+<footer><a href="https://github.com/anthropics/skills" target="_blank" rel="noopener noreferrer">官方仓库</a><a href="https://claude.com/resources/articles/improving-frontend-design-through-skills" target="_blank" rel="noopener noreferrer">官方效果文章</a><a href="../README.md">研究记录</a><p>中文解释、原理图与任务草案由本库整理。仅本机研究页，未公开发布。</p></footer>
+<noscript>JavaScript未启用：项目管理首页的官方对照图与正文仍可阅读，切换案例和选择草案需启用脚本。</noscript>
+</main></body></html>
+

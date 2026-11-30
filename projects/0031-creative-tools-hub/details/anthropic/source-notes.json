@@ -1,0 +1,76 @@
+{
+  "checked_at": "2026-11-17",
+  "repository": "https://github.com/anthropics/skills",
+  "commit": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba",
+  "commit_date": "2026-11-16T14:22:47Z",
+  "history_note": "Official frontend example images were published in a 2025-11-12 article. They are not a rerun of this 2026 repository commit.",
+  "files_read": [
+    "README.md",
+    "template/SKILL.md",
+    "skills/frontend-design/SKILL.md",
+    "skills/pdf/SKILL.md",
+    "skills/webapp-testing/SKILL.md"
+  ],
+  "licenses_checked": [
+    "skills/frontend-design/LICENSE.txt",
+    "skills/pdf/LICENSE.txt",
+    "skills/skill-creator/LICENSE.txt"
+  ],
+  "sources": [
+    {
+      "url": "https://claude.com/resources/articles/improving-frontend-design-through-skills",
+      "date": "2025-11-12",
+      "kind": "official historical output images and published guidance",
+      "observed": "Two design comparisons; author describes same task prompt with extra frontend skill. No independent reproduction."
+    },
+    {
+      "url": "https://www.anthropic.com/research/equipping-agents-for-the-real-world-with-agent-skills",
+      "date": "2025-10-16",
+      "kind": "official mechanism explanation",
+      "observed": "Progressive disclosure, extra resources, code execution; not locally tested here."
+    }
+  ],
+  "media": [
+    {
+      "role": "saas-before",
+      "url": "https://assets.claude.com/5096e4e90054d8456dce2c8caa8c39e55e912119.png",
+      "author": "Anthropic",
+      "date": "2025-11-12",
+      "redistribution": "remote reference only"
+    },
+    {
+      "role": "saas-after",
+      "url": "https://assets.claude.com/0b9a125ecab8f3a75aaf877ac838dc371185ed5e.png",
+      "author": "Anthropic",
+      "date": "2025-11-12",
+      "redistribution": "remote reference only"
+    },
+    {
+      "role": "blog-before",
+      "url": "https://assets.claude.com/9d54f9ef7943105e514ec63f9d609684a895f46d.png",
+      "author": "Anthropic",
+      "date": "2025-11-12",
+      "redistribution": "remote reference only"
+    },
+    {
+      "role": "blog-after",
+      "url": "https://assets.claude.com/c55b327ad4e7242889786067087a907c5ccf386c.png",
+      "author": "Anthropic",
+      "date": "2025-11-12",
+      "redistribution": "remote reference only"
+    }
+  ],
+  "quote": {
+    "text": "the brief's own words always win",
+    "path": "skills/frontend-design/SKILL.md",
+    "commit": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba"
+  },
+  "scope": {
+    "installed": false,
+    "upstream_scripts_executed": false,
+    "author_generation_reproduced": false,
+    "original_skill_created": false,
+    "original_brief_executed": false,
+    "published": false
+  }
+}

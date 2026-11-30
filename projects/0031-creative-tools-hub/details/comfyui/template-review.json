@@ -1,0 +1,54 @@
+{
+  "date": "2026-11-17",
+  "templateURL": "https://github.com/Comfy-Org/workflow_templates/blob/37da976016cf4a83105e66280f916d13fabc25ac/templates/video_wan2_2_14B_i2v.json",
+  "templateFormatVersion": 0.4,
+  "topLevelNodes": [
+    {
+      "id": 105,
+      "type": "MarkdownNote"
+    },
+    {
+      "id": 66,
+      "type": "MarkdownNote"
+    },
+    {
+      "id": 97,
+      "type": "LoadImage"
+    },
+    {
+      "id": 108,
+      "type": "SaveVideo"
+    },
+    {
+      "id": 129,
+      "type": "84e2cf3f-de93-40ef-ab22-b9375296917b"
+    }
+  ],
+  "subgraphs": [
+    {
+      "id": "84e2cf3f-de93-40ef-ab22-b9375296917b",
+      "name": "Image to Video (Wan2.2)",
+      "nodeCount": 30,
+      "nodeTypes": [
+        "WanImageToVideo",
+        "CreateVideo",
+        "ModelSamplingSD3",
+        "CLIPTextEncode",
+        "PrimitiveInt",
+        "VAEDecode",
+        "PrimitiveBoolean",
+        "VAELoader",
+        "CLIPLoader",
+        "UNETLoader",
+        "PrimitiveFloat",
+        "LoraLoaderModelOnly",
+        "KSamplerAdvanced",
+        "ComfySwitchNode",
+        "ComfyMathExpression"
+      ]
+    }
+  ],
+  "authorPromptExcerpt": "The white dragon warrior stands still, eyes full of determination and strength.",
+  "promptParaphrase": "官方提示词以白龙战士为主体，强调坚定姿态，并要求镜头接近或环绕。仅首句原文节选，完整提示词请读官方JSON。",
+  "status": "Read and summarized only. No template installed or executed. Default template settings are not claimed to be proven production settings for the published clip."
+}

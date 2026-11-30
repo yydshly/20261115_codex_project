@@ -1,0 +1,126 @@
+{
+  "date": "2026-11-16",
+  "node": "v22.15.0",
+  "checkedEffects": [
+    "fireflies",
+    "rain",
+    "ripples",
+    "campfire",
+    "petals",
+    "bloom"
+  ],
+  "checks": [
+    {
+      "name": "fireflies native equals upstream",
+      "passed": true,
+      "times": [
+        0,
+        0.7,
+        1.4
+      ]
+    },
+    {
+      "name": "rain native equals upstream",
+      "passed": true,
+      "times": [
+        0,
+        0.7,
+        1.4
+      ]
+    },
+    {
+      "name": "ripples native equals upstream",
+      "passed": true,
+      "times": [
+        0,
+        0.7,
+        1.4
+      ]
+    },
+    {
+      "name": "campfire native equals upstream",
+      "passed": true,
+      "times": [
+        0,
+        0.7,
+        1.4
+      ]
+    },
+    {
+      "name": "petals native equals upstream",
+      "passed": true,
+      "times": [
+        0,
+        0.7,
+        1.4
+      ]
+    },
+    {
+      "name": "bloom native equals upstream",
+      "passed": true,
+      "times": [
+        0,
+        0.7,
+        1.4
+      ]
+    },
+    {
+      "name": "garden seeded repeatability",
+      "passed": true
+    },
+    {
+      "name": "recolor changes actual pixels",
+      "passed": true
+    },
+    {
+      "name": "bloom one-shot is removed after completion",
+      "passed": true
+    },
+    {
+      "name": "clicked ripple stops and fades",
+      "passed": true
+    },
+    {
+      "name": "light buffer changes composite",
+      "passed": true
+    }
+  ],
+  "meanRainFrameMsInNode": 7.456,
+  "notMeasured": "browser FPS, physical rain collisions, Godot/Unity import, all244effects",
+  "upstreamChecks": {
+    "command": "node tools/check.mjs weather/fireflies water/ripples fire/campfire weather/rain weather/cherry-blossoms nature/healing-bloom",
+    "passed": 6,
+    "failed": 0,
+    "warnings": 0
+  },
+  "browser": {
+    "presetSwitches": [
+      "night",
+      "rain",
+      "petals",
+      "moon"
+    ],
+    "originalEffect": "campfire",
+    "palette": "moon selected and observed",
+    "speed": "0.4 selected and observed",
+    "pauseResume": true,
+    "reset": true,
+    "pondClick": "water ripple status observed",
+    "bloomClick": "flower status observed",
+    "viewport": {
+      "width": 390,
+      "height": 844,
+      "documentWidth": 375,
+      "horizontalOverflow": false
+    },
+    "consoleErrors": [],
+    "snapshotDownload": "timed out; optional button removed; offline rendered evidence retained"
+  },
+  "spriteSheet": {
+    "effect": "water/ripples",
+    "frames": 60,
+    "transparentPNG": true,
+    "asepriteJSON": true,
+    "engineImportTested": false
+  }
+}

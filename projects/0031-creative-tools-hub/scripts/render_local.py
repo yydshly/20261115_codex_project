@@ -13,6 +13,7 @@ INK="#29483c"; MUTED="#5b7052"; BG="#f3f1e8"; PALE="#e3e9d9"; LINE="#b8c6aa"; AC
 # Existing attributed thumbnails are inputs; publication never redraws the guide.
 def esc(x):return html.escape(str(x),quote=True)
 def deep(t):
+    if t["id"]=="opus":return "opus.html"
     if t["id"]=="lemo":return "../../0010-lemo-opuscar-trial/episodes/wind-in-the-garden/review.html"
     if t["id"]=="effectcraft":return "../../0014-effectcraft-trial/README.md"
     if t["project"].startswith("0001"):
@@ -33,7 +34,7 @@ def tool_card(t,n):
 <h3>{esc(t["name"])}</h3><p class="role">{esc(t["role"])}</p>
 <dl><div><dt>对我们的价值</dt><dd>{esc(t["value"])}</dd></div><div><dt>什么时候参考</dt><dd>{esc(t["when"])}</dd></div><div><dt>理解边界</dt><dd>{esc(t["avoid"])}</dd></div></dl>
 <p class="evidence"><span>{'本地制作／应用' if t["level"] in ["made","shared"] else "官方观察／资料"}</span>{esc(t["evidence"])}</p>
-<div class="tool-links"><a href="{esc(t["source"])}" target="_blank" rel="noopener noreferrer">作者效果／来源</a><a href="{esc(deep(t))}" target="_blank" rel="noopener noreferrer">深入专题</a></div>
+<div class="tool-links"><a href="{esc(t["source"])}" target="_blank" rel="noopener noreferrer">作者效果／来源</a><a href="{esc(deep(t))}" target="_blank" rel="noopener noreferrer">完整专题与资料</a></div>
 <details><summary>输入输出、参考后的目标与任务</summary><div class="expanded"><p class="io">{esc(t["input"])} <span>→</span> {esc(t["output"])}</p>{measured}<p><strong>我们的目标：</strong>{esc(t["goal"])}</p><p><strong>取舍与补充：</strong>{esc(t["adapt"])}</p><p class="small">下方为本库原创任务概括；完整参考原文、原始记录和较长任务书见专题。{esc(t["briefState"])}。</p><pre tabindex="0">{esc(t["brief"])}</pre>{video}<p class="small">许可与来源：{esc(t["license"])}。<a href="{esc(t["repo"])}" target="_blank" rel="noopener noreferrer">原仓库</a> · <a href="../../{t["project"]}/README.md" target="_blank">本库研究记录</a></p></div></details>
 </article>'''
 groups=[]

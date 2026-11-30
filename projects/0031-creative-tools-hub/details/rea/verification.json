@@ -1,0 +1,52 @@
+{
+  "date": "2026-11-17",
+  "commit": "07dd587119e884f7c50fbfae92e47840de86bea5",
+  "scope": "Pinned source and docs review plus selected author-media observation. No local Rea-Video analysis or generation.",
+  "authorComparison": {
+    "played": true,
+    "durationSeconds": 30.139002,
+    "width": 1280,
+    "height": 720,
+    "observedSeconds": [
+      0.162475,
+      29.234809
+    ]
+  },
+  "reportSample": "Published author10-shot report, own Chinese summary of first4 shots; not a newly produced report.",
+  "audioReviewed": false,
+  "cliInstalled": false,
+  "ownVideoAnalyzed": false,
+  "generatedReport": false,
+  "generatedVideo": false,
+  "mediaDownloaded": false,
+  "uiChecks": [
+    "Two author media tabs switch and play; no autoplay.",
+    "Case moment controls seek and pause: report sample at1.8s and4.6s.",
+    "All four shot buttons update title, visible description and one active selection.",
+    "Prompt selection covers all588 characters.",
+    "390x844 viewport: no horizontal overflow; default viewport restored."
+  ],
+  "staticChecks": {
+    "inlineJavaScriptSyntax": "node --check passed",
+    "embeddedData": "matches page-data.json",
+    "cases": 2,
+    "reportRows": 4,
+    "svg": "parsed XML",
+    "readingOrder": "author effect→value→outputs/principle→reference→goal→adaptation",
+    "remoteScripts": 0,
+    "autoplay": false
+  },
+  "localPreview": "https://yydshly.github.io/20261115_codex_project/demos/0031-creative-tools-hub/studies/rea.html",
+  "reportVideo": {
+    "played": true,
+    "durationSeconds": 19.05,
+    "width": 480,
+    "height": 854,
+    "observedSeconds": [
+      1.8,
+      4.6
+    ],
+    "observation": "Indoor person holding phone, then horizontal three-image composition. No original production process inferred as fact."
+  },
+  "registryCheck": "OK: 24 projects; registry and README are in sync."
+}

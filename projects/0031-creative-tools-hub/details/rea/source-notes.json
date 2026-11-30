@@ -1,0 +1,72 @@
+{
+  "date": "2026-11-17",
+  "repository": "https://github.com/JuneYaooo/rea-video",
+  "commit": "07dd587119e884f7c50fbfae92e47840de86bea5",
+  "docs": [
+    {
+      "url": "https://github.com/JuneYaooo/rea-video/blob/07dd587119e884f7c50fbfae92e47840de86bea5/README.md",
+      "purpose": "Purpose, author remakes and downstream generation boundary"
+    },
+    {
+      "url": "https://github.com/JuneYaooo/rea-video/blob/07dd587119e884f7c50fbfae92e47840de86bea5/docs/replicate.md",
+      "purpose": "Different production paths and explicit external generation / agent-written code"
+    },
+    {
+      "url": "https://github.com/JuneYaooo/rea-video/blob/07dd587119e884f7c50fbfae92e47840de86bea5/docs/videomd.md",
+      "purpose": "Report and layered VIDEO.md package"
+    },
+    {
+      "url": "https://github.com/JuneYaooo/rea-video/blob/07dd587119e884f7c50fbfae92e47840de86bea5/docs/cases/dual_role/report_en.md",
+      "purpose": "Actual published19-second mixed-clip report,10-shot timeline, per-shot inferences"
+    },
+    {
+      "url": "https://github.com/JuneYaooo/rea-video/blob/07dd587119e884f7c50fbfae92e47840de86bea5/docs/cases.md",
+      "purpose": "Case descriptions and source recompression warning"
+    },
+    {
+      "url": "https://github.com/JuneYaooo/rea-video/blob/07dd587119e884f7c50fbfae92e47840de86bea5/rea_video/pipeline.py#L87",
+      "purpose": "decompose: shot/audio/packaging measurements"
+    },
+    {
+      "url": "https://github.com/JuneYaooo/rea-video/blob/07dd587119e884f7c50fbfae92e47840de86bea5/rea_video/pipeline.py#L624",
+      "purpose": "finalize: reclassification and planning from stored signals and review"
+    },
+    {
+      "url": "https://github.com/JuneYaooo/rea-video/blob/07dd587119e884f7c50fbfae92e47840de86bea5/rea_video/videomd.py#L108",
+      "purpose": "Timeline separates seen and inferred made~/material~ fields"
+    },
+    {
+      "url": "https://github.com/JuneYaooo/rea-video/blob/07dd587119e884f7c50fbfae92e47840de86bea5/rea_video/videomd.py#L313",
+      "purpose": "Writes layered package and shot files"
+    }
+  ],
+  "media": [
+    {
+      "id": "comparison",
+      "url": "https://github.com/JuneYaooo/rea-video/raw/07dd587119e884f7c50fbfae92e47840de86bea5/docs/cases/remake/paper_compare.mp4",
+      "authorCredit": "JuneYaooo / Rea-Video author team; original and OiiOii versions included by the author for comparison.",
+      "duration": 30.139002,
+      "width": 1280,
+      "height": 720,
+      "observedSeconds": [
+        0.162475,
+        29.234809
+      ],
+      "observations": "Opening: four character-and-pencil compositions. Ending: warm paper scene in the first three panels, fox/aurora/starry scene in the replacement panel. Selected portions only; no audio review."
+    },
+    {
+      "id": "report-reference",
+      "url": "https://github.com/JuneYaooo/rea-video/raw/07dd587119e884f7c50fbfae92e47840de86bea5/docs/cases/videos/dual_role.mp4",
+      "scope": "Source clip for the published author report; local playback validation pending."
+    }
+  ],
+  "boundary": "Rea-Video produces breakdowns/plans. Author remakes use capsule-cinema and separate models. No local Rea-Video analysis or generation performed.",
+  "sourceDiscrepancy": "README overview says dialogue shots can share one generation; the detailed fixed report proposes4 generation units. This study does not use that count as evidence of actual cost or a guaranteed reproduction recipe.",
+  "status": {
+    "cliInstalled": false,
+    "ownVideoAnalyzed": false,
+    "generatedReport": false,
+    "generatedVideo": false,
+    "remoteMediaDownloaded": false
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "date": "2026-11-16",
+  "checks": [
+    "Complete the connected route: three lamps, cat, pier, flowers, bench and tea; every step stays on walkable ground.",
+    "All five places are discoverable.",
+    "Save and restore preserve progress; invalid coordinates, identifiers and duplicates are rejected.",
+    "Direct keyboard movement stops at the pier edge instead of entering water.",
+    "Rain waters the beds after eight seconds and extinguishes the fire; flowers persist after rain and event cleanup.",
+    "All 81 landmark pairs are connected and actually walked with frame intervals varying from 8 to 50 ms, including the curved pond shore regression.",
+    "Live renderer outputs a complete 320 × 180 RGBA frame."
+  ],
+  "journeysSeconds": {
+    "lamp-home": 5.5,
+    "cat": 0.53,
+    "lamp-pond": 2.27,
+    "pond": 1.27,
+    "lamp-hill": 6.37,
+    "flowers": 8.07,
+    "bench": 3.7,
+    "home": 2.93
+  },
+  "nodeMsPerFrame": 8.727,
+  "performanceScope": "Node simulation/render only, not browser FPS.",
+  "browser": {
+    "method": "Codex in-app browser: actual pointer, keyboard, controls, DOM and screenshot inspection",
+    "passed": true,
+    "checks": [
+      "Begin and use the map to walk to each of the three lamps; final lamp counter 3/3.",
+      "Meet the cat; see it follow on the ground, across the garden and to the hill.",
+      "Switch to rain; see umbrella, wet ground, pool ripples and the rain-waters-flowers notice.",
+      "Walk directly from the pool lamp to the hill after the curved-shore fix.",
+      "Switch to petals, visit the persistent flowers, return home and reach the warm-tea ending.",
+      "Reload and navigate away/back: lamp counter, five discoveries, flowers, cat bond and tea remain.",
+      "Sit on the bench; a held arrow key stands up and walks. Touch direction control also moves.",
+      "Pause overlay and resume; open and close the journal and map.",
+      "Legacy effect lab still loads all six effect cards and links back to the world."
+    ],
+    "mobile": {
+      "viewport": [
+        390,
+        844
+      ],
+      "documentWidth": 390,
+      "horizontalOverflow": false,
+      "controlsInspected": [
+        "map destinations",
+        "journal",
+        "touch direction buttons",
+        "interaction",
+        "weather"
+      ]
+    },
+    "temporaryViewportReset": true,
+    "finalConsoleWarningsOrErrors": [],
+    "screenshotNote": "Browser screenshots inspected through CUA; retained PNG and MP4 media are direct outputs of the shared world renderer, not browser screenshots."
+  },
+  "limitations": [
+    "No audio or indoor scene.",
+    "Rain shelter is a host mask; lighting is additive, not physical.",
+    "Local progress belongs to the current browser and this localhost origin."
+  ]
+}
