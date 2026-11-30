@@ -3,3 +3,7 @@
 /publication-checks.json
 __pycache__/
 *.log
+!details/lemo/episodes/wind-in-the-garden/vendor/
+!details/lemo/episodes/wind-in-the-garden/vendor/**
+!details/pixelfx/web/vendor/
+!details/pixelfx/web/vendor/**

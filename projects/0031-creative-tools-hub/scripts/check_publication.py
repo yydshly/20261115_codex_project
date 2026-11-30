@@ -2,7 +2,7 @@
 from pathlib import Path
 from html.parser import HTMLParser
 from urllib.parse import unquote, urlsplit
-import argparse, hashlib, json, re, struct
+import argparse, hashlib, json, os, re, struct, subprocess
 ROOT=Path(__file__).resolve().parents[1]
 GUIDE="e41c8fdbdf549304220d70487aa102d532c85ca87bc9f52538c721a221ae7c7f"
 class Page(HTMLParser):
@@ -21,7 +21,7 @@ class Page(HTMLParser):
         if tag=="script":self.in_case_data=False
 def sha(p):return hashlib.sha256(p.read_bytes()).hexdigest()
 def main():
-    parser=argparse.ArgumentParser();parser.add_argument("--site");args=parser.parse_args()
+    parser=argparse.ArgumentParser();parser.add_argument("--site");parser.add_argument("--require-tracked-sources",action="store_true");args=parser.parse_args()
     site=Path(args.site).resolve() if args.site else (ROOT/"dist").resolve()
     data=json.loads((site/"research.json").read_text(encoding="utf-8"))
     ids={t["id"] for t in data["tools"]}
@@ -76,11 +76,15 @@ def main():
     total=sum(p.stat().st_size for p in site.rglob("*") if p.is_file())
     if total>96*1024*1024:failures.append(["site","exceeds96MiB"])
     coverage=json.loads((site/"research-coverage.json").read_text(encoding="utf-8"))
+    tracked=None
+    if args.require_tracked_sources or os.environ.get('GITHUB_ACTIONS')=='true':
+        repo=ROOT.parents[1];tracked=set(subprocess.check_output(['git','ls-files','--','projects/0031-creative-tools-hub'],cwd=repo,text=True).splitlines())
     if {b["id"] for b in coverage["bundles"]}!=ids or coverage["source_projects"]!=14:failures.append(["coverage","library/source-project coverage differs"])
     for bundle in coverage["bundles"]:
         if not (site/"details"/bundle["id"]/"documents.html").is_file():failures.append([bundle["id"],"full document index missing"])
         for item in bundle["files"]:
             if not (site/item["path"]).is_file():failures.append([bundle["id"],item["path"],"captured artifact omitted"])
+            if tracked is not None and 'projects/0031-creative-tools-hub/'+item['path'] not in tracked:failures.append([item['path'],'source is present locally but absent from Git'])
         if bundle['kind']=='complete-export':
             native=(site/bundle['entry']).read_text(encoding='utf-8')
             legacy=(site/'studies'/(bundle['id']+'.html')).read_text(encoding='utf-8')
