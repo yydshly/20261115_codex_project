@@ -1,0 +1,79 @@
+{
+  "tag": "creative-tools-hub-complete-media-20261130",
+  "url": "https://github.com/yydshly/20261115_codex_project/releases/download/creative-tools-hub-complete-media-20261130/creative-tools-hub-complete-media-20261130.zip",
+  "sha256": "25c077ffbdca961b0617903784d2e04d3a9c358d3ca7a31bd08b3268eca6736b",
+  "bytes": 32966045,
+  "files": [
+    {
+      "path": "media/lemo-v1.mp4",
+      "sha256": "0a4d3a20d479e6e336c5c8ea92c1c283e5ca28449b955bb7e8261787a5908117",
+      "bytes": 12037479,
+      "identity": "本站初稿",
+      "source": "0010-lemo-opuscar-trial/episodes/wind-in-the-garden/renders/v1/wind-in-the-garden-v1.mp4"
+    },
+    {
+      "path": "media/effectcraft-v1.mp4",
+      "sha256": "20ab51af6d9bf73ccb329d2bd7f24263ad3178041383ed60d69e78a114cd13e7",
+      "bytes": 1328388,
+      "identity": "本站初稿",
+      "source": "0014-effectcraft-trial/renders/title-v1.mp4"
+    },
+    {
+      "path": "details/lemo/episodes/wind-in-the-garden/renders/comparison.mp4",
+      "sha256": "6eb855566d55db7cf2b44fb2ac7a1184ce39607f74083c4882da4018c339d61d",
+      "bytes": 3741124,
+      "identity": "本站V1/V2并排",
+      "source": "0010-lemo-opuscar-trial/episodes/wind-in-the-garden/renders/comparison.mp4"
+    },
+    {
+      "path": "details/lemo/episodes/wind-in-the-garden/renders/reference-comparison/paint-in.mp4",
+      "sha256": "ef68d1d0883407c9f67a87331e8f1c3d5eddd3e545c961a0fac2823b006d41a3",
+      "bytes": 947366,
+      "identity": "作者CC BY4.0节选＋本站；选段、静音、缩放、并排",
+      "source": "0010-lemo-opuscar-trial/episodes/wind-in-the-garden/renders/reference-comparison/paint-in.mp4"
+    },
+    {
+      "path": "details/lemo/episodes/wind-in-the-garden/renders/reference-comparison/spatial.mp4",
+      "sha256": "ed1a42d9a54a1c1ec2f4080e5e994c8f1f5f60ac0b43c82de6159060a8ca58c6",
+      "bytes": 1810288,
+      "identity": "作者CC BY4.0节选＋本站；选段、静音、缩放、并排",
+      "source": "0010-lemo-opuscar-trial/episodes/wind-in-the-garden/renders/reference-comparison/spatial.mp4"
+    },
+    {
+      "path": "details/pixelfx/renders/pixelfx-garden-preview.mp4",
+      "sha256": "a7152312523963e0a499f19b7a141b5df802bb4c652d772d354c24f5a8c0c974",
+      "bytes": 4090850,
+      "identity": "本站像素庭院实测录制",
+      "source": "0013-pixelfx-garden-trial/renders/pixelfx-garden-preview.mp4"
+    },
+    {
+      "path": "details/pixelfx/renders/world-walk.mp4",
+      "sha256": "1232b91542fa855f3cc4b0bd1339aedc6f4eec2585c550a9de6625fec459b2f4",
+      "bytes": 6345869,
+      "identity": "本站像素庭院实测录制",
+      "source": "0013-pixelfx-garden-trial/renders/world-walk.mp4"
+    },
+    {
+      "path": "details/pixelfx/renders/comparison/current.mp4",
+      "sha256": "099d521ad6bbe0f6bf32d6ee948a996a20e26a6432cdf986d15faf192bcace54",
+      "bytes": 1700796,
+      "identity": "本站像素庭院实测录制",
+      "source": "0013-pixelfx-garden-trial/renders/comparison/current.mp4"
+    },
+    {
+      "path": "details/pixelfx/renders/comparison/off.mp4",
+      "sha256": "83b38e6f3825d5b20a814fa0e5e0faf92b2f209b1f4cd3d6431b8064e5763c73",
+      "bytes": 102297,
+      "identity": "本站像素庭院实测录制",
+      "source": "0013-pixelfx-garden-trial/renders/comparison/off.mp4"
+    },
+    {
+      "path": "details/pixelfx/renders/comparison/refined.mp4",
+      "sha256": "e65baad3db61998f327a506b4c1559a4df01769efc445c2d38343c8d8e3b8be7",
+      "bytes": 859828,
+      "identity": "本站像素庭院实测录制",
+      "source": "0013-pixelfx-garden-trial/renders/comparison/refined.mp4"
+    }
+  ],
+  "author_excerpt_credit": "Lemo-Opuscar by Lemomo / LemoLab, Follow the Rain, CC BY4.0; original https://lemomo-ai.github.io/lemo-opuscar/zh/styles/watercolor/. Two short research comparisons contain attributed author excerpts; no complete author film."
+}

@@ -412,5 +412,19 @@
     "GSAP official frame extraction failed; no author frame claimed. Its image is an original static composition illustration.",
     "Remotion Skills shares the same Remotion sample; not an independent rendering test."
   ],
-  "current_research_sha256": "39e11df1828bd39ca1eb4894b74dc1502a85233454cf380e65330dac83d6ed9c"
+  "current_research_sha256": "39e11df1828bd39ca1eb4894b74dc1502a85233454cf380e65330dac83d6ed9c",
+  "complete_opus_study": {
+    "copied_at": "2026-11-30",
+    "source_project": "projects/0015-opus-video-prompt-guide",
+    "source_page_sha256": "5190918d1eb4212ae1af033afb41e3e453a42308b98d3fd713fb65e2199dcdaa",
+    "published_page": "studies/opus.html",
+    "cases": [
+      "lexnlin-241739",
+      "anduraio-570761",
+      "nathanwilbanks-981110"
+    ],
+    "changes": "Preserved the original three-case page and attribution. Added return navigation, relocated documentation links, and preserved remote streaming. The overview guide is unchanged.",
+    "source_snapshot": "details/opus/web/index.html"
+  },
+  "full_research_inventory": "research-coverage.json"
 }

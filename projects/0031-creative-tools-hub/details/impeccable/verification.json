@@ -1,0 +1,74 @@
+{
+  "date": "2026-11-17",
+  "commit": "d41d9860b0094dcb68030657da63461212835aaa",
+  "packageVersion": "4.9.2",
+  "environment": "Windows, ChatGPT in-app browser and loopback-only Python static server.",
+  "scope": "Published author image observation, a limited live-site interaction and an original explanatory reading page. No author-task regeneration or installed Impeccable execution.",
+  "media": [
+    {
+      "name": "Guesthouse without Impeccable",
+      "width": 1440,
+      "height": 1080,
+      "observed": true,
+      "loadedInLocalPage": true
+    },
+    {
+      "name": "Guesthouse with Impeccable",
+      "width": 1440,
+      "height": 891,
+      "observed": true,
+      "loadedInLocalPage": true
+    },
+    {
+      "name": "Neo Mirai implemented-page fold",
+      "width": 1440,
+      "height": 1100,
+      "observed": true,
+      "loadedInLocalPage": true
+    },
+    {
+      "name": "Neo Mirai full-page mockup",
+      "width": 864,
+      "height": 1821,
+      "observed": true,
+      "loadedInLocalPage": true
+    }
+  ],
+  "liveSite": {
+    "url": "https://impeccable.style/neo-mirai/",
+    "opened": true,
+    "interaction": "Clicked Show speaker set2; AikoWatanabe and changed speaker imagery observed in the carousel transition.",
+    "fullBusinessFlowVerified": false,
+    "fictionalDemo": true
+  },
+  "uiChecks": [
+    "Guesthouse comparison images load at1440x1080 and1440x891, both rendered with object-fit contain and no image cropping.",
+    "Both NeoMirai image tabs load correct images; sizes1440x1100 and864x1821. Loading status clears.",
+    "Left-arrow navigation switches from mockup back to implemented screenshot.",
+    "Four command buttons update title, explanation, source link and exactly one active state.",
+    "Prompt selection covers all506 characters.",
+    "390x844 mobile inspected; no horizontal overflow. Temporary viewport override reset; default1280 viewport also has no overflow."
+  ],
+  "staticChecks": {
+    "javascriptSyntax": "node --check passed",
+    "remoteScripts": 0,
+    "frameworkDependenciesInstalled": false,
+    "readingOrder": "author effects -> concrete value -> principle -> Unslop comparison -> reference command and adaptations -> own unexecuted task",
+    "svg": "parsed XML",
+    "commandChoices": 4,
+    "caseTabs": 2
+  },
+  "notTested": [
+    "Author model/brief controlled regeneration",
+    "Installed CLI or detector",
+    "Actual audit/critique score",
+    "Hook, extension or Live source writeback",
+    "Image generation",
+    "Whole live-site business flow",
+    "All current commands",
+    "Blocked-image fallback emulation",
+    "User preference, usability gain or revision-time savings"
+  ],
+  "localPreview": "https://yydshly.github.io/20261115_codex_project/demos/0031-creative-tools-hub/studies/impeccable.html",
+  "httpCheck": 200
+}

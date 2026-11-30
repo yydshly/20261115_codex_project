@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="zh-CN">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#142b25"><title>萤雨小庭 · 雨后归来</title><meta name="description" content="沿着小路散步，点亮晚归灯，和小猫一起等花开。一座会记得你来过的像素小庭。"><link rel="stylesheet" href="world.css"></head>
+<body>
+<div class="page">
+<header class="masthead"><a class="brand" href="./" aria-label="萤雨小庭首页"><span class="brand-mark" aria-hidden="true">✳</span><span>萤雨小庭<small>A GARDEN TO COME HOME TO</small></span></a><div class="header-actions"><span class="chapter">第一章 / 雨后归来</span><button id="open-journal" class="quiet"><span aria-hidden="true">☷</span> 小庭手记 <span id="journal-count" class="count">0</span></button></div></header>
+<main>
+<div class="scene-title"><div><p class="eyebrow">走慢一点，世界会回应。</p><h1>给晚归的人，留一盏灯。</h1></div><div class="weather" role="group" aria-label="此刻的天气"><button data-weather="night" aria-pressed="true"><span aria-hidden="true">✦</span> 萤火夜</button><button data-weather="rain" aria-pressed="false"><span aria-hidden="true">╱</span> 落小雨</button><button data-weather="petals" aria-pressed="false"><span aria-hidden="true">✿</span> 风与花</button></div></div>
+<section class="world-shell" aria-label="可探索的萤雨小庭">
+<canvas id="world" width="960" height="540" tabindex="0" aria-label="用方向键或 W A S D 行走，点击地面也能前往。E 或空格与附近事物互动。地图可选择目的地。"></canvas>
+<div class="world-hud"><div class="place-tag"><span class="tiny-spark" aria-hidden="true"></span><span id="place">晚归小路</span></div><button id="open-map" class="map-button" aria-label="打开小庭地图"><span aria-hidden="true">⌖</span> 小庭地图</button></div>
+<div class="quest"><span class="quest-icon" aria-hidden="true">☼</span><span id="quest">沿路点亮三盏晚归灯</span><span id="lamps">0 / 3</span></div>
+<div id="arrival" class="arrival"><span class="eyebrow">好久不见，欢迎回来。</span><strong>这座小庭，<br>会记得你来过。</strong><p>循着小路，看看树影和池塘。<br>灯亮过，花开过，就会一直留下。</p><button id="begin">开始散步 <span aria-hidden="true">↗</span></button></div>
+<div class="action-wrap"><button id="interact" class="action-button" disabled><kbd>E</kbd><span id="action-label">走近灯、花圃或长椅</span></button></div>
+<div id="paused-overlay" class="paused-overlay" hidden><p>小庭正在等你</p><button id="resume">继续散步</button></div>
+</section>
+<div class="scene-caption"><p id="notice" role="status" aria-live="polite">沿着小路走走吧。三盏晚归灯，还在等一双手。</p><div><button id="pause" class="text-button" aria-pressed="false">暂停</button><span class="save-state" id="save-state">足迹会自动记住</span></div></div>
+<div class="below-scene"><p><span class="key-hint"><kbd>W A S D</kbd> / <kbd>方向键</kbd></span> 行走 <span class="divider">·</span> 点击地面前往 <span class="divider">·</span> <kbd>E</kbd> 互动</p><p>雨会浇花，风会摇树。回家时，猫和灯都在。</p></div>
+<div class="touch-controls" aria-label="触屏方向控制"><div class="dpad"><button data-direction="up" aria-label="向上走">↑</button><button data-direction="left" aria-label="向左走">←</button><button data-direction="down" aria-label="向下走">↓</button><button data-direction="right" aria-label="向右走">→</button></div><span>也可以点地面，或从地图选一处慢慢走去。</span></div>
+</main>
+<footer><span>一座正在慢慢长大的小世界。<span class="footer-detail"> 本章无声音。</span></span><div><a href="comparison.html#what-is-pixelfx">PixelFX 是什么 ↗</a><a href="lab.html">六种动态素材</a><a href="NOTICE.txt">来源与许可</a></div></footer>
+</div>
+<dialog id="map-dialog" aria-labelledby="map-title"><div class="dialog-head"><div><p class="eyebrow">走到哪里，都能找到回去的路</p><h2 id="map-title">一张小庭地图</h2></div><button class="close" data-close="map-dialog" aria-label="关闭地图">×</button></div><div class="map-wrap"><canvas id="map" width="704" height="448" aria-label="庭院全景地图，点击一处地面可步行前往"></canvas><span class="map-caption">● 你在这里 · 点击地面，沿路走过去</span></div><div id="destinations" class="destinations"></div><p class="dialog-note">选一个地方，我们沿着路过去。途中可随时用方向键改变主意。</p></dialog>
+<dialog id="journal-dialog" aria-labelledby="journal-title"><div class="dialog-head"><div><p class="eyebrow">留在小庭里的日常</p><h2 id="journal-title">晚归手记</h2></div><button class="close" data-close="journal-dialog" aria-label="关闭手记">×</button></div><p class="journal-intro" id="journal-intro">灯、花，还有一只愿意跟你散步的小猫。慢慢来。</p><div class="journal-progress" id="journal-progress"></div><h3 class="journal-heading">走过的地方</h3><div id="journal-places"></div><p class="save-note" id="save-note">足迹保存在当前浏览器。下次回来，点亮的灯和照料过的花还在。</p></dialog>
+<script type="module" src="world-app.mjs"></script>
+</body></html>

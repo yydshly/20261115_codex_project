@@ -1,0 +1,230 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>先看效果，再看怎样借鉴 · 视频案例参考</title>
+<style>
+:root{font-family:"Microsoft YaHei",system-ui,sans-serif;color:#29483c;background:#f3f1e8;font-synthesis:none}*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at right top,#e0e7d6,transparent 55%),#f3f1e8}main{max-width:1280px;margin:auto;padding:0 40px}a{color:#44644e;text-underline-offset:4px}button,textarea{font:inherit}button{cursor:pointer}a:focus-visible,button:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid #7d8d54;outline-offset:4px}nav{display:flex;justify-content:space-between;gap:20px;align-items:center;padding:24px 0;border-bottom:1px solid #bdc7b0;font-size:11px;letter-spacing:1px}nav span{font-family:SimSun,serif;font-size:21px}h1,h2,h3{font-family:SimSun,"Songti SC",serif;font-weight:400}header{padding:30px 0 23px}h1{font-size:38px;letter-spacing:2px;line-height:1.5;margin:0 0 10px}.eyebrow{font-size:11px;letter-spacing:2px;color:#718267;margin:0 0 9px}header>p:last-child{font-size:13px;line-height:1.9;margin:0;max-width:830px;color:#65775e}.tabs{display:flex;gap:10px;margin:0 0 22px;flex-wrap:wrap}.tabs button{background:transparent;color:#597055;border:1px solid #b5c3a8;padding:12px 19px;font-size:12px;border-radius:3px}.tabs button[aria-selected=true]{background:#3f5e49;color:#fbf9ed;border-color:#3f5e49}.heading{display:flex;align-items:end;justify-content:space-between;gap:20px;margin-bottom:17px}h2{font-size:29px;margin:0;letter-spacing:1px}.author{font-size:11px;color:#7c896f;margin:9px 0 0}.badge{white-space:nowrap;background:#e6ebdc;padding:8px 12px;font-size:10px;color:#617855}.screen{background:#101712;border:1px solid #344c38;border-radius:5px;overflow:hidden;margin:0}.screen video{display:block;width:100%;aspect-ratio:16/9;object-fit:contain;background:#0c100d}.media-caption{display:flex;gap:16px;align-items:center;justify-content:space-between;color:#d5ddc9;padding:12px 16px;font-size:11px;line-height:1.8}.media-caption a{color:#d7e2b8}.media-caption span{color:#9eae94}.media-error{color:#a45131;font-size:12px;padding:0 16px 13px;margin:0}.screen .media-error{color:#f0d4b3}.media-error[hidden]{display:none}.under-video{display:flex;justify-content:space-between;gap:22px;align-items:start;margin:14px 0 0;font-size:11px;line-height:1.9;color:#728168}.under-video p{margin:0;max-width:820px}.under-video a{white-space:nowrap}.remake{border:1px solid #c4cdb7;border-radius:3px;margin-top:16px;background:#edeee3}.remake summary{padding:13px 17px;font-size:12px;cursor:pointer}.remake-inner{padding:0 17px 17px;display:grid;grid-template-columns:minmax(0,1fr) minmax(240px,.7fr);gap:24px;align-items:center}.remake-inner p{font-size:12px;line-height:2;color:#667b5c}.remake video{width:100%;aspect-ratio:16/9;background:#101611;display:block}.remake small{display:block;font-size:10px;line-height:1.9;margin-top:7px;color:#7d886d}.study{margin-top:30px;border-top:1px solid #b9c4aa;padding-top:25px}.study h2{font-size:25px;line-height:1.6}.value{display:grid;grid-template-columns:1fr 1fr;gap:30px}.value p{font-size:13px;line-height:2;color:#607658;margin:10px 0 0}.value>div:last-child{background:#e4ead9;padding:18px 23px}.value h3{font-size:21px;margin:0 0 9px}.flow{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:22px}.paper{padding:23px 25px;background:#fbfaf2;border:1px solid #c2ccb3;border-radius:3px;min-width:0}.paper h3{font-size:23px;margin:0 0 14px}.paper p{font-size:12px;line-height:2;color:#65795b;margin:12px 0}.label{font-size:10px;letter-spacing:1px;color:#8a8e68}.quote{font-family:Georgia,serif;font-size:17px;line-height:1.7;color:#465e45;margin:15px 0 13px;padding-left:14px;border-left:2px solid #a4ae85;overflow-wrap:anywhere}.links{display:flex;gap:18px;flex-wrap:wrap;font-size:11px}.goal{font-size:17px!important;line-height:1.9!important;color:#3f5d42!important}.goal-status{display:inline-block;font-size:10px;color:#777553;background:#e9e7d6;padding:6px 10px}.mapping{margin-top:22px}.mapping h3{font-size:23px;margin:0 0 15px}table{width:100%;border-collapse:collapse;font-size:12px;line-height:1.9;text-align:left}th{font-size:10px;color:#7b8668;font-weight:400;letter-spacing:1px;background:#e6eadc}td,th{padding:13px 17px;border-bottom:1px solid #c9d1bb}td:first-child{width:34%;color:#5d7257}td:last-child{color:#405d43}.prompt{margin-top:26px;padding:25px;background:#e8eddd;border:1px solid #b7c6a6;border-radius:3px}.prompt h3{font-size:24px;margin:0 0 10px}.prompt>p{font-size:11px;line-height:1.8;color:#758268;margin:0 0 17px}.prompt textarea{display:block;width:100%;min-height:360px;resize:vertical;padding:19px 22px;border:1px solid #bcc9ae;border-radius:2px;background:#f9faf0;color:#415e42;font-size:12px;line-height:1.95}.prompt button{border:0;border-radius:3px;padding:11px 20px;color:#f4f1e3;background:#45634b;font-size:12px;margin-top:15px}.prompt output{font-size:11px;line-height:1.8;color:#788368;margin-left:15px}.scope{margin:30px 0 23px;border-top:1px solid #bdc7b0;padding-top:20px}.scope summary{cursor:pointer;font-size:12px;color:#6d7c63}.scope p{font-size:11px;line-height:1.9;color:#77846b}.metrics{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:19px 0}.metrics div{padding:16px;background:#e7ebdd}.metrics strong{font-family:SimSun,serif;font-size:27px;display:block;font-weight:400;margin-bottom:7px}.metrics span{font-size:10px;color:#7a866b}footer{border-top:1px solid #c2ccb4;padding:20px 0 28px;font-size:10px;line-height:2;color:#7d896f}footer a{margin-right:18px}footer p{margin:8px 0 0}.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}@media(min-width:1050px){.screen{max-width:1040px;margin:auto}}@media(max-width:700px){main{padding:0 17px}nav{font-size:9px;letter-spacing:0}nav span{font-size:18px}header{padding:25px 0 20px}h1{font-size:29px}.tabs{gap:7px}.tabs button{padding:11px 12px;font-size:11px}.heading{display:block}h2{font-size:25px}.badge{display:inline-block;margin-top:12px}.screen video{aspect-ratio:16/10}.media-caption{display:block;padding:11px 13px;font-size:10px}.media-caption a{display:inline-block;margin-top:6px}.under-video{display:block;font-size:10px}.under-video>a{display:inline-block;margin-top:8px}.remake-inner,.value,.flow{grid-template-columns:1fr;gap:16px}.study{margin-top:24px;padding-top:20px}.study h2{font-size:23px}.value p{font-size:12px}.paper{padding:21px}.paper h3{font-size:21px}.quote{font-size:16px}.goal{font-size:16px!important}td,th{padding:11px 9px;font-size:11px}td:first-child{width:36%}.prompt{padding:20px 16px}.prompt textarea{padding:15px;min-height:490px;font-size:11px}.prompt output{display:block;margin:10px 0 0}.metrics{grid-template-columns:1fr 1fr}}
+</style></head><body><main>
+<nav><span>知源 · 参考手册</span><a href="https://github.com/yihui-dev/awesome-opus5-5-videos" target="_blank" rel="noopener noreferrer">AWESOME OPUS VIDEOS ↗</a></nav>
+<header><p class="eyebrow">0015 / 视频案例与提示词参考库</p><h1>先看效果，再看怎样借鉴。</h1><p>这份库的价值是帮我们找到表现参考、学习怎样描述画面，再整理成自己的制作要求。下面按“效果 → 价值 → 参考文字 → 我们的目标 → 改写提示词”展示三个例子。</p></header>
+<div class="tabs" role="tablist" aria-label="选择参考案例"><button id="tab-0" role="tab" aria-selected="true" aria-controls="case-panel" data-case="0">01 · 三维世界</button><button id="tab-1" role="tab" aria-selected="false" aria-controls="case-panel" tabindex="-1" data-case="1">02 · 绘画感与风</button><button id="tab-2" role="tab" aria-selected="false" aria-controls="case-panel" tabindex="-1" data-case="2">03 · 火与烟</button></div>
+<article id="case-panel" role="tabpanel" aria-labelledby="tab-0">
+<div class="heading"><div><h2 id="case-title"></h2><p id="author" class="author"></p></div><span class="badge">01 / 先看原作效果</span></div>
+<figure class="screen"><video id="original-video" controls playsinline preload="metadata" aria-label="原作者样片"></video><figcaption class="media-caption"><div><strong id="original-credit"></strong><span> · 原作参考</span></div><a id="original-post" target="_blank" rel="noopener noreferrer">作者原帖 ↗</a></figcaption><p class="media-error" id="original-error" hidden>当前网络未能加载视频，请从下方“来源页”观看。</p></figure>
+<div class="under-video"><p id="effect"></p><a id="source-page" target="_blank" rel="noopener noreferrer">来源页与双片对照 ↗</a></div>
+<details class="remake" id="remake-details"><summary>展开站方复刻，看看同一参考会有哪些变化</summary><div class="remake-inner"><div><video id="remake-video" controls playsinline preload="none" aria-label="Skillry站方复刻"></video><small id="remake-credit"></small><p class="media-error" id="remake-error" hidden>复刻视频未能加载，可进入上方来源页观看。</p></div><p id="comparison"></p></div></details>
+<section class="study value" aria-labelledby="value-title"><div><p class="eyebrow">02 / 看完之后，说明价值</p><h2 id="value-title">这个案例，对我们有什么用？</h2><p id="value"></p></div><div><h3>从参考到我们的创作</h3><p>借鉴画面的组织方式与描述方法，加入我们的人物、情绪和自然关系，再用小样检查。下面的改写是制作输入，效果需要实际制作后判断。</p></div></section>
+<div class="flow"><section class="paper" aria-labelledby="source-title"><p class="eyebrow">03 / 我们参考了什么</p><h3 id="source-title">参考提示词与原始说明</h3><span id="source-type" class="label"></span><blockquote id="excerpt" class="quote" lang="en"></blockquote><span class="label">上方为英文原文节选；下方为我们的中文概括</span><p id="source-summary"></p><div class="links"><a id="prompt-source" target="_blank" rel="noopener noreferrer">完整原文与出处 ↗</a></div></section><section class="paper" aria-labelledby="goal-title"><p class="eyebrow">04 / 我们想做什么</p><h3 id="goal-title">我们的目标</h3><p id="goal" class="goal"></p><span class="goal-status">目标与改写已整理 · 尚未制作小样</span><p>我们的方向：让人物的注意、选择与回应引导观看，再让自然通过草木、水面、衣料或光照的变化展开。</p></section></div>
+<section class="mapping" aria-labelledby="mapping-title"><h3 id="mapping-title">参考以后，具体改了什么？</h3><table><thead><tr><th scope="col">参考里的内容</th><th scope="col">我们的取舍与补充</th></tr></thead><tbody id="changes"></tbody></table></section>
+<section class="prompt" aria-labelledby="prompt-title"><p class="eyebrow">05 / 整理成可使用的制作输入</p><h3 id="prompt-title">我们改写后的提示词</h3><p>本轮原创改写，尚未执行。后续制作时，再补充实际工具、素材与环境；不把参考视频当作改写后的成片。</p><label class="sr-only" for="our-prompt">当前案例的原创改写提示词</label><textarea id="our-prompt" readonly spellcheck="false"></textarea><button id="select-prompt">选中提示词</button><output id="selection-status" aria-live="polite">选中后按 Ctrl+C 复制。</output></section>
+</article>
+<details class="scope"><summary>资料范围、验证记录与来源说明</summary><div class="metrics"><div><strong>703</strong><span>条案例记录</span></div><div><strong>207</strong><span>条标为不完整</span></div><div><strong>418</strong><span>个站方复刻入口</span></div><div><strong>683</strong><span>种归一化文本</span></div></div><p>数据固定于提交 92aee2f，统计核对日期为2026-11-16。其余496条仅为“未标节选”，并非逐条确认完整。数字反映资料范围，不代表复现成功率。</p><p>2026-11-17：使用浏览器实际播放三个案例的原作与站方复刻，观察选定片段及画面变化。它们来自来源页公开的视频元素，媒体仍由原站提供。本轮未审核每一帧、未听审音频，未验证作者声明的模型、仿真技术或帧率，也未执行我们的三个提示词。</p><p>2026-11-16首次浏览曾因磁盘空间不足被自动审批阻止；2026-11-17环境恢复后已通过同一浏览器正常观察。历史阻塞不再作为当前播放状态。</p><p>视频与海报从 media.skillry.dev 远程加载，播放受网络和来源可用性影响；不自动播放。本页没有远程脚本、字体、统计或内容上传。原作与站方复刻均清楚署名，没有保存或分发本地媒体副本。原仓库MIT许可不自动代表每份第三方视频可任意再利用。</p><p><a href="../OUR_BRIEF.md">三份完整改写与取舍记录</a> · <a href="../verification.json">验证记录</a> · <a href="https://github.com/yihui-dev/awesome-opus5-5-videos/blob/92aee2f586ac0715cb3cbcb6384834f98a33383d/data/videos.json" target="_blank" rel="noopener noreferrer">固定数据出处 ↗</a></p></details>
+<footer><a href="https://github.com/yihui-dev/awesome-opus5-5-videos" target="_blank" rel="noopener noreferrer">原仓库 ↗</a><span>2026-11-17 · 本库原创中文整理</span><p>这是一份创作参考库。实际制作与后期编辑，需要另选相应工具。</p></footer>
+</main><script id="case-data" type="application/json">
+[
+  {
+    "slug": "lexnlin-241739",
+    "author": "LexnLin",
+    "post_url": "https://x.com/LexnLin/status/2103194052850241739",
+    "skillry_url": "https://skillry.dev/ai-videos/opus-5-5/lexnlin-241739",
+    "prompt_partial": false,
+    "has_remake": true,
+    "category": "interactive",
+    "tech_tags": [
+      "threejs",
+      "shader"
+    ],
+    "characterCount": 602,
+    "wordCount": 82,
+    "promptFile": "https://github.com/yihui-dev/awesome-opus5-5-videos/blob/92aee2f586ac0715cb3cbcb6384834f98a33383d/prompts/lexnlin-241739.md",
+    "title": "一个值得慢慢探索的世界",
+    "shortTitle": "01 · 三维世界",
+    "type": "空间与镜头",
+    "sourceType": "指令式描述 · 上游未标为节选",
+    "excerpt": "Create a cinematic browser-based 3D world that can be explored freely with a camera",
+    "sourceSummary": "原文要求自由探索的浏览器三维世界，用宏大景观、奇异建筑与遗迹形成神秘、惊叹的观看体验；强调氛围、构图与视觉发现。它没有具体交付预算和验收方式。",
+    "effect": "实播片段里能看到悬浮的巨大建筑、山谷、树木、瀑布与移动镜头，建筑作为地标组织前后空间。",
+    "comparison": "站方复刻保留了悬浮建筑、山地和瀑布的方向；所观察片段的建筑表面、植被与地形细节更简化。相近的创意描述，仍会产生不同的画面。",
+    "value": "帮助我们先定义“人在世界里怎样观看”，再安排地标与空间关系。可以借来组织我们的庭院和镜头，不必照搬宏大奇观。",
+    "goal": "做一个人愿意停留的小型雨后庭院，让观众沿人物的注意，感受雨滴、湿石与水面的联系。",
+    "changes": [
+      [
+        "自由镜头与视觉发现",
+        "保留：缓慢环看，并增加固定机位，便于比较修改。"
+      ],
+      [
+        "宏大建筑、奇异遗迹与史诗感",
+        "改为：一屋、一径、一池、两树；以亲近自然的停留体验为中心。"
+      ],
+      [
+        "宽泛的氛围要求",
+        "补充：雨的遮挡、涟漪、湿润反光、人物回应与15秒验收。"
+      ]
+    ],
+    "prompt": "在浏览器里制作一个可以缓慢观察的小型 3D 雨后庭院，先交付可运行小样和一段 15 秒固定机位演示。\n\n体验：一个人因为喜欢雨后空气而在屋檐边停下，伸手感受最后几滴雨，视线转向水池；镜头沿他的注意展开庭院，保留愿意停留的亲近感。\n范围：一间小屋、一条石径、一处浅水池、两棵树和一位原创人物。保持可信的比例、材质和光照。\n环境：提供干燥、下雨、雨后三种可切换状态。屋檐遮挡雨；雨滴落水产生涟漪；叶尖滴水；湿石路反光。同一场雨的方向、强度与水面反馈保持连贯。\n镜头：允许缓慢环看，另保留一个可复用的固定机位。15秒演示从人物接雨开始，再把注意转向水纹、石径和庭院整体。\n验收：给出同机位的干燥与雨后对照，检查屋檐下是否误下雨、涟漪是否来自落点、湿润是否改变材质。记录运行环境、实测帧率、素材来源、未完成项和下一轮修改耗时。\n先完成上述范围，再根据实看结果决定扩展。",
+    "media": {
+      "original": "https://media.skillry.dev/opus-5-5/lexnlin-241739/original.mp4",
+      "remake": "https://media.skillry.dev/opus-5-5/lexnlin-241739/remake.mp4",
+      "poster": "https://media.skillry.dev/opus-5-5/lexnlin-241739/original.cb53056c77.webp",
+      "remakePoster": "https://media.skillry.dev/opus-5-5/lexnlin-241739/remake.25578cbc6a.webp",
+      "originalDuration": "1:24",
+      "remakeDuration": "1:00",
+      "source": "Public video elements observed on the linked Skillry page; no local media copy."
+    },
+    "playbackObservation": {
+      "date": "2026-11-17",
+      "originalTime": 17.52,
+      "remakeTime": 17.9,
+      "readyState": 4,
+      "method": "CUA playback and visible frame observation; selected portions, not a complete frame-by-frame review."
+    },
+    "adaptationStatus": "Draft only; not executed or rendered."
+  },
+  {
+    "slug": "anduraio-570761",
+    "author": "anduraio",
+    "post_url": "https://x.com/anduraio/status/2103860609712570761",
+    "skillry_url": "https://skillry.dev/ai-videos/opus-5-5/anduraio-570761",
+    "prompt_partial": true,
+    "has_remake": true,
+    "category": "interactive",
+    "tech_tags": [
+      "threejs",
+      "shader",
+      "canvas"
+    ],
+    "characterCount": 442,
+    "wordCount": 76,
+    "promptFile": "https://github.com/yihui-dev/awesome-opus5-5-videos/blob/92aee2f586ac0715cb3cbcb6384834f98a33383d/prompts/anduraio-570761.md",
+    "title": "风怎样经过草地与一个人",
+    "shortTitle": "02 · 绘画感与风",
+    "type": "风格与自然回应",
+    "sourceType": "作者系列介绍 · 上游标为不完整",
+    "excerpt": "Painterly stylised 3D. Soft cel shading, wind in the grass, hazy blue distance, hand-painted skies.",
+    "sourceSummary": "原文介绍同一人物、同一世界的系列浏览器游戏，给出绘画感三维、柔和卡通明暗、草中之风、蓝色雾远景与手绘天空等风格线索；没有公开完整制作指令。",
+    "effect": "实播中可见骑马人物、草地、围栏、树木和暖色天空。近景草地与远山形成层次，人物和环境保持统一的卡通轮廓与色彩。",
+    "comparison": "站方复刻保留了骑马、草地、暖色天空与轮廓线；所观察片段中树的几何轮廓、草的密度和空间布局有差异。这里能参考风格，不能由此推定相同运动系统。",
+    "value": "把“绘画感”拆成明暗、轮廓、颜色与远近层次，再把“风”写成草木和衣料的具体回应。这能帮助我们写出可检查的风格要求。",
+    "goal": "做一段 20 秒的草地自然短片：人物因喜欢迎风而停步，注意力从衣角移向草浪，最后展开整片田野。",
+    "changes": [
+      [
+        "绘画感三维、柔和明暗与朦胧远景",
+        "保留：统一的原创人物、低饱和颜色和可辨的近中远层次。"
+      ],
+      [
+        "骑马游戏与挑战字幕",
+        "改为：步行停留的自然体验，动作围绕人物与风的关系展开。"
+      ],
+      [
+        "草中有风这一风格线索",
+        "补充：同一阵风依次影响衣角、近草和树冠，并规定镜头交接。"
+      ]
+    ],
+    "prompt": "制作一段 20 秒、16:9 的绘画感 3D 草地短片，表达一个人愿意停下感受风的自在。先做小范围可运行场景，再导出预览。\n\n人物：一位原创成年旅人，穿素色外套，因喜欢迎风的感觉而停步，轻微转身迎风；动作克制。\n场景：一条草地小径、一棵树、远处低山。柔和卡通明暗、低饱和草绿、暖灰天空、略带蓝灰的远景；人物和环境采用一致的绘画处理。\n自然：一阵风先掀动人物衣角，再压低身边的草，草浪向树下传递，树冠随后响应。保持可读的风向和先后节奏，避免所有草同时同幅摇摆。\n镜头：0—5秒建立停步迎风的关系；5—12秒沿人物视线接到草浪；12—20秒缓慢展开树与田野，让人物退到画面边缘，保留他带来的自在感。\n验收：不用“风”的字幕也能看懂风从哪里来、经过什么；人物动作确实与风有关。保留固定机位的无风/有风对照。记录运行环境、素材来源、未完成项及修改耗时。",
+    "media": {
+      "original": "https://media.skillry.dev/opus-5-5/anduraio-570761/original.mp4",
+      "remake": "https://media.skillry.dev/opus-5-5/anduraio-570761/remake.mp4",
+      "poster": "https://media.skillry.dev/opus-5-5/anduraio-570761/original.0a8c19ca2d.webp",
+      "remakePoster": "https://media.skillry.dev/opus-5-5/anduraio-570761/remake.5b69654754.webp",
+      "originalDuration": "0:30",
+      "remakeDuration": "0:30",
+      "source": "Public video elements observed on the linked Skillry page; no local media copy."
+    },
+    "playbackObservation": {
+      "date": "2026-11-17",
+      "originalTime": 16.49,
+      "remakeTime": 16.7,
+      "readyState": 4,
+      "method": "CUA playback and visible frame observation; selected portions, not a complete frame-by-frame review."
+    },
+    "adaptationStatus": "Draft only; not executed or rendered."
+  },
+  {
+    "slug": "nathanwilbanks-981110",
+    "author": "NathanWilbanks_",
+    "post_url": "https://x.com/NathanWilbanks_/status/2103881538592981110",
+    "skillry_url": "https://skillry.dev/ai-videos/opus-5-5/nathanwilbanks-981110",
+    "prompt_partial": true,
+    "has_remake": true,
+    "category": "explainer",
+    "tech_tags": [
+      "threejs",
+      "shader",
+      "audio"
+    ],
+    "characterCount": 1078,
+    "wordCount": 199,
+    "promptFile": "https://github.com/yihui-dev/awesome-opus5-5-videos/blob/92aee2f586ac0715cb3cbcb6384834f98a33383d/prompts/nathanwilbanks-981110.md",
+    "title": "火的真实感，来自哪些关系",
+    "shortTitle": "03 · 火与烟",
+    "type": "写实质感与复核",
+    "sourceType": "作者效果与流程说明 · 上游标为不完整",
+    "excerpt": "the most realistic fire it could build using ONLY javascript",
+    "sourceSummary": "作者介绍用 JavaScript 制作火与烟，提到体积烟、火焰颜色、离线镜头与反复看帧修改。它是一段结果与流程说明，未给出完整仿真代码；帧率和物理真实性等属于作者声明。",
+    "effect": "实播片段可见暗处的木柴火堆、向上升起的烟，火光照亮附近石块和地面。亮暗、烟的轮廓与镜头距离共同形成质感。",
+    "comparison": "站方复刻也有火堆、烟、石圈和近景；所观察片段中火焰亮部更集中，木柴形状、火星和地面照明不同。看起来像火，不等于证明了物理仿真或性能。",
+    "value": "给“写实火焰”建立视觉检查项：火焰层次、烟的消散、受光的地面与木柴。还可借鉴看帧、指出具体问题、再修改的工作方式。",
+    "goal": "在我们的庭院夜景中做一个小火盆，以火光与人的停留建立温度感，先验证火、烟与周围物体的关系。",
+    "changes": [
+      [
+        "尽量写实的火与烟",
+        "保留：烟向上消散，火焰有亮暗层次，光照影响周围物体。"
+      ],
+      [
+        "大型技术与性能声明",
+        "改为：一个小火盆的可观察目标，性能以本机实测记录为准。"
+      ],
+      [
+        "反复看帧修改的流程",
+        "补充：固定机位开火/关火对照、缺陷清单与一次修改记录。"
+      ]
+    ],
+    "prompt": "在已有 3D 庭院夜景中增加一个小火盆，交付一段 15 秒固定机位小样，目标是让人感到火的温度与庭院的安静。\n\n画面：一位原创人物在火盆旁停下，把手靠近火光；镜头随后把注意交给火、烟和被照亮的石面。人物动作简短，不遮住火。\n火焰：有明亮核心与较暗外缘，形状持续变化，不循环出明显重复花纹。\n烟与环境：烟从热源向上升起，随微风缓慢偏移并逐渐散开；火光随燃烧明暗改变木柴、石面和人物近侧的亮度，远处仍保持夜色。\n范围：一个火盆、少量木柴、一圈石块与现有庭院局部。采用适合当前环境的实现方法，明确说明实际方法，不把视觉近似称为已验证的物理仿真。\n验收：同机位比较开火/关火；检查火焰是否贴片感明显、烟是否像硬块、地面是否只有固定橙色圆斑。选3个时间点看帧，列出最显眼的问题，完成一次针对性修改并记录耗时。记录设备、分辨率、实测帧率和素材来源。",
+    "media": {
+      "original": "https://media.skillry.dev/opus-5-5/nathanwilbanks-981110/original.mp4",
+      "remake": "https://media.skillry.dev/opus-5-5/nathanwilbanks-981110/remake.mp4",
+      "poster": "https://media.skillry.dev/opus-5-5/nathanwilbanks-981110/original.5401acd5a9.webp",
+      "remakePoster": "https://media.skillry.dev/opus-5-5/nathanwilbanks-981110/remake.759f63af9d.webp",
+      "originalDuration": "0:38",
+      "remakeDuration": "0:39",
+      "source": "Public video elements observed on the linked Skillry page; no local media copy."
+    },
+    "playbackObservation": {
+      "date": "2026-11-17",
+      "originalTime": 31.57,
+      "remakeTime": 31.06,
+      "readyState": 4,
+      "method": "CUA playback and visible frame observation; selected portions, not a complete frame-by-frame review."
+    },
+    "adaptationStatus": "Draft only; not executed or rendered."
+  }
+]
+</script>
+<script>
+const cases=JSON.parse(document.querySelector('#case-data').textContent);
+const $=id=>document.getElementById(id),tabs=[...document.querySelectorAll('[data-case]')];
+let active=0;
+function setLink(id,href){$(id).href=href;}
+function render(index){
+ active=index; const item=cases[index];
+ for(const video of [$('original-video'),$('remake-video')])video.pause();
+ $('remake-details').open=false;
+ for(const tab of tabs){const selected=Number(tab.dataset.case)===index;tab.setAttribute('aria-selected',String(selected));tab.tabIndex=selected?0:-1;}
+ $('case-panel').setAttribute('aria-labelledby',`tab-${index}`);
+ for(const [id,key] of [['case-title','title'],['effect','effect'],['comparison','comparison'],['value','value'],['source-type','sourceType'],['excerpt','excerpt'],['source-summary','sourceSummary'],['goal','goal']])$(id).textContent=item[key];
+ $('author').textContent=`@${item.author} · ${item.type} · 原作 ${item.media.originalDuration}`;
+ $('original-credit').textContent=`原作者 @${item.author} · ${item.media.originalDuration}`;
+ $('remake-credit').textContent=`Skillry / @skillry_dev 的复刻 · ${item.media.remakeDuration}；来源页提供，非原作者原作，也非我们的作品。`;
+ setLink('original-post',item.post_url);setLink('source-page',item.skillry_url);setLink('prompt-source',item.promptFile);
+ $('original-error').hidden=true;$('remake-error').hidden=true;
+ $('original-video').poster=item.media.poster;$('original-video').src=item.media.original;
+ $('remake-video').poster=item.media.remakePoster;$('remake-video').removeAttribute('src');$('remake-video').load();
+ $('changes').replaceChildren(...item.changes.map(pair=>{const row=document.createElement('tr');for(const text of pair){const cell=document.createElement('td');cell.textContent=text;row.append(cell);}return row;}));
+ $('our-prompt').value=item.prompt;$('our-prompt').scrollTop=0;
+ $('selection-status').textContent='选中后按 Ctrl+C 复制。';
+}
+for(const tab of tabs){tab.addEventListener('click',()=>render(Number(tab.dataset.case)));tab.addEventListener('keydown',event=>{let next=active;if(event.key==='ArrowRight')next=(active+1)%cases.length;else if(event.key==='ArrowLeft')next=(active+cases.length-1)%cases.length;else if(event.key==='Home')next=0;else if(event.key==='End')next=cases.length-1;else return;event.preventDefault();render(next);tabs[next].focus();});}
+$('remake-details').addEventListener('toggle',()=>{if($('remake-details').open&&!$('remake-video').getAttribute('src'))$('remake-video').src=cases[active].media.remake;else if(!$('remake-details').open)$('remake-video').pause();});
+$('original-video').addEventListener('error',()=>{$('original-error').hidden=false;});
+$('remake-video').addEventListener('error',()=>{if($('remake-video').getAttribute('src'))$('remake-error').hidden=false;});
+$('select-prompt').addEventListener('click',()=>{$('our-prompt').focus();$('our-prompt').select();$('selection-status').textContent='已选中，可按 Ctrl+C 复制；触屏可长按选取。';});
+render(0);
+</script></body></html>

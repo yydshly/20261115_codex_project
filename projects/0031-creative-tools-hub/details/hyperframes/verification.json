@@ -1,0 +1,83 @@
+{
+  "date": "2026-11-17",
+  "repository": "https://github.com/heygen-com/hyperframes",
+  "commit": "b29e40d707d6942953265e0dfc90a18fd98f654e",
+  "scope": "Official documentation and selected video portions observed. No HyperFrames local installation or render.",
+  "officialMedia": [
+    {
+      "id": "presenter",
+      "source": "https://hyperframes.heygen.com/guides/avatar-presenter",
+      "media": "https://static.heygen.ai/hyperframes-oss/homepage/showcase/hq/explainer-code2video-bench-v1.mp4",
+      "durationLabel": "1:28",
+      "observedSeconds": 42.64
+    },
+    {
+      "id": "chart",
+      "source": "https://hyperframes.heygen.com/prompting/data-and-maps",
+      "media": "https://static.heygen.ai/hyperframes-oss/docs/images/prompting/chart-languages.mp4#t=0.1",
+      "durationLabel": "0:12",
+      "observedSeconds": 2.8
+    },
+    {
+      "id": "launch",
+      "source": "https://hyperframes.heygen.com/guides/hyperframes-vs-remotion",
+      "media": "https://static.heygen.ai/hyperframes-oss/docs/films/vs-hyperframes-v1.mp4",
+      "durationLabel": "0:15",
+      "observedSeconds": [
+        4.5,
+        15
+      ]
+    }
+  ],
+  "observations": {
+    "presenter": "At about30.5s visible web/information cutaways; at42.6s an outdoor presenter with captions. readyState4.",
+    "chart": "At2.8s bars and count-up labels at different stages;12s duration, readyState4.",
+    "launch": "Reached15s ending; seeked to4.5s keyboard graphic and feature title.15s duration."
+  },
+  "mediaDelivery": "Remote official media URLs. No local video/poster download; remote bytes not pinned.",
+  "audioReviewed": false,
+  "fullFrameAudit": false,
+  "adaptedPromptsExecuted": 0,
+  "localFrameworkInstalled": false,
+  "localFrameworkRender": false,
+  "diskBoundary": {
+    "F": "0 free after initial project registration; HTML write failed and produced an empty file. No cleanup attempted.",
+    "completeArtifact": "〈本机路径已隐去〉",
+    "resolved": "F free space independently recovered before copy.9 research files were copied back to project0022 and SHA256-compared. No cleanup was performed.",
+    "repositoryArtifact": "〈本机路径已隐去〉"
+  },
+  "uiChecks": [
+    "Presenter clip successfully seeked to41s with readyState4; visible person and captions.",
+    "Chart clip played from3s with readyState4, then reached12s; duration12s.",
+    "Case switches update source, goal, reference type and adapted prompt, with playback paused on switch.",
+    "Third adapted prompt selection:418 of418 characters.",
+    "Inkwell played to15s and seeked to4.5s on its official page. Localhost embedding remained at readyState0; source-page fallback and an explicit note were retained.",
+    "390px viewport: scrollWidth375, no horizontal overflow.",
+    "Ctrl+Home preserves selected case after modifier-key fix.",
+    "Final1280px view: documentWidth1265, presenter at41s, readyState4; no horizontal overflow.",
+    "Temporary viewport reset; preview marked as deliverable and shown."
+  ],
+  "staticChecks": {
+    "embeddedCaseData": "matches cases.json",
+    "sourceExcerpts": "exactly found in pinned documents; each at most25 words",
+    "readingOrder": "video before value, reference, goal, adaptation",
+    "inlineJavaScriptSyntax": "node --check passed",
+    "localReferences": "present",
+    "remoteScripts": 0,
+    "autoplay": false,
+    "index": "projects.py check:22 projects, registry/README in sync"
+  },
+  "localPreview": "https://yydshly.github.io/20261115_codex_project/demos/0031-creative-tools-hub/studies/hyperframes.html",
+  "understandingUpdate": {
+    "date": "2026-11-17",
+    "summary": "Web-code video composition, editable positions/timing/animation/captions and MP4 export; people, voice and scene assets supplied separately.",
+    "example": "Number→chart; case→image/video; return to presenter. Explanatory example, not a newly produced film.",
+    "next": "Remotion/Skills already researched in0001; Blender MCP is the next untested candidate.",
+    "queueSources": [
+      "https://xitter.cf/flxrnc/status/2121216542574567842",
+      "https://github.com/ahujasid/mcp-for-blender"
+    ],
+    "repositorySync": "completed; page, stylesheet and README hashes match",
+    "browserUi": "Verified visible explanatory section and next-library links in the current local preview."
+  }
+}

@@ -1,0 +1,2227 @@
+{
+  "date": "2026-11-30",
+  "remote_baseline": "6b6e198e7695f06ae736ca6e370441543ca58c95",
+  "libraries": 15,
+  "source_projects": 14,
+  "scope": "本轮15个库及其14个原研究项目。保留已有内容并补齐发布，不补造原本未执行的结果。",
+  "cause": [
+    "专题被统一生成为卡片＋README，而完整原网页未纳入发布白名单。",
+    "相对研究链接和图片被降为阶段工程文字，任务、对照与证据不能继续回查。",
+    "验收只核对15张卡片、文件存在和HTTP状态，没有按原案例／对照／任务／交互逐项对账。",
+    "后续世界研究已有独立发布，但入口和研究日期未及时接回总览。"
+  ],
+  "bundles": [
+    {
+      "id": "rea",
+      "name": "Rea-Video",
+      "source_project": "0024-rea-video-value-guide",
+      "inventory": "2段作者视频、四镜所见／推断／未知、完整原创任务",
+      "omitted_at_first_publication": "第二例与报告交互、完整任务和来源验证资料",
+      "boundary": "未本机运行Rea分析，任务未执行",
+      "kind": "complete-export",
+      "links": [],
+      "documents": [
+        "assets/SOURCES.md",
+        "OUR_BRIEF.md",
+        "README.md"
+      ],
+      "files": [
+        {
+          "path": "details/rea/assets/overview.svg",
+          "source": "0024-rea-video-value-guide/assets/overview.svg",
+          "source_sha256": "e490e361cd9829ed36d768d69f2639229f2c65f1e7bc14f705e7951af24f0727",
+          "sha256": "569e26e35e72cf6624bb1e75753ae77872317aee9e16e4580040848a7c24aa3e",
+          "comparison": "LF-text",
+          "bytes": 3888
+        },
+        {
+          "path": "details/rea/assets/SOURCES.md",
+          "source": "0024-rea-video-value-guide/assets/SOURCES.md",
+          "source_sha256": "00d6302e6df90f5836589be99a2567922e90fc23264e63ef396b8c72d494dc72",
+          "sha256": "8d107e16a04967d4efa49f58ea5d9861c53fcb8a18b596cdb46356fe486fa218",
+          "comparison": "LF-text",
+          "bytes": 324
+        },
+        {
+          "path": "details/rea/OUR_BRIEF.md",
+          "source": "0024-rea-video-value-guide/OUR_BRIEF.md",
+          "source_sha256": "b9cc9a8bd7f78515e14e52408d7b321def618a85890962160f18364aa971ab88",
+          "sha256": "f5c85d2ea195a812df636f3d38acc4e002f5e2e69a24b080c1ed028d289245ab",
+          "comparison": "LF-text",
+          "bytes": 1809
+        },
+        {
+          "path": "details/rea/page-data.json",
+          "source": "0024-rea-video-value-guide/page-data.json",
+          "source_sha256": "1242837596737ae53b354169cdb8a5542628329e82f619efdde30dca05aba260",
+          "sha256": "b6fcf8be73eecdac61a45e9ca4caf8cc4f0558282939bb80377297f7fcad419c",
+          "comparison": "LF-text",
+          "bytes": 6164
+        },
+        {
+          "path": "details/rea/README.md",
+          "source": "0024-rea-video-value-guide/README.md",
+          "source_sha256": "102ae5fb7bcc5276a76d02243ad397b40e988d2a83e9722712c9257b7efab80f",
+          "sha256": "b9e4b3a81d500b4a7013428229ec642698ab9fe4530cfef8e46f54cdec834220",
+          "comparison": "LF-text",
+          "bytes": 4944
+        },
+        {
+          "path": "details/rea/source-notes.json",
+          "source": "0024-rea-video-value-guide/source-notes.json",
+          "source_sha256": "bf253297b776b0e61f6eb936fe85523eddf169cae1d620dba75f3461b784e12e",
+          "sha256": "bf253297b776b0e61f6eb936fe85523eddf169cae1d620dba75f3461b784e12e",
+          "comparison": "LF-text",
+          "bytes": 3673
+        },
+        {
+          "path": "details/rea/UPSTREAM-LICENSE.txt",
+          "source": "0024-rea-video-value-guide/UPSTREAM-LICENSE.txt",
+          "source_sha256": "bd24cc30084f8a9474390317c50428f7209f422ac9828bebdd23dee4549768b4",
+          "sha256": "bd24cc30084f8a9474390317c50428f7209f422ac9828bebdd23dee4549768b4",
+          "comparison": "LF-text",
+          "bytes": 11544
+        },
+        {
+          "path": "details/rea/UPSTREAM-NOTICE.txt",
+          "source": "0024-rea-video-value-guide/UPSTREAM-NOTICE.txt",
+          "source_sha256": "e17c52cf49140555614e6524b85c406269e9ca63bd8e9a20677c9e30c559769a",
+          "sha256": "e17c52cf49140555614e6524b85c406269e9ca63bd8e9a20677c9e30c559769a",
+          "comparison": "LF-text",
+          "bytes": 90
+        },
+        {
+          "path": "details/rea/verification.json",
+          "source": "0024-rea-video-value-guide/verification.json",
+          "source_sha256": "e9561f8c532e272a9f44b694bde0a70398e2f88e423ef3f59037645912277c2a",
+          "sha256": "eaa902efe2d67debee5a190a6d284bf923999cc95ac5899a778556485b1ce8b2",
+          "comparison": "LF-text",
+          "bytes": 1918
+        },
+        {
+          "path": "details/rea/web/index.html",
+          "source": "0024-rea-video-value-guide/web/index.html",
+          "source_sha256": "0215b13e54908fbe2c265293836fa76f02beb07a26f4e3d7cae57d874da9c407",
+          "sha256": "cf518a597568c84da20255b2013bc7a79c11bc313dcc5f86ed425a3c66d03694",
+          "comparison": "LF-text",
+          "bytes": 21772
+        },
+        {
+          "path": "details/rea/web/styles.css",
+          "source": "0024-rea-video-value-guide/web/styles.css",
+          "source_sha256": "cf3f60781db1f1910be9bf3840a30189abc564c794bb6f0104c119c938dff82c",
+          "sha256": "eb58421b34e707eba17562e8d77ab802ab703e41d80c6aff5ef05a783d58e5de",
+          "comparison": "LF-text",
+          "bytes": 10505
+        }
+      ],
+      "explicit_exclusions": [],
+      "entry": "details/rea/web/index.html",
+      "supplemental_entries": []
+    },
+    {
+      "id": "opus",
+      "name": "Awesome Opus Videos",
+      "source_project": "0015-opus-video-prompt-guide",
+      "inventory": "3原作＋3站方复刻、3份完整目标／取舍／改写",
+      "omitted_at_first_publication": "LexnLin倒悬建筑、火与烟及三例切换／复刻／完整任务",
+      "boundary": "3份改写未执行；未听审音频或逐帧审核全片",
+      "kind": "complete-export",
+      "links": [],
+      "documents": [
+        "assets/SOURCES.md",
+        "OUR_BRIEF.md",
+        "README.md"
+      ],
+      "files": [
+        {
+          "path": "details/opus/assets/overview.png",
+          "source": "0015-opus-video-prompt-guide/assets/overview.png",
+          "source_sha256": "c492e3b93eaf9c72e5500d053b5978c55e422d834728f1590aefd0102fd997f3",
+          "sha256": "c492e3b93eaf9c72e5500d053b5978c55e422d834728f1590aefd0102fd997f3",
+          "comparison": "exact",
+          "bytes": 138313
+        },
+        {
+          "path": "details/opus/assets/SOURCES.md",
+          "source": "0015-opus-video-prompt-guide/assets/SOURCES.md",
+          "source_sha256": "85a6cde2d4a33bb8c4823c95623b0aaddaac16e8521ecae676edc93a9e991cf3",
+          "sha256": "9ff6416591c922748b136a51a6b4a1b7e176f622f16ff2cb1fbebe816504ebd4",
+          "comparison": "LF-text",
+          "bytes": 453
+        },
+        {
+          "path": "details/opus/OUR_BRIEF.md",
+          "source": "0015-opus-video-prompt-guide/OUR_BRIEF.md",
+          "source_sha256": "424c50c3bd79dfe7b9c2f7e81f3c9d735251910d9131f4049c42ab9771a72d64",
+          "sha256": "110b09d7d2d93d98a02f60e418c4b6777c0b1da4f2a4fd247fa30f0cea8bf9f1",
+          "comparison": "LF-text",
+          "bytes": 6252
+        },
+        {
+          "path": "details/opus/README.md",
+          "source": "0015-opus-video-prompt-guide/README.md",
+          "source_sha256": "8960cdd7635ad75e8ba9bd61ac82d29971a7af5ad23c606bc1dbac65ac6c20b5",
+          "sha256": "5663f86d5b9d3efad96b1588dad255bc54c7a7983a9c9ae2ed294cb2a8e92f30",
+          "comparison": "LF-text",
+          "bytes": 5641
+        },
+        {
+          "path": "details/opus/selected-cases.json",
+          "source": "0015-opus-video-prompt-guide/selected-cases.json",
+          "source_sha256": "aa7423cfd9a9e8983e5c7042d15b99bafb7443f2ad47f4d520d9fd66fb04cef7",
+          "sha256": "f3b6c259b29f871ceb8ba4f90f725b41981022388938e088d2817ad932c8f5ab",
+          "comparison": "LF-text",
+          "bytes": 12981
+        },
+        {
+          "path": "details/opus/UPSTREAM-LICENSE.txt",
+          "source": "0015-opus-video-prompt-guide/UPSTREAM-LICENSE.txt",
+          "source_sha256": "ebc805807aa0acacc2bcff67c31210ecf4533b64da8583bbbc4333ce93a4ffe2",
+          "sha256": "ebc805807aa0acacc2bcff67c31210ecf4533b64da8583bbbc4333ce93a4ffe2",
+          "comparison": "LF-text",
+          "bytes": 1089
+        },
+        {
+          "path": "details/opus/verification.json",
+          "source": "0015-opus-video-prompt-guide/verification.json",
+          "source_sha256": "124ed4f87acb0609138faa847005c3fefcfb3ce1a11916bd08d71ef61759c5bf",
+          "sha256": "cb745fa172c2afedeb23a26fa43b56337910bc1988314e781d86e048ed76bf00",
+          "comparison": "LF-text",
+          "bytes": 18358
+        },
+        {
+          "path": "details/opus/web/index.html",
+          "source": "0015-opus-video-prompt-guide/web/index.html",
+          "source_sha256": "5190918d1eb4212ae1af033afb41e3e453a42308b98d3fd713fb65e2199dcdaa",
+          "sha256": "810f008434b6f26d2f51c4e0bc6fbfff3339c9f7e5206fa65f885e020646814f",
+          "comparison": "LF-text",
+          "bytes": 29730
+        }
+      ],
+      "explicit_exclusions": [],
+      "entry": "details/opus/web/index.html",
+      "supplemental_entries": []
+    },
+    {
+      "id": "lemo",
+      "name": "Lemo-Opuscar",
+      "source_project": "0010-lemo-opuscar-trial",
+      "inventory": "作者对照、自制V1/V2、10项差距、实时两版与修改记录",
+      "omitted_at_first_publication": "初稿、双版同步、动态研究节选、完整比较／修订依据",
+      "boundary": "V3未制作；差速视差、整页绘入、水彩擦除等仍未实现",
+      "kind": "complete-export",
+      "links": [],
+      "documents": [
+        "episodes/wind-in-the-garden/REVISION.md",
+        "episodes/wind-in-the-garden/TREATMENT.md",
+        "README.md",
+        "REFERENCE_COMPARISON.md"
+      ],
+      "files": [
+        {
+          "path": "details/lemo/assets/author-contact.jpg",
+          "source": "0010-lemo-opuscar-trial/assets/author-contact.jpg",
+          "source_sha256": "a7f3a47b5757248445d59549959bc037428e1d7954903c96a9d2eafa4093a5c2",
+          "sha256": "a7f3a47b5757248445d59549959bc037428e1d7954903c96a9d2eafa4093a5c2",
+          "comparison": "exact",
+          "bytes": 571352
+        },
+        {
+          "path": "details/lemo/assets/author-vs-ours-detail.jpg",
+          "source": "0010-lemo-opuscar-trial/assets/author-vs-ours-detail.jpg",
+          "source_sha256": "2072592dc9e8f872c3d7967a819a514fc143a322940d4be16847f36dc64c2eda",
+          "sha256": "2072592dc9e8f872c3d7967a819a514fc143a322940d4be16847f36dc64c2eda",
+          "comparison": "exact",
+          "bytes": 275402
+        },
+        {
+          "path": "details/lemo/assets/author-vs-ours.jpg",
+          "source": "0010-lemo-opuscar-trial/assets/author-vs-ours.jpg",
+          "source_sha256": "31ff8a3517866d4fd7311ad4c2ea8c09033a02118511923bad8677e1a82a8c58",
+          "sha256": "31ff8a3517866d4fd7311ad4c2ea8c09033a02118511923bad8677e1a82a8c58",
+          "comparison": "exact",
+          "bytes": 285150
+        },
+        {
+          "path": "details/lemo/assets/contact-v1.jpg",
+          "source": "0010-lemo-opuscar-trial/assets/contact-v1.jpg",
+          "source_sha256": "8966411ffd250f03fa5ca398158ca8bcfcbf233ca877c5ecdbdfdc141ef94484",
+          "sha256": "8966411ffd250f03fa5ca398158ca8bcfcbf233ca877c5ecdbdfdc141ef94484",
+          "comparison": "exact",
+          "bytes": 519751
+        },
+        {
+          "path": "details/lemo/assets/contact-v2.jpg",
+          "source": "0010-lemo-opuscar-trial/assets/contact-v2.jpg",
+          "source_sha256": "3d529f2ebb5016a4bc1f2b955e7e52cde0e76c215b6de049661c4ee8b1a63b90",
+          "sha256": "3d529f2ebb5016a4bc1f2b955e7e52cde0e76c215b6de049661c4ee8b1a63b90",
+          "comparison": "exact",
+          "bytes": 499857
+        },
+        {
+          "path": "details/lemo/assets/gesture-review.jpg",
+          "source": "0010-lemo-opuscar-trial/assets/gesture-review.jpg",
+          "source_sha256": "d9dcbd3a9dbdec2b58d9e4be4ff701cec570281874e4f4e55178497968b2a514",
+          "sha256": "d9dcbd3a9dbdec2b58d9e4be4ff701cec570281874e4f4e55178497968b2a514",
+          "comparison": "exact",
+          "bytes": 276160
+        },
+        {
+          "path": "details/lemo/assets/overview.jpg",
+          "source": "0010-lemo-opuscar-trial/assets/overview.jpg",
+          "source_sha256": "9f4a57432d4f2bbddc2f84b24af256ad5171be74f8633ed9643290d828bfd79d",
+          "sha256": "9f4a57432d4f2bbddc2f84b24af256ad5171be74f8633ed9643290d828bfd79d",
+          "comparison": "exact",
+          "bytes": 194347
+        },
+        {
+          "path": "details/lemo/assets/revision-comparison.jpg",
+          "source": "0010-lemo-opuscar-trial/assets/revision-comparison.jpg",
+          "source_sha256": "5030c6cf40ab2e6b56a3bbd8b902e20bd133cf1a0f909c97906550393c99256d",
+          "sha256": "5030c6cf40ab2e6b56a3bbd8b902e20bd133cf1a0f909c97906550393c99256d",
+          "comparison": "exact",
+          "bytes": 550535
+        },
+        {
+          "path": "details/lemo/episodes/wind-in-the-garden/capture.mjs",
+          "source": "0010-lemo-opuscar-trial/episodes/wind-in-the-garden/capture.mjs",
+          "source_sha256": "9138ad5d181f44ae2456effeca3023f9905c9d69b74ee3130b1b61ba97553a3b",
+          "sha256": "55d3e239a0b26bef447d6361fbe1c3052bd78f64b1932ecaf317d0d8a670efcb",
+          "comparison": "LF-text",
+          "bytes": 5850
+        },
+        {
+          "path": "details/lemo/episodes/wind-in-the-garden/CREDITS",
+          "source": "0010-lemo-opuscar-trial/episodes/wind-in-the-garden/CREDITS",
+          "source_sha256": "2b6a54edc2409d44a5d1ddee9e6190625f26d7c2f7b39b72d6d21f1c7ad515aa",
+          "sha256": "2b6a54edc2409d44a5d1ddee9e6190625f26d7c2f7b39b72d6d21f1c7ad515aa",
+          "comparison": "LF-text",
+          "bytes": 1675
+        },
+        {
+          "path": "details/lemo/episodes/wind-in-the-garden/fonts/garden-serif.woff2",
+          "source": "0010-lemo-opuscar-trial/episodes/wind-in-the-garden/fonts/garden-serif.woff2",
+          "source_sha256": "3aed21a48e37e1303e160c84391ae0b9c8f5abc5fc83cbff50ddbabbb46d8070",
+          "sha256": "3aed21a48e37e1303e160c84391ae0b9c8f5abc5fc83cbff50ddbabbb46d8070",
+          "comparison": "exact",
+          "bytes": 15056
+        },
+        {
+          "path": "details/lemo/episodes/wind-in-the-garden/fonts/OFL.txt",
+          "source": "0010-lemo-opuscar-trial/episodes/wind-in-the-garden/fonts/OFL.txt",
+          "source_sha256": "5e0da210fb04058a8c0087985d2d456b931c2579811a49655721d3cf0c36b6d6",
+          "sha256": "5e0da210fb04058a8c0087985d2d456b931c2579811a49655721d3cf0c36b6d6",
+          "comparison": "LF-text",
+          "bytes": 4444
+        },
+        {
+          "path": "details/lemo/episodes/wind-in-the-garden/index.html",
+          "source": "0010-lemo-opuscar-trial/episodes/wind-in-the-garden/index.html",
+          "source_sha256": "7cd66a5bbd9736f82288f303e389b0a2508c8a4f8fe7d96983ebd5a2cb07b17e",
+          "sha256": "7cd66a5bbd9736f82288f303e389b0a2508c8a4f8fe7d96983ebd5a2cb07b17e",
+          "comparison": "LF-text",
+          "bytes": 663
+        },
+        {
+          "path": "details/lemo/episodes/wind-in-the-garden/package.json",
+          "source": "0010-lemo-opuscar-trial/episodes/wind-in-the-garden/package.json",
+          "source_sha256": "fd4713bed7d55f4520e2a8f3d8996c0edba29c7db903a105ce7659412abba9ca",
+          "sha256": "e86168bbf11c2cb905b9ff3b0b6b3425d1a58c464a5aee9ae72fbdecb0c270b7",
+          "comparison": "LF-text",
+          "bytes": 142
+        },
+        {
+          "path": "details/lemo/episodes/wind-in-the-garden/paper.jpg",
+          "source": "0010-lemo-opuscar-trial/episodes/wind-in-the-garden/paper.jpg",
+          "source_sha256": "bf1701bb87e7bf42d2b549d2424c4587609b19a492de8b97a38c252d8c18eaef",
+          "sha256": "bf1701bb87e7bf42d2b549d2424c4587609b19a492de8b97a38c252d8c18eaef",
+          "comparison": "exact",
+          "bytes": 120589
+        },
+        {
+          "path": "details/lemo/episodes/wind-in-the-garden/poster.jpg",
+          "source": "0010-lemo-opuscar-trial/episodes/wind-in-the-garden/poster.jpg",
+          "source_sha256": "9f4a57432d4f2bbddc2f84b24af256ad5171be74f8633ed9643290d828bfd79d",
+          "sha256": "9f4a57432d4f2bbddc2f84b24af256ad5171be74f8633ed9643290d828bfd79d",
+          "comparison": "exact",
+          "bytes": 194347
+        },
+        {
+          "path": "details/lemo/episodes/wind-in-the-garden/review.html",
+          "source": "0010-lemo-opuscar-trial/episodes/wind-in-the-garden/review.html",
+          "source_sha256": "5cabf2bcee64fba34237df2c16b4f0c51c1bad22187ac63cc23cea6409b19d5b",
+          "sha256": "efaff25641175d199f43a48abb95bb79d25d1a46c4ebce6de81ea88790ce624a",
+          "comparison": "LF-text",
+          "bytes": 3105
+        },
+        {
+          "path": "details/lemo/episodes/wind-in-the-garden/revision-start.txt",
+          "source": "0010-lemo-opuscar-trial/episodes/wind-in-the-garden/revision-start.txt",
+          "source_sha256": "702d4bcbe24a6e23845b914d8082cf9a0423dd78b0e843e0702e7e7870460472",
+          "sha256": "255472d4db572bb55e15a97bf3a61d3f45dcd580f045b7c93d4f8dc2051260bd",
+          "comparison": "LF-text",
+          "bytes": 35
+        },
+        {
+          "path": "details/lemo/episodes/wind-in-the-garden/REVISION.md",
+          "source": "0010-lemo-opuscar-trial/episodes/wind-in-the-garden/REVISION.md",
+          "source_sha256": "3e88e576d409f6272a3f943932c1606f52b53a1c6f3d3ba7c2fb6a1395ef0864",
+          "sha256": "3e88e576d409f6272a3f943932c1606f52b53a1c6f3d3ba7c2fb6a1395ef0864",
+          "comparison": "LF-text",
+          "bytes": 1932
+        },
+        {
+          "path": "details/lemo/episodes/wind-in-the-garden/scene-revision.diff",
+          "source": "0010-lemo-opuscar-trial/episodes/wind-in-the-garden/scene-revision.diff",
+          "source_sha256": "351b1ba0571d9730f4c5fffb6f9c2188cfd15f1d68b939af312683e4b19b45ba",
+          "sha256": "2a0709cd950e860fb37effa9024b588c1950ce6e7a5fc1413a7b1551056cd357",
+          "comparison": "LF-text",
+          "bytes": 7748
+        },
+        {
+          "path": "details/lemo/episodes/wind-in-the-garden/scene.js",
+          "source": "0010-lemo-opuscar-trial/episodes/wind-in-the-garden/scene.js",
+          "source_sha256": "83beb09fcd0a905d2071d5bc05bd32ad011222dbe6ef6c75ecabaede6b3abb49",
+          "sha256": "83beb09fcd0a905d2071d5bc05bd32ad011222dbe6ef6c75ecabaede6b3abb49",
+          "comparison": "LF-text",
+          "bytes": 15227
+        },
+        {
+          "path": "details/lemo/episodes/wind-in-the-garden/TREATMENT.md",
+          "source": "0010-lemo-opuscar-trial/episodes/wind-in-the-garden/TREATMENT.md",
+          "source_sha256": "2e6b14641d83d69156ed7bda64cba0b3524c2ab723faa2f1a94ddfc2e10a8450",
+          "sha256": "2e6b14641d83d69156ed7bda64cba0b3524c2ab723faa2f1a94ddfc2e10a8450",
+          "comparison": "LF-text",
+          "bytes": 4830
+        },
+        {
+          "path": "details/lemo/episodes/wind-in-the-garden/vendor/LICENSE-MIT.txt",
+          "source": "0010-lemo-opuscar-trial/episodes/wind-in-the-garden/vendor/LICENSE-MIT.txt",
+          "source_sha256": "b05785f9f18e6716bab63424b11454513b9943a222595b70411009202fc592b5",
+          "sha256": "b05785f9f18e6716bab63424b11454513b9943a222595b70411009202fc592b5",
+          "comparison": "LF-text",
+          "bytes": 1096
+        },
+        {
+          "path": "details/lemo/episodes/wind-in-the-garden/vendor/plants.js",
+          "source": "0010-lemo-opuscar-trial/episodes/wind-in-the-garden/vendor/plants.js",
+          "source_sha256": "757b0d40cb0846baed0a2ed14751d09cebd7e62a5a7c5b7a8aceba137918bf17",
+          "sha256": "757b0d40cb0846baed0a2ed14751d09cebd7e62a5a7c5b7a8aceba137918bf17",
+          "comparison": "LF-text",
+          "bytes": 14255
+        },
+        {
+          "path": "details/lemo/episodes/wind-in-the-garden/vendor/UPSTREAM-LICENSE.txt",
+          "source": "0010-lemo-opuscar-trial/episodes/wind-in-the-garden/vendor/UPSTREAM-LICENSE.txt",
+          "source_sha256": "aee72797af4389583c0f531f7fc89c87c87cb939bdba43d888926dd8aaea8d26",
+          "sha256": "aee72797af4389583c0f531f7fc89c87c87cb939bdba43d888926dd8aaea8d26",
+          "comparison": "LF-text",
+          "bytes": 6753
+        },
+        {
+          "path": "details/lemo/episodes/wind-in-the-garden/vendor/watercolor-engine.js",
+          "source": "0010-lemo-opuscar-trial/episodes/wind-in-the-garden/vendor/watercolor-engine.js",
+          "source_sha256": "493f6505274bc5b8054b475b55ea8400af275e2018db59d895b3270b69e3fcf7",
+          "sha256": "493f6505274bc5b8054b475b55ea8400af275e2018db59d895b3270b69e3fcf7",
+          "comparison": "LF-text",
+          "bytes": 8628
+        },
+        {
+          "path": "details/lemo/episodes/wind-in-the-garden/versions/v1.json",
+          "source": "0010-lemo-opuscar-trial/episodes/wind-in-the-garden/versions/v1.json",
+          "source_sha256": "8aecdcaf634a8e0459b523abe261fdadba7f4b079069a3ee4e607295685aa013",
+          "sha256": "d3d4dcbbbacd52e786b20e0ee58a765fb455841ac40a9a2b375f0771392365f2",
+          "comparison": "LF-text",
+          "bytes": 1493
+        },
+        {
+          "path": "details/lemo/episodes/wind-in-the-garden/versions/v2.json",
+          "source": "0010-lemo-opuscar-trial/episodes/wind-in-the-garden/versions/v2.json",
+          "source_sha256": "1f9f32cb245823647b6cde30e67a0685e8dc08fda2cf5dd768a0ac5730cd2d44",
+          "sha256": "1b400325fd90b9cb4b48dab32756661a2ea4c3d1cca04b033100d6e00a366c80",
+          "comparison": "LF-text",
+          "bytes": 1519
+        },
+        {
+          "path": "details/lemo/episodes/wind-in-the-garden/wind-in-the-garden-v1.srt",
+          "source": "0010-lemo-opuscar-trial/episodes/wind-in-the-garden/wind-in-the-garden-v1.srt",
+          "source_sha256": "63ab6e44e6aac7dfe73af01166171572c4acecc1b63d5a76d4acd52e6afd22be",
+          "sha256": "45fd5856435bef0d0bd26773676480e92f85c91fc38395723924cdf52f00ca29",
+          "comparison": "LF-text",
+          "bytes": 187
+        },
+        {
+          "path": "details/lemo/episodes/wind-in-the-garden/wind-in-the-garden-v2.srt",
+          "source": "0010-lemo-opuscar-trial/episodes/wind-in-the-garden/wind-in-the-garden-v2.srt",
+          "source_sha256": "d782938c448520f67d53dbaa52705fa2cc2a995a4efad675569175876cb69f39",
+          "sha256": "ea1c08d4986f849ef381e0a701872601b45ad2f4dbe37ea90b1326d0c940e6ef",
+          "comparison": "LF-text",
+          "bytes": 187
+        },
+        {
+          "path": "details/lemo/README.md",
+          "source": "0010-lemo-opuscar-trial/README.md",
+          "source_sha256": "1055ed4e3748b1c9988ef41667cfb882646f233517d9c8eed9dd4573d21f60b6",
+          "sha256": "969cc0f8207b5004a0fe4ac85e1bc74e237376108d246c18a6b62db730e588d2",
+          "comparison": "LF-text",
+          "bytes": 7317
+        },
+        {
+          "path": "details/lemo/reference-evidence.json",
+          "source": "0010-lemo-opuscar-trial/reference-evidence.json",
+          "source_sha256": "47c4754053557d85ad7958fc62ffb55cc933291feb329ccce6ff37d2f7802257",
+          "sha256": "362b55a865c2bfd9bd25af9b7f4c3d8252dbe35e62658db077fba9f761f34f28",
+          "comparison": "LF-text",
+          "bytes": 5269
+        },
+        {
+          "path": "details/lemo/REFERENCE_COMPARISON.md",
+          "source": "0010-lemo-opuscar-trial/REFERENCE_COMPARISON.md",
+          "source_sha256": "b5ef789cf722380448b72253cc22125a90722a566c7c051f2158b502f4b12d31",
+          "sha256": "b5ef789cf722380448b72253cc22125a90722a566c7c051f2158b502f4b12d31",
+          "comparison": "LF-text",
+          "bytes": 9107
+        },
+        {
+          "path": "details/lemo/verification.json",
+          "source": "0010-lemo-opuscar-trial/verification.json",
+          "source_sha256": "681e62e9d80759e961890a37824f1a3d00bab12c04cfbb91e01dddd79c214453",
+          "sha256": "95e7e768d061438577628d939a212e9b911d157072b1d68957a478df4d0fdb29",
+          "comparison": "LF-text",
+          "bytes": 3396
+        }
+      ],
+      "explicit_exclusions": [
+        {
+          "path": "episodes/wind-in-the-garden/fonts/NotoSerifSC.ttf",
+          "reason": "浏览器使用WOFF2子集，OFL保留；不复制25MB源字体。"
+        },
+        {
+          "path": "episodes/wind-in-the-garden/renders/*/picture.mp4; audio/; snapshots/; capture/build scripts",
+          "reason": "音画已编码入V1/V2，重复中间底片与采集运行环境不作为研究入口；旧snapshot有相对路径缺失。"
+        },
+        {
+          "path": "renders/*/stills; encoded-frames; action-frames",
+          "reason": "保留已整理的比较图、动作联系表和原验证结论；未复制所有可重复抽取的编码帧。"
+        }
+      ],
+      "entry": "details/lemo/episodes/wind-in-the-garden/review.html",
+      "supplemental_entries": [
+        "episodes/wind-in-the-garden/review.html",
+        "episodes/wind-in-the-garden/index.html?version=v1",
+        "episodes/wind-in-the-garden/index.html?version=v2"
+      ]
+    },
+    {
+      "id": "pixelfx",
+      "name": "PixelFX",
+      "source_project": "0013-pixelfx-garden-trial",
+      "inventory": "六效果实验、可散步世界、同场景A/B/C交互与参数",
+      "omitted_at_first_publication": "世界／实验／对照三个可操作入口、完整边界和计时",
+      "boundary": "A版仍有宿主动画；雨滴碰撞和逐滴地形适配未实现",
+      "kind": "complete-export",
+      "links": [],
+      "documents": [
+        "BRIEF.md",
+        "COMPARISON.md",
+        "README.md",
+        "web/vendor/pixelfx/NOTICE.md",
+        "WORLD.md"
+      ],
+      "files": [
+        {
+          "path": "details/pixelfx/assets/comparison/current-11s.png",
+          "source": "0013-pixelfx-garden-trial/assets/comparison/current-11s.png",
+          "source_sha256": "3843c3ff7b5d3bf7df06005c851f38e25e499791e805a2d2739c24c00041b398",
+          "sha256": "3843c3ff7b5d3bf7df06005c851f38e25e499791e805a2d2739c24c00041b398",
+          "comparison": "exact",
+          "bytes": 19268
+        },
+        {
+          "path": "details/pixelfx/assets/comparison/current-2s.png",
+          "source": "0013-pixelfx-garden-trial/assets/comparison/current-2s.png",
+          "source_sha256": "1a65759e3e6257ba69be02c76b559164ce43453e3c03e22fa6da77c7ce9d1631",
+          "sha256": "1a65759e3e6257ba69be02c76b559164ce43453e3c03e22fa6da77c7ce9d1631",
+          "comparison": "exact",
+          "bytes": 22194
+        },
+        {
+          "path": "details/pixelfx/assets/comparison/current-4s.png",
+          "source": "0013-pixelfx-garden-trial/assets/comparison/current-4s.png",
+          "source_sha256": "692f7c46901a806c57e31cea4b935542b4957037dd3337f06cbfb08ac7ea5c7f",
+          "sha256": "692f7c46901a806c57e31cea4b935542b4957037dd3337f06cbfb08ac7ea5c7f",
+          "comparison": "exact",
+          "bytes": 22560
+        },
+        {
+          "path": "details/pixelfx/assets/comparison/current-6s.png",
+          "source": "0013-pixelfx-garden-trial/assets/comparison/current-6s.png",
+          "source_sha256": "49f126000af45bb4d017bde3253f25fd0945fc29defd74cbd6909fb6450eb32b",
+          "sha256": "49f126000af45bb4d017bde3253f25fd0945fc29defd74cbd6909fb6450eb32b",
+          "comparison": "exact",
+          "bytes": 19578
+        },
+        {
+          "path": "details/pixelfx/assets/comparison/current-8.5s.png",
+          "source": "0013-pixelfx-garden-trial/assets/comparison/current-8.5s.png",
+          "source_sha256": "ea84eee48dbd8ff6c4e9a5b9542a52c0bd42c9ffa4b40618e0de508eb6e80cef",
+          "sha256": "ea84eee48dbd8ff6c4e9a5b9542a52c0bd42c9ffa4b40618e0de508eb6e80cef",
+          "comparison": "exact",
+          "bytes": 22431
+        },
+        {
+          "path": "details/pixelfx/assets/comparison/off-11s.png",
+          "source": "0013-pixelfx-garden-trial/assets/comparison/off-11s.png",
+          "source_sha256": "ad320cfb15f0d6ba137d8000fe8cc9ff5a1988c44cb51593a1404c550b1e2d76",
+          "sha256": "ad320cfb15f0d6ba137d8000fe8cc9ff5a1988c44cb51593a1404c550b1e2d76",
+          "comparison": "exact",
+          "bytes": 15360
+        },
+        {
+          "path": "details/pixelfx/assets/comparison/off-2s.png",
+          "source": "0013-pixelfx-garden-trial/assets/comparison/off-2s.png",
+          "source_sha256": "e5d17f2510a3d393219a9e2305ff33bef597ec6e4d5e0ef8f0029cf52d193a26",
+          "sha256": "e5d17f2510a3d393219a9e2305ff33bef597ec6e4d5e0ef8f0029cf52d193a26",
+          "comparison": "exact",
+          "bytes": 15360
+        },
+        {
+          "path": "details/pixelfx/assets/comparison/off-4s.png",
+          "source": "0013-pixelfx-garden-trial/assets/comparison/off-4s.png",
+          "source_sha256": "15d242279b2b567502649c855f3bf81340db33c091586a5559d44b210ea14f2d",
+          "sha256": "15d242279b2b567502649c855f3bf81340db33c091586a5559d44b210ea14f2d",
+          "comparison": "exact",
+          "bytes": 15378
+        },
+        {
+          "path": "details/pixelfx/assets/comparison/off-6s.png",
+          "source": "0013-pixelfx-garden-trial/assets/comparison/off-6s.png",
+          "source_sha256": "9c95fa48d3440e3118e1fde9485baa07d709653803db306ff21a33b1e3e6d1a0",
+          "sha256": "9c95fa48d3440e3118e1fde9485baa07d709653803db306ff21a33b1e3e6d1a0",
+          "comparison": "exact",
+          "bytes": 15378
+        },
+        {
+          "path": "details/pixelfx/assets/comparison/off-8.5s.png",
+          "source": "0013-pixelfx-garden-trial/assets/comparison/off-8.5s.png",
+          "source_sha256": "5bff77bf23154bd8050eb1d7317ab3b3db51e4dea8bfdfa61bc5547fb2306668",
+          "sha256": "5bff77bf23154bd8050eb1d7317ab3b3db51e4dea8bfdfa61bc5547fb2306668",
+          "comparison": "exact",
+          "bytes": 15369
+        },
+        {
+          "path": "details/pixelfx/assets/comparison/refined-11s.png",
+          "source": "0013-pixelfx-garden-trial/assets/comparison/refined-11s.png",
+          "source_sha256": "ebdcb6809cea069a0ba474c51bb85ade47fc996900c1882756d6f8af690a65e3",
+          "sha256": "ebdcb6809cea069a0ba474c51bb85ade47fc996900c1882756d6f8af690a65e3",
+          "comparison": "exact",
+          "bytes": 17515
+        },
+        {
+          "path": "details/pixelfx/assets/comparison/refined-2s.png",
+          "source": "0013-pixelfx-garden-trial/assets/comparison/refined-2s.png",
+          "source_sha256": "1e5a74a8fab822a13ee2e914f58d94bb27c15f21f02ae05fef25266732f337f3",
+          "sha256": "1e5a74a8fab822a13ee2e914f58d94bb27c15f21f02ae05fef25266732f337f3",
+          "comparison": "exact",
+          "bytes": 19711
+        },
+        {
+          "path": "details/pixelfx/assets/comparison/refined-4s.png",
+          "source": "0013-pixelfx-garden-trial/assets/comparison/refined-4s.png",
+          "source_sha256": "28bc31d7aef32ab8a0f941b6e90bc5b6e71fb2e8a08e596beebfb1764f1fc062",
+          "sha256": "28bc31d7aef32ab8a0f941b6e90bc5b6e71fb2e8a08e596beebfb1764f1fc062",
+          "comparison": "exact",
+          "bytes": 19577
+        },
+        {
+          "path": "details/pixelfx/assets/comparison/refined-6s.png",
+          "source": "0013-pixelfx-garden-trial/assets/comparison/refined-6s.png",
+          "source_sha256": "6040fee7e7b490011efbe33cbbba76c38575e98f07e416b8a8ba018d83f7864a",
+          "sha256": "6040fee7e7b490011efbe33cbbba76c38575e98f07e416b8a8ba018d83f7864a",
+          "comparison": "exact",
+          "bytes": 17529
+        },
+        {
+          "path": "details/pixelfx/assets/comparison/refined-8.5s.png",
+          "source": "0013-pixelfx-garden-trial/assets/comparison/refined-8.5s.png",
+          "source_sha256": "34e987b70c3bb945a3049b6e8083dfc544915fd791b85563037f75c16ba2ab84",
+          "sha256": "34e987b70c3bb945a3049b6e8083dfc544915fd791b85563037f75c16ba2ab84",
+          "comparison": "exact",
+          "bytes": 19630
+        },
+        {
+          "path": "details/pixelfx/assets/comparison/triptych-4s.jpg",
+          "source": "0013-pixelfx-garden-trial/assets/comparison/triptych-4s.jpg",
+          "source_sha256": "7d3ab3f4c0f409c4227fd71ef46005b454a6704dabec9a0753437c73a5495c56",
+          "sha256": "7d3ab3f4c0f409c4227fd71ef46005b454a6704dabec9a0753437c73a5495c56",
+          "comparison": "exact",
+          "bytes": 273928
+        },
+        {
+          "path": "details/pixelfx/assets/comparison/video-labels.png",
+          "source": "0013-pixelfx-garden-trial/assets/comparison/video-labels.png",
+          "source_sha256": "81058c8b1a0fc6f25fb15fd6539308bd35b17b1ec1474e47ecfe8c4be985704d",
+          "sha256": "81058c8b1a0fc6f25fb15fd6539308bd35b17b1ec1474e47ecfe8c4be985704d",
+          "comparison": "exact",
+          "bytes": 47273
+        },
+        {
+          "path": "details/pixelfx/assets/moon.png",
+          "source": "0013-pixelfx-garden-trial/assets/moon.png",
+          "source_sha256": "8cd848f72204fce691adee029cacbaa8d213e919d4eb1c6464295a17a7504300",
+          "sha256": "8cd848f72204fce691adee029cacbaa8d213e919d4eb1c6464295a17a7504300",
+          "comparison": "exact",
+          "bytes": 29932
+        },
+        {
+          "path": "details/pixelfx/assets/night.png",
+          "source": "0013-pixelfx-garden-trial/assets/night.png",
+          "source_sha256": "76a5a59b84dfe5423e4769ff6fecd3a0f7e33b6356df7ef34e3b38278d4d6bda",
+          "sha256": "76a5a59b84dfe5423e4769ff6fecd3a0f7e33b6356df7ef34e3b38278d4d6bda",
+          "comparison": "exact",
+          "bytes": 28486
+        },
+        {
+          "path": "details/pixelfx/assets/original-bloom.png",
+          "source": "0013-pixelfx-garden-trial/assets/original-bloom.png",
+          "source_sha256": "2c06af3fa1bf7272d8ad82d7e7f448b0d8f7255e0b6315e268ecc2af159809b9",
+          "sha256": "2c06af3fa1bf7272d8ad82d7e7f448b0d8f7255e0b6315e268ecc2af159809b9",
+          "comparison": "exact",
+          "bytes": 9077
+        },
+        {
+          "path": "details/pixelfx/assets/original-campfire.png",
+          "source": "0013-pixelfx-garden-trial/assets/original-campfire.png",
+          "source_sha256": "6edee809c1bad0490da0a0fecbf43aa83a1c84076058391592e63f3c78da75e3",
+          "sha256": "6edee809c1bad0490da0a0fecbf43aa83a1c84076058391592e63f3c78da75e3",
+          "comparison": "exact",
+          "bytes": 11761
+        },
+        {
+          "path": "details/pixelfx/assets/original-effects.jpg",
+          "source": "0013-pixelfx-garden-trial/assets/original-effects.jpg",
+          "source_sha256": "60aaaf0d0287c359f138f8d3fdbf136044128af1a752d303028903f6486f2a16",
+          "sha256": "60aaaf0d0287c359f138f8d3fdbf136044128af1a752d303028903f6486f2a16",
+          "comparison": "exact",
+          "bytes": 137226
+        },
+        {
+          "path": "details/pixelfx/assets/original-fireflies.png",
+          "source": "0013-pixelfx-garden-trial/assets/original-fireflies.png",
+          "source_sha256": "4fe7eb6faf2400bb9b3c25aa0c6923a74cf342bde8fd64ea9ebbc5ae4f8e3cb0",
+          "sha256": "4fe7eb6faf2400bb9b3c25aa0c6923a74cf342bde8fd64ea9ebbc5ae4f8e3cb0",
+          "comparison": "exact",
+          "bytes": 12269
+        },
+        {
+          "path": "details/pixelfx/assets/original-petals.png",
+          "source": "0013-pixelfx-garden-trial/assets/original-petals.png",
+          "source_sha256": "608d9f0cda41cdbc10e7966817161b1a1fc0a507d2579c1073667b6e8c0db2d8",
+          "sha256": "608d9f0cda41cdbc10e7966817161b1a1fc0a507d2579c1073667b6e8c0db2d8",
+          "comparison": "exact",
+          "bytes": 14241
+        },
+        {
+          "path": "details/pixelfx/assets/original-rain.png",
+          "source": "0013-pixelfx-garden-trial/assets/original-rain.png",
+          "source_sha256": "50106bd9baffb575c7f33247c3b2f0c2c2f5f95df2f9a2ed38c737b312830fc9",
+          "sha256": "50106bd9baffb575c7f33247c3b2f0c2c2f5f95df2f9a2ed38c737b312830fc9",
+          "comparison": "exact",
+          "bytes": 16933
+        },
+        {
+          "path": "details/pixelfx/assets/original-ripples.png",
+          "source": "0013-pixelfx-garden-trial/assets/original-ripples.png",
+          "source_sha256": "ff2b7ac19c52494fab0215b46705bf8ac6b3ddf702216948ab432e14cd3da2f8",
+          "sha256": "ff2b7ac19c52494fab0215b46705bf8ac6b3ddf702216948ab432e14cd3da2f8",
+          "comparison": "exact",
+          "bytes": 5010
+        },
+        {
+          "path": "details/pixelfx/assets/overview.png",
+          "source": "0013-pixelfx-garden-trial/assets/overview.png",
+          "source_sha256": "0fd34a0b39ec606517b7c49dbacc8920e1e82dac655615d0516b91c8faf860ca",
+          "sha256": "0fd34a0b39ec606517b7c49dbacc8920e1e82dac655615d0516b91c8faf860ca",
+          "comparison": "exact",
+          "bytes": 45876
+        },
+        {
+          "path": "details/pixelfx/assets/petals.png",
+          "source": "0013-pixelfx-garden-trial/assets/petals.png",
+          "source_sha256": "2012a2e08ba0072578c00bc796de081634bb9d2af356e3e2b78243261040ae66",
+          "sha256": "2012a2e08ba0072578c00bc796de081634bb9d2af356e3e2b78243261040ae66",
+          "comparison": "exact",
+          "bytes": 19730
+        },
+        {
+          "path": "details/pixelfx/assets/rain.png",
+          "source": "0013-pixelfx-garden-trial/assets/rain.png",
+          "source_sha256": "8830b1bef143a20d8f3700794b7434418f68968aeaa9314ab74a4ac0198d6544",
+          "sha256": "8830b1bef143a20d8f3700794b7434418f68968aeaa9314ab74a4ac0198d6544",
+          "comparison": "exact",
+          "bytes": 28467
+        },
+        {
+          "path": "details/pixelfx/assets/world-210.png",
+          "source": "0013-pixelfx-garden-trial/assets/world-210.png",
+          "source_sha256": "790fd44e3c7c2fd03ef4c541e02917612e4804dcedd1aa7984d77ea3972f1118",
+          "sha256": "790fd44e3c7c2fd03ef4c541e02917612e4804dcedd1aa7984d77ea3972f1118",
+          "comparison": "exact",
+          "bytes": 30120
+        },
+        {
+          "path": "details/pixelfx/assets/world-390.png",
+          "source": "0013-pixelfx-garden-trial/assets/world-390.png",
+          "source_sha256": "e87dc7052d55d5f4e5c9aaa713bf50754034392fd7a13ef63b46da34bb9d94c7",
+          "sha256": "e87dc7052d55d5f4e5c9aaa713bf50754034392fd7a13ef63b46da34bb9d94c7",
+          "comparison": "exact",
+          "bytes": 29137
+        },
+        {
+          "path": "details/pixelfx/assets/world-600.png",
+          "source": "0013-pixelfx-garden-trial/assets/world-600.png",
+          "source_sha256": "f95d43f963bcf447b02ea5afa5c04276d4b352c4c838bf9b3f2b9d838968f0b0",
+          "sha256": "f95d43f963bcf447b02ea5afa5c04276d4b352c4c838bf9b3f2b9d838968f0b0",
+          "comparison": "exact",
+          "bytes": 25447
+        },
+        {
+          "path": "details/pixelfx/assets/world-840.png",
+          "source": "0013-pixelfx-garden-trial/assets/world-840.png",
+          "source_sha256": "5e570f2763b8fdb2ae837a8050d53307545e5f72bb89ee0f8c10988b785265af",
+          "sha256": "5e570f2763b8fdb2ae837a8050d53307545e5f72bb89ee0f8c10988b785265af",
+          "comparison": "exact",
+          "bytes": 31045
+        },
+        {
+          "path": "details/pixelfx/assets/world-899.png",
+          "source": "0013-pixelfx-garden-trial/assets/world-899.png",
+          "source_sha256": "9f1e4023f5d752d6bda5becee384d1b6df8acd6090d86af8a236f40898da761a",
+          "sha256": "9f1e4023f5d752d6bda5becee384d1b6df8acd6090d86af8a236f40898da761a",
+          "comparison": "exact",
+          "bytes": 26803
+        },
+        {
+          "path": "details/pixelfx/assets/world-arrival.png",
+          "source": "0013-pixelfx-garden-trial/assets/world-arrival.png",
+          "source_sha256": "d6cfbd1a2672feb5c7f686516a295776e1270201745d9b332ad87714d0ac5864",
+          "sha256": "d6cfbd1a2672feb5c7f686516a295776e1270201745d9b332ad87714d0ac5864",
+          "comparison": "exact",
+          "bytes": 21994
+        },
+        {
+          "path": "details/pixelfx/assets/world-map.png",
+          "source": "0013-pixelfx-garden-trial/assets/world-map.png",
+          "source_sha256": "82639dc4814b3e63b5b6b51ae17df0254c64bf9b4a10719beaad26305cbe5814",
+          "sha256": "82639dc4814b3e63b5b6b51ae17df0254c64bf9b4a10719beaad26305cbe5814",
+          "comparison": "exact",
+          "bytes": 71520
+        },
+        {
+          "path": "details/pixelfx/BRIEF.md",
+          "source": "0013-pixelfx-garden-trial/BRIEF.md",
+          "source_sha256": "bf24fc7cff24ed947518f191aa7ff5be850f29bce2b0287bb3a4f4eea2dce563",
+          "sha256": "bf24fc7cff24ed947518f191aa7ff5be850f29bce2b0287bb3a4f4eea2dce563",
+          "comparison": "LF-text",
+          "bytes": 1658
+        },
+        {
+          "path": "details/pixelfx/comparison-record.json",
+          "source": "0013-pixelfx-garden-trial/comparison-record.json",
+          "source_sha256": "047b0485ad772d86bdeaae00d98179a649f113321c7c475c841385a899ed8fb9",
+          "sha256": "6e0c31831f8f53ade3958c599b5da4f7640efdd780c9e0814597965605547360",
+          "comparison": "LF-text",
+          "bytes": 9409
+        },
+        {
+          "path": "details/pixelfx/COMPARISON.md",
+          "source": "0013-pixelfx-garden-trial/COMPARISON.md",
+          "source_sha256": "40850ad0d3be3ac5e426d1d9d6e0e763c64be616e88aaac1fce84e281776cfdf",
+          "sha256": "22b2bf9b208f9feefc56ef02f71b1389c3cb8dea374d349646714df2ed11dd15",
+          "comparison": "LF-text",
+          "bytes": 4809
+        },
+        {
+          "path": "details/pixelfx/README.md",
+          "source": "0013-pixelfx-garden-trial/README.md",
+          "source_sha256": "8784383a4c2f6127d70ab63599cd72f32f4fbc622b56c72fca11ccd24168eb0a",
+          "sha256": "bb44d244ee17296215a7fc24da0fd8a560e4e7e856b8441dc801f631f4ffbc02",
+          "comparison": "LF-text",
+          "bytes": 10059
+        },
+        {
+          "path": "details/pixelfx/render-record.json",
+          "source": "0013-pixelfx-garden-trial/render-record.json",
+          "source_sha256": "d5c63341417124390faeca4a56c722426cda22dcea02ddb432b540282aba707b",
+          "sha256": "bc6ab516751140171c079736501bfdf79f21c8b2b4c0096044471ce3728c4c94",
+          "comparison": "LF-text",
+          "bytes": 400
+        },
+        {
+          "path": "details/pixelfx/source-manifest.json",
+          "source": "0013-pixelfx-garden-trial/source-manifest.json",
+          "source_sha256": "77cb1c595c0e4dbb25918e4f121f23e25ca15fc7b880632032cc955579babe5d",
+          "sha256": "95ed8cfa98e0ecc72990ecf3e379b439d3e72a79a89b636d18b8b2263221bcf3",
+          "comparison": "LF-text",
+          "bytes": 4450
+        },
+        {
+          "path": "details/pixelfx/verification.json",
+          "source": "0013-pixelfx-garden-trial/verification.json",
+          "source_sha256": "09601ed50d50639f21e7587d855622c78834324f60c591bb490c093dc9206e98",
+          "sha256": "c1fbf3f036a40cfd0061de4d6813b7fcb4d2f2efb0204b4b109c8116e585243a",
+          "comparison": "LF-text",
+          "bytes": 2710
+        },
+        {
+          "path": "details/pixelfx/web/app.mjs",
+          "source": "0013-pixelfx-garden-trial/web/app.mjs",
+          "source_sha256": "c15f7d967edd0b16d1246ceda5b454a591ccacd2cf1bf3c4a39a973246163efc",
+          "sha256": "c15f7d967edd0b16d1246ceda5b454a591ccacd2cf1bf3c4a39a973246163efc",
+          "comparison": "LF-text",
+          "bytes": 5724
+        },
+        {
+          "path": "details/pixelfx/web/comparison-app.mjs",
+          "source": "0013-pixelfx-garden-trial/web/comparison-app.mjs",
+          "source_sha256": "0d43f9aa57ae9906b2f615eb9ba9cd9dae5422d37a6268341160c5144743152a",
+          "sha256": "0d43f9aa57ae9906b2f615eb9ba9cd9dae5422d37a6268341160c5144743152a",
+          "comparison": "LF-text",
+          "bytes": 1933
+        },
+        {
+          "path": "details/pixelfx/web/comparison.css",
+          "source": "0013-pixelfx-garden-trial/web/comparison.css",
+          "source_sha256": "f2c2d538135e673224b7d2baba7cf10765f7d01095ed4d11a5baf9ed91839ffd",
+          "sha256": "f2c2d538135e673224b7d2baba7cf10765f7d01095ed4d11a5baf9ed91839ffd",
+          "comparison": "LF-text",
+          "bytes": 5238
+        },
+        {
+          "path": "details/pixelfx/web/comparison.html",
+          "source": "0013-pixelfx-garden-trial/web/comparison.html",
+          "source_sha256": "46726b93eec56ba522ae6a33495fd2b9767b4228805fa72f5c976e85d97aade4",
+          "sha256": "46726b93eec56ba522ae6a33495fd2b9767b4228805fa72f5c976e85d97aade4",
+          "comparison": "LF-text",
+          "bytes": 4735
+        },
+        {
+          "path": "details/pixelfx/web/effect-comparison.mjs",
+          "source": "0013-pixelfx-garden-trial/web/effect-comparison.mjs",
+          "source_sha256": "15f07323b814a9bde991dd250444c09804ab8bde96d3d56ef4e0f56ebbd4b42a",
+          "sha256": "15f07323b814a9bde991dd250444c09804ab8bde96d3d56ef4e0f56ebbd4b42a",
+          "comparison": "LF-text",
+          "bytes": 3438
+        },
+        {
+          "path": "details/pixelfx/web/garden.mjs",
+          "source": "0013-pixelfx-garden-trial/web/garden.mjs",
+          "source_sha256": "3941cc64dd404711184c661de7405a385e6e729930918870df174028fedd81f7",
+          "sha256": "3941cc64dd404711184c661de7405a385e6e729930918870df174028fedd81f7",
+          "comparison": "LF-text",
+          "bytes": 10468
+        },
+        {
+          "path": "details/pixelfx/web/index.html",
+          "source": "0013-pixelfx-garden-trial/web/index.html",
+          "source_sha256": "9af923c5951e20b5dfffd7cd283b0ab882cbc98b9ee207e99ea5209a512d3142",
+          "sha256": "e0506fff725b97ece8f1d7b6581a8b1e221782ed9d6aaafb6a14d7e8b069f8e7",
+          "comparison": "LF-text",
+          "bytes": 5497
+        },
+        {
+          "path": "details/pixelfx/web/lab.html",
+          "source": "0013-pixelfx-garden-trial/web/lab.html",
+          "source_sha256": "5e65e8df8168b955e997f1316ba46547ee1e852678544c4ddc093c5d9cf01cab",
+          "sha256": "ed50cc5489f803bf11688438a504d3c1404e08daa5468fd3cb12380075f1a507",
+          "comparison": "LF-text",
+          "bytes": 4710
+        },
+        {
+          "path": "details/pixelfx/web/NOTICE.txt",
+          "source": "0013-pixelfx-garden-trial/web/NOTICE.txt",
+          "source_sha256": "da0bcaacfb01ca924ab8913383315172e634c7b94cdf29337d92a763f299fa19",
+          "sha256": "da0bcaacfb01ca924ab8913383315172e634c7b94cdf29337d92a763f299fa19",
+          "comparison": "LF-text",
+          "bytes": 1364
+        },
+        {
+          "path": "details/pixelfx/web/package.json",
+          "source": "0013-pixelfx-garden-trial/web/package.json",
+          "source_sha256": "9b875afd108a228c43a5f2fb3dd619b87cbe2c709c8e1468de22cecb84090259",
+          "sha256": "1e643203b2bdfe26357f8d2c5779ec79282149e04e16576f05ba6403373b9145",
+          "comparison": "LF-text",
+          "bytes": 358
+        },
+        {
+          "path": "details/pixelfx/web/server.mjs",
+          "source": "0013-pixelfx-garden-trial/web/server.mjs",
+          "source_sha256": "11e414f54a544a47ae8ec94285211ccbeeebe79fbe27639be4e25bb317cba4da",
+          "sha256": "11e414f54a544a47ae8ec94285211ccbeeebe79fbe27639be4e25bb317cba4da",
+          "comparison": "LF-text",
+          "bytes": 1030
+        },
+        {
+          "path": "details/pixelfx/web/start.cmd",
+          "source": "0013-pixelfx-garden-trial/web/start.cmd",
+          "source_sha256": "3447420c41b4abac09e392ea63d0a8438f690980fc95f79f5967348f360221c6",
+          "sha256": "3447420c41b4abac09e392ea63d0a8438f690980fc95f79f5967348f360221c6",
+          "comparison": "LF-text",
+          "bytes": 40
+        },
+        {
+          "path": "details/pixelfx/web/style.css",
+          "source": "0013-pixelfx-garden-trial/web/style.css",
+          "source_sha256": "5529f0ff21a6e5c27645331a58fecffacef75b08aa04786dcb7720457df2d1e3",
+          "sha256": "5529f0ff21a6e5c27645331a58fecffacef75b08aa04786dcb7720457df2d1e3",
+          "comparison": "LF-text",
+          "bytes": 6750
+        },
+        {
+          "path": "details/pixelfx/web/vendor/pixelfx/core/act.js",
+          "source": "0013-pixelfx-garden-trial/web/vendor/pixelfx/core/act.js",
+          "source_sha256": "a889dc43a2a29b68ab81a8454037300548406cac06eb0fb11351dd0f5472d061",
+          "sha256": "b4fdeaf8af30c709748bb221c3b3854cc0438f2ce6c6d99f0324e3b3701b9f71",
+          "comparison": "LF-text",
+          "bytes": 24502
+        },
+        {
+          "path": "details/pixelfx/web/vendor/pixelfx/core/actor.js",
+          "source": "0013-pixelfx-garden-trial/web/vendor/pixelfx/core/actor.js",
+          "source_sha256": "be6db54805c24143d11ad7e56f5360515757e59fa1dca13891c68c39f920cf5b",
+          "sha256": "5c867a24a88e93520d020b77190f12db265eb8fc357136ce3d92de05e19e63c2",
+          "comparison": "LF-text",
+          "bytes": 4492
+        },
+        {
+          "path": "details/pixelfx/web/vendor/pixelfx/core/chain.js",
+          "source": "0013-pixelfx-garden-trial/web/vendor/pixelfx/core/chain.js",
+          "source_sha256": "9aeaaa2b123f2f209432adb71473011aa970fea8cebb161e0808620eceaf910f",
+          "sha256": "5014a0eae326f1855f5e320308ad370dbc342d2f1051df3665866401956bfef9",
+          "comparison": "LF-text",
+          "bytes": 2183
+        },
+        {
+          "path": "details/pixelfx/web/vendor/pixelfx/core/color.js",
+          "source": "0013-pixelfx-garden-trial/web/vendor/pixelfx/core/color.js",
+          "source_sha256": "7b66ada79a732bda905ecbce4612231e50f33f3b6bd961c22c03efde19beee5e",
+          "sha256": "4e63f3074df7c1e138f721959858d12e4f6ccc2bf4f8e98c576efbae51241e54",
+          "comparison": "LF-text",
+          "bytes": 5370
+        },
+        {
+          "path": "details/pixelfx/web/vendor/pixelfx/core/font.js",
+          "source": "0013-pixelfx-garden-trial/web/vendor/pixelfx/core/font.js",
+          "source_sha256": "5fdba0ac43f4886f3a80e39db35bf01c806953daf101c5bccee2592750fc9adc",
+          "sha256": "c094f1d3a9f94478a255f1cc81aa7ccd2c2ba7a97fc1227a29d268acc1f2ec7c",
+          "comparison": "LF-text",
+          "bytes": 5487
+        },
+        {
+          "path": "details/pixelfx/web/vendor/pixelfx/core/fx.js",
+          "source": "0013-pixelfx-garden-trial/web/vendor/pixelfx/core/fx.js",
+          "source_sha256": "87ef1a49bfb09403860abf410f1fdbcf80d96bb0aedae6d73ccadf1a113ad0d7",
+          "sha256": "a959c5f7b1c15ba8e07cb26e5b1ccc0bce0aef54ca14cf01f9d6e794cf4e5a0b",
+          "comparison": "LF-text",
+          "bytes": 5238
+        },
+        {
+          "path": "details/pixelfx/web/vendor/pixelfx/core/index.js",
+          "source": "0013-pixelfx-garden-trial/web/vendor/pixelfx/core/index.js",
+          "source_sha256": "7f091ce296a10273cfe06d34219c0f809c062f9c3e7a218414e2efad320ef1ee",
+          "sha256": "ef5966a6365dbbe8a990867b6c7f3fc61922428e5f2e61262a3a430c119bf02d",
+          "comparison": "LF-text",
+          "bytes": 924
+        },
+        {
+          "path": "details/pixelfx/web/vendor/pixelfx/core/math.js",
+          "source": "0013-pixelfx-garden-trial/web/vendor/pixelfx/core/math.js",
+          "source_sha256": "d8a788209cbd3bd21fd5d6839d4d96a95a80e9743d4ecc9812f548901c5f275a",
+          "sha256": "da45e1ed43f7d119dd80fbe97c7de2b35b4ea95dea8781671c296ee5942ac0bc",
+          "comparison": "LF-text",
+          "bytes": 6254
+        },
+        {
+          "path": "details/pixelfx/web/vendor/pixelfx/core/painter.js",
+          "source": "0013-pixelfx-garden-trial/web/vendor/pixelfx/core/painter.js",
+          "source_sha256": "7e6c6cf87f351abbf4519d2996c33dfcdfc44c8b6cdd158fde982408464c1e86",
+          "sha256": "5b8ada6a25cdf1e63ae3684cc56276c61306558dc0a3a827a6a39ab038f74681",
+          "comparison": "LF-text",
+          "bytes": 17070
+        },
+        {
+          "path": "details/pixelfx/web/vendor/pixelfx/core/particles.js",
+          "source": "0013-pixelfx-garden-trial/web/vendor/pixelfx/core/particles.js",
+          "source_sha256": "2de981a69439e3543a9741dbb20c116a2be346872f6ed326fb2e09e648a6fa69",
+          "sha256": "867e58baf522278b4aad383c7224c599cff9ba93268b5eac9485a39a3809477b",
+          "comparison": "LF-text",
+          "bytes": 3334
+        },
+        {
+          "path": "details/pixelfx/web/vendor/pixelfx/core/poses.js",
+          "source": "0013-pixelfx-garden-trial/web/vendor/pixelfx/core/poses.js",
+          "source_sha256": "a817b1c0d11e21f7dd759ec942f46a753b0429309a4a225f511931a282b4c269",
+          "sha256": "829f9b59ac883061afb9e952d6b608363ec7678bd00b026c538046685af88139",
+          "comparison": "LF-text",
+          "bytes": 2260
+        },
+        {
+          "path": "details/pixelfx/web/vendor/pixelfx/core/rig.js",
+          "source": "0013-pixelfx-garden-trial/web/vendor/pixelfx/core/rig.js",
+          "source_sha256": "9ca03b6620ea4100ca19f5e12e2338c4f61f0b9e62ad37dacc3dabc58838b0d9",
+          "sha256": "5af3f455b18f9feb9f060732fb457529c6c76975a309c72171aa4e88b31aa70c",
+          "comparison": "LF-text",
+          "bytes": 28968
+        },
+        {
+          "path": "details/pixelfx/web/vendor/pixelfx/core/scene.js",
+          "source": "0013-pixelfx-garden-trial/web/vendor/pixelfx/core/scene.js",
+          "source_sha256": "33379b9efeb696824acc2e14a39301fb8db538808741da9640dc77b80a196866",
+          "sha256": "520a465f771829162dde114880224eb30efbab3cff859cb8a24a28e49d8e198c",
+          "comparison": "LF-text",
+          "bytes": 1724
+        },
+        {
+          "path": "details/pixelfx/web/vendor/pixelfx/core/shapes.js",
+          "source": "0013-pixelfx-garden-trial/web/vendor/pixelfx/core/shapes.js",
+          "source_sha256": "440e8244b752b626daeec565806a5031ac25049142e9292c4f25aa38dad50019",
+          "sha256": "3e28f77e25b3083949f083c74304ead6826b7b1da20a658ccb114ab531fc8898",
+          "comparison": "LF-text",
+          "bytes": 2280
+        },
+        {
+          "path": "details/pixelfx/web/vendor/pixelfx/core/sim.js",
+          "source": "0013-pixelfx-garden-trial/web/vendor/pixelfx/core/sim.js",
+          "source_sha256": "1446a6462ec5fdad9818a5f620e2befdf38c4eebaaa1475fe96ee077ed5f285f",
+          "sha256": "517febe05b72de9d07e3596c019b9bb01e1f97a74089a30fa80e9e98849ba4b0",
+          "comparison": "LF-text",
+          "bytes": 19972
+        },
+        {
+          "path": "details/pixelfx/web/vendor/pixelfx/fx/fire/_lib.js",
+          "source": "0013-pixelfx-garden-trial/web/vendor/pixelfx/fx/fire/_lib.js",
+          "source_sha256": "66feb3c5fdd5437ae02face106d6d7e73e377dfd17360532c9fedb7280181c09",
+          "sha256": "ffa1d5e92b65c7bbac94baa63a0f1dff9feb249c084552ed149876bcf42191da",
+          "comparison": "LF-text",
+          "bytes": 17576
+        },
+        {
+          "path": "details/pixelfx/web/vendor/pixelfx/fx/fire/campfire.js",
+          "source": "0013-pixelfx-garden-trial/web/vendor/pixelfx/fx/fire/campfire.js",
+          "source_sha256": "53b8db45371cab69ead284738b17ac7b5e6fed05681796458fe7c75768033e0b",
+          "sha256": "9e406f69bac94a7a81ebe37fb09860b909807b05be0d2fa562b65afcb213103b",
+          "comparison": "LF-text",
+          "bytes": 10427
+        },
+        {
+          "path": "details/pixelfx/web/vendor/pixelfx/fx/nature/_lib.js",
+          "source": "0013-pixelfx-garden-trial/web/vendor/pixelfx/fx/nature/_lib.js",
+          "source_sha256": "e4f3e9b34a838a6f05bfd99cab7e6fa2a82694e7905bd0066322468864be0dfe",
+          "sha256": "680109e1707dea41439ee1a632dc983336227c7834a83571452c124e0b37d322",
+          "comparison": "LF-text",
+          "bytes": 15777
+        },
+        {
+          "path": "details/pixelfx/web/vendor/pixelfx/fx/nature/healing-bloom.js",
+          "source": "0013-pixelfx-garden-trial/web/vendor/pixelfx/fx/nature/healing-bloom.js",
+          "source_sha256": "453173c0844d6827e50abeceac166c965259bdd3ecd17d11a68e00ddcab6ce96",
+          "sha256": "ae8d43690d723de9ce4a88211591a4de2c016ef6eee116638bb515dffc5cf013",
+          "comparison": "LF-text",
+          "bytes": 10283
+        },
+        {
+          "path": "details/pixelfx/web/vendor/pixelfx/fx/water/_lib.js",
+          "source": "0013-pixelfx-garden-trial/web/vendor/pixelfx/fx/water/_lib.js",
+          "source_sha256": "89177df0867cad3b10b816ac039fe192aa8f8d73d77a93263e67dde866946005",
+          "sha256": "367d4014ef7c173a722cde22b9a132e61b39e5942e5cee6fa0a7737beaa4fd2a",
+          "comparison": "LF-text",
+          "bytes": 9932
+        },
+        {
+          "path": "details/pixelfx/web/vendor/pixelfx/fx/water/ripples.js",
+          "source": "0013-pixelfx-garden-trial/web/vendor/pixelfx/fx/water/ripples.js",
+          "source_sha256": "3bbe89a9e4713c66289ae40f28b40f456819a150d0a3fb128f0858468a02c943",
+          "sha256": "2a4fbf4544d03947b185cd7888b78f15fd89b67fe3f6aa98426e1f577a97a9ed",
+          "comparison": "LF-text",
+          "bytes": 4040
+        },
+        {
+          "path": "details/pixelfx/web/vendor/pixelfx/fx/weather/_lib.js",
+          "source": "0013-pixelfx-garden-trial/web/vendor/pixelfx/fx/weather/_lib.js",
+          "source_sha256": "e40c89da8585c2190622cf1754208641ffdeaa3e9592eac53b4a2b50986bb7ee",
+          "sha256": "21ef7ecb43876b21d64e12126db7735d879ed6cdf119a8b17ce1cc0970ce8b84",
+          "comparison": "LF-text",
+          "bytes": 15061
+        },
+        {
+          "path": "details/pixelfx/web/vendor/pixelfx/fx/weather/cherry-blossoms.js",
+          "source": "0013-pixelfx-garden-trial/web/vendor/pixelfx/fx/weather/cherry-blossoms.js",
+          "source_sha256": "60d1f9405bf3eac39048a00140b0667cbe930d0915f92d1a6ffc88de26047b46",
+          "sha256": "166990d4ff54ae2f7cd8e207b34d6a33be59bf75ccfe0fad9c9e4b0be891f08a",
+          "comparison": "LF-text",
+          "bytes": 5811
+        },
+        {
+          "path": "details/pixelfx/web/vendor/pixelfx/fx/weather/fireflies.js",
+          "source": "0013-pixelfx-garden-trial/web/vendor/pixelfx/fx/weather/fireflies.js",
+          "source_sha256": "b33c0167ad2a4d0b7c2c9a3221b5ee291f85afe57174d2537f0473c3e1ba3d69",
+          "sha256": "74523c433c175c9a800076fde7ad71d8d50bebc29b13fd79170a0f152bd577f6",
+          "comparison": "LF-text",
+          "bytes": 5924
+        },
+        {
+          "path": "details/pixelfx/web/vendor/pixelfx/fx/weather/rain.js",
+          "source": "0013-pixelfx-garden-trial/web/vendor/pixelfx/fx/weather/rain.js",
+          "source_sha256": "9279c05d640aee65cc9adc96ca1a2acb55aee368b332ba6161ad9a24f67bcb56",
+          "sha256": "2cc85e83ba10b2054c5340f78b446533b9b719633d861f73698567b66975a39c",
+          "comparison": "LF-text",
+          "bytes": 7348
+        },
+        {
+          "path": "details/pixelfx/web/vendor/pixelfx/LICENSE",
+          "source": "0013-pixelfx-garden-trial/web/vendor/pixelfx/LICENSE",
+          "source_sha256": "553c30b19cb6dc6f717885e3f1c96ce905085399f82645a2ab14a7671a3eb48f",
+          "sha256": "0a77565a50c3462831244452f129c38d2adc4fd07897cbeba8adc943f958604e",
+          "comparison": "LF-text",
+          "bytes": 1115
+        },
+        {
+          "path": "details/pixelfx/web/vendor/pixelfx/NOTICE.md",
+          "source": "0013-pixelfx-garden-trial/web/vendor/pixelfx/NOTICE.md",
+          "source_sha256": "2f55a853d19896ca41af3d35a47324ec51c1a07a23d90266b0691f2564d89716",
+          "sha256": "d12932473f98b1a3f0b5820ae23d568b52e39294ba7c2d60c0649a93a808af3b",
+          "comparison": "LF-text",
+          "bytes": 631
+        },
+        {
+          "path": "details/pixelfx/web/world-app.mjs",
+          "source": "0013-pixelfx-garden-trial/web/world-app.mjs",
+          "source_sha256": "762fda2e04b2dbf9acb0dff8d8a9b2d9620fb649ba88463a37f12ad7b4819f24",
+          "sha256": "762fda2e04b2dbf9acb0dff8d8a9b2d9620fb649ba88463a37f12ad7b4819f24",
+          "comparison": "LF-text",
+          "bytes": 8619
+        },
+        {
+          "path": "details/pixelfx/web/world.css",
+          "source": "0013-pixelfx-garden-trial/web/world.css",
+          "source_sha256": "d54eb8cd2b57444e6793741c8e65bc1708e5e8a93d25780f3a4c28a6150ef086",
+          "sha256": "aa0e7ad933f0c66c4a9942ac26c61874a533181e67bd87af16c7619961b85563",
+          "comparison": "LF-text",
+          "bytes": 11622
+        },
+        {
+          "path": "details/pixelfx/web/world.mjs",
+          "source": "0013-pixelfx-garden-trial/web/world.mjs",
+          "source_sha256": "5ab38cea6294ed16dc6e7514d7535b9cbd848972ef3ba241fd507d5e0b7d2866",
+          "sha256": "5ab38cea6294ed16dc6e7514d7535b9cbd848972ef3ba241fd507d5e0b7d2866",
+          "comparison": "LF-text",
+          "bytes": 30181
+        },
+        {
+          "path": "details/pixelfx/world-render-record.json",
+          "source": "0013-pixelfx-garden-trial/world-render-record.json",
+          "source_sha256": "86b5b03af7f1e53dbaa0779fc779e066a5642b4682e0b3f94b5721ac3f605119",
+          "sha256": "a8f37aa0bd1ce1ed3634f4d423c4b3957aaf6308421f0079bbec5c859090cd78",
+          "comparison": "LF-text",
+          "bytes": 1480
+        },
+        {
+          "path": "details/pixelfx/world-verification.json",
+          "source": "0013-pixelfx-garden-trial/world-verification.json",
+          "source_sha256": "ce3dc743f9abeaa4843e3c334de0e6960acb6713cb5b4d5d66436ffb37500acd",
+          "sha256": "88edcc524c77049928c480da2bcb8075b074222ec68881f9681903843b4727f6",
+          "comparison": "LF-text",
+          "bytes": 2825
+        },
+        {
+          "path": "details/pixelfx/WORLD.md",
+          "source": "0013-pixelfx-garden-trial/WORLD.md",
+          "source_sha256": "e4c97f26aa87c8be267ced5b8d2151e3c0b8951f19fd5e40ef5f0d232c72d153",
+          "sha256": "e4c97f26aa87c8be267ced5b8d2151e3c0b8951f19fd5e40ef5f0d232c72d153",
+          "comparison": "LF-text",
+          "bytes": 3368
+        }
+      ],
+      "explicit_exclusions": [],
+      "entry": "details/pixelfx/web/index.html",
+      "supplemental_entries": [
+        "web/index.html",
+        "web/lab.html",
+        "web/comparison.html"
+      ]
+    },
+    {
+      "id": "comfyui",
+      "name": "ComfyUI",
+      "source_project": "0026-comfyui-value-guide",
+      "inventory": "SD1.5图生图、Wan2.2图生视频、6步与3修改方向",
+      "omitted_at_first_publication": "输入图、第二例视频、节点解释、完整任务与模板研究",
+      "boundary": "未安装或本机推理；任务不是可导入的工作流JSON",
+      "kind": "complete-export",
+      "links": [],
+      "documents": [
+        "assets/SOURCES.md",
+        "OUR_BRIEF.md",
+        "README.md",
+        "UPSTREAM-NOTICE.md"
+      ],
+      "files": [
+        {
+          "path": "details/comfyui/assets/overview.svg",
+          "source": "0026-comfyui-value-guide/assets/overview.svg",
+          "source_sha256": "794cf39cbafc07c798361fc7d9e5f01dc575aadb06038458754f2ec2daeaaa62",
+          "sha256": "794cf39cbafc07c798361fc7d9e5f01dc575aadb06038458754f2ec2daeaaa62",
+          "comparison": "LF-text",
+          "bytes": 2399
+        },
+        {
+          "path": "details/comfyui/assets/SOURCES.md",
+          "source": "0026-comfyui-value-guide/assets/SOURCES.md",
+          "source_sha256": "e12ef329c71d8dc81d7aa0b20f4a8b3f0e66c9c197b1ff8afc3d77f4018e26d8",
+          "sha256": "e12ef329c71d8dc81d7aa0b20f4a8b3f0e66c9c197b1ff8afc3d77f4018e26d8",
+          "comparison": "LF-text",
+          "bytes": 1110
+        },
+        {
+          "path": "details/comfyui/OUR_BRIEF.md",
+          "source": "0026-comfyui-value-guide/OUR_BRIEF.md",
+          "source_sha256": "353a506ef0e6b9cf23d16df829f7e38f542b23a4a37677208ada64f11dc668ec",
+          "sha256": "2f80f7944a75efffb8566c03ebdbeec903138a43ae88a498dcbc743d7f3cc207",
+          "comparison": "LF-text",
+          "bytes": 1902
+        },
+        {
+          "path": "details/comfyui/README.md",
+          "source": "0026-comfyui-value-guide/README.md",
+          "source_sha256": "e9e3e88661d9e8b79aa0e33330c67aeb4587450ba5df140b888147aeb4c0c88d",
+          "sha256": "daa0ec022d4c6fc81dc1da4ba4ab55661944ede926fdd640d4fd17d314eca5f3",
+          "comparison": "LF-text",
+          "bytes": 5684
+        },
+        {
+          "path": "details/comfyui/source-notes.json",
+          "source": "0026-comfyui-value-guide/source-notes.json",
+          "source_sha256": "a9887f8f2d21018373d9543878f0332ac9019d3eccb9eb8639b5a66da05fd0cb",
+          "sha256": "a9887f8f2d21018373d9543878f0332ac9019d3eccb9eb8639b5a66da05fd0cb",
+          "comparison": "LF-text",
+          "bytes": 3606
+        },
+        {
+          "path": "details/comfyui/template-review.json",
+          "source": "0026-comfyui-value-guide/template-review.json",
+          "source_sha256": "568a6175f5db16ab1a39463d31a5ccdd3356806f83811edbf51a9469c045367d",
+          "sha256": "568a6175f5db16ab1a39463d31a5ccdd3356806f83811edbf51a9469c045367d",
+          "comparison": "LF-text",
+          "bytes": 1625
+        },
+        {
+          "path": "details/comfyui/UPSTREAM-NOTICE.md",
+          "source": "0026-comfyui-value-guide/UPSTREAM-NOTICE.md",
+          "source_sha256": "6aefae4f208dd41ded285c8c53247b87eea7ccbe03b50ca0ac4b378f3d5aef40",
+          "sha256": "6aefae4f208dd41ded285c8c53247b87eea7ccbe03b50ca0ac4b378f3d5aef40",
+          "comparison": "LF-text",
+          "bytes": 1234
+        },
+        {
+          "path": "details/comfyui/verification.json",
+          "source": "0026-comfyui-value-guide/verification.json",
+          "source_sha256": "0a8a1e471abc4efaf807005294b7a208771da1420cfa82e96c68db8ae0d2b65c",
+          "sha256": "800b8db656f39794d66abe2d0d908e779ef06733e90843b9ff000ff2b77aa3c4",
+          "comparison": "LF-text",
+          "bytes": 2729
+        },
+        {
+          "path": "details/comfyui/web/app.js",
+          "source": "0026-comfyui-value-guide/web/app.js",
+          "source_sha256": "5bf828e7ade3b9a3d33a80cc6cd8721336e5cec692a1b0920c8746238f350bb7",
+          "sha256": "5bf828e7ade3b9a3d33a80cc6cd8721336e5cec692a1b0920c8746238f350bb7",
+          "comparison": "LF-text",
+          "bytes": 10053
+        },
+        {
+          "path": "details/comfyui/web/index.html",
+          "source": "0026-comfyui-value-guide/web/index.html",
+          "source_sha256": "c4370af3f9f5840718250adb74303f66332b8aa24906aac15ea3cad0c4890caf",
+          "sha256": "235042de361202f47432916395aa615a4faac9c93d6b5146ff71a46785de8d46",
+          "comparison": "LF-text",
+          "bytes": 14660
+        },
+        {
+          "path": "details/comfyui/web/styles.css",
+          "source": "0026-comfyui-value-guide/web/styles.css",
+          "source_sha256": "086a73441299a211152753d237deedfb2346b7cb92309364bcfb8ab93f84d65d",
+          "sha256": "e63f1448dd27158c5e001ad9d13d9722eaac1e83200182a3f5197171cfe9960e",
+          "comparison": "LF-text",
+          "bytes": 10284
+        }
+      ],
+      "explicit_exclusions": [],
+      "entry": "details/comfyui/web/index.html",
+      "supplemental_entries": []
+    },
+    {
+      "id": "effectcraft",
+      "name": "EffectCraft",
+      "source_project": "0014-effectcraft-trial",
+      "inventory": "真实6秒V1/V2、保存重开修改、同帧验证与计时",
+      "omitted_at_first_publication": "V1播放器、同帧返修依据、完整BRIEF与脱敏记录",
+      "boundary": "本地原无桌面阅读页；CPU脚本路径通过，GPU／桌面／音频等未验",
+      "kind": "complete-export",
+      "links": [],
+      "documents": [
+        "assets/SOURCES.md",
+        "BRIEF.md",
+        "README.md"
+      ],
+      "files": [
+        {
+          "path": "details/effectcraft/assets/import-probe.png",
+          "source": "0014-effectcraft-trial/assets/import-probe.png",
+          "source_sha256": "f66e7cb29fa1bbc4b9708285f8cb81e5e4e22b40b42ce5976fe577dbfcbe8c4d",
+          "sha256": "f66e7cb29fa1bbc4b9708285f8cb81e5e4e22b40b42ce5976fe577dbfcbe8c4d",
+          "comparison": "exact",
+          "bytes": 118591
+        },
+        {
+          "path": "details/effectcraft/assets/SOURCES.md",
+          "source": "0014-effectcraft-trial/assets/SOURCES.md",
+          "source_sha256": "08d1fccd677bb2fb2ddc645c20e8d3d4091903a4a39fbb973178a2761e4501f7",
+          "sha256": "46b68a4b8a34e94438fb35a3bf890d754f8d2b847c84bbe8903054155e811f95",
+          "comparison": "LF-text",
+          "bytes": 559
+        },
+        {
+          "path": "details/effectcraft/assets/title-comparison.jpg",
+          "source": "0014-effectcraft-trial/assets/title-comparison.jpg",
+          "source_sha256": "78100138084924048aaa680dd3a9cac4ebc52a1fe66b255b2d2f7171053aadb3",
+          "sha256": "78100138084924048aaa680dd3a9cac4ebc52a1fe66b255b2d2f7171053aadb3",
+          "comparison": "exact",
+          "bytes": 98342
+        },
+        {
+          "path": "details/effectcraft/assets/v1-end.png",
+          "source": "0014-effectcraft-trial/assets/v1-end.png",
+          "source_sha256": "f79d82f2a03f39312cbab0c9687b8e51337d75cba02e0f85e9e66fd8cb462917",
+          "sha256": "f79d82f2a03f39312cbab0c9687b8e51337d75cba02e0f85e9e66fd8cb462917",
+          "comparison": "exact",
+          "bytes": 220274
+        },
+        {
+          "path": "details/effectcraft/assets/v1-middle.png",
+          "source": "0014-effectcraft-trial/assets/v1-middle.png",
+          "source_sha256": "59f85ce67ac7414d6d84452711d3949a2336ae8ddfea2037af449afa70b76f5b",
+          "sha256": "59f85ce67ac7414d6d84452711d3949a2336ae8ddfea2037af449afa70b76f5b",
+          "comparison": "exact",
+          "bytes": 196056
+        },
+        {
+          "path": "details/effectcraft/assets/v1-start.png",
+          "source": "0014-effectcraft-trial/assets/v1-start.png",
+          "source_sha256": "56a0a8cabdd9d93121871d69b1fb4050dc27f1c206a3919b0a9f3c766d8ffe63",
+          "sha256": "56a0a8cabdd9d93121871d69b1fb4050dc27f1c206a3919b0a9f3c766d8ffe63",
+          "comparison": "exact",
+          "bytes": 148141
+        },
+        {
+          "path": "details/effectcraft/assets/v2-end.png",
+          "source": "0014-effectcraft-trial/assets/v2-end.png",
+          "source_sha256": "f79d82f2a03f39312cbab0c9687b8e51337d75cba02e0f85e9e66fd8cb462917",
+          "sha256": "f79d82f2a03f39312cbab0c9687b8e51337d75cba02e0f85e9e66fd8cb462917",
+          "comparison": "exact",
+          "bytes": 220274
+        },
+        {
+          "path": "details/effectcraft/assets/v2-middle.png",
+          "source": "0014-effectcraft-trial/assets/v2-middle.png",
+          "source_sha256": "a55aa6722e8a4d1451c3a747dd75c466f795141511d22bbafea9f6e4c30c2503",
+          "sha256": "a55aa6722e8a4d1451c3a747dd75c466f795141511d22bbafea9f6e4c30c2503",
+          "comparison": "exact",
+          "bytes": 197632
+        },
+        {
+          "path": "details/effectcraft/assets/v2-start.png",
+          "source": "0014-effectcraft-trial/assets/v2-start.png",
+          "source_sha256": "56a0a8cabdd9d93121871d69b1fb4050dc27f1c206a3919b0a9f3c766d8ffe63",
+          "sha256": "56a0a8cabdd9d93121871d69b1fb4050dc27f1c206a3919b0a9f3c766d8ffe63",
+          "comparison": "exact",
+          "bytes": 148141
+        },
+        {
+          "path": "details/effectcraft/BRIEF.md",
+          "source": "0014-effectcraft-trial/BRIEF.md",
+          "source_sha256": "f9321d10500645b38257dbcc84f9074d83df7228d6d6271f3e458cfba7b88b4d",
+          "sha256": "f9321d10500645b38257dbcc84f9074d83df7228d6d6271f3e458cfba7b88b4d",
+          "comparison": "LF-text",
+          "bytes": 2064
+        },
+        {
+          "path": "details/effectcraft/engine-state.json",
+          "source": "0014-effectcraft-trial/engine-state.json",
+          "source_sha256": "a32ee5d74297f88b124a8f64ce09a6ce36927cdfb670c9e24571337a9221dcc9",
+          "sha256": "164161e32064d143a6868e080538f3bc11a66ba8c62b31c2d17cf8fd959c804b",
+          "comparison": "LF-text",
+          "bytes": 4715
+        },
+        {
+          "path": "details/effectcraft/README.md",
+          "source": "0014-effectcraft-trial/README.md",
+          "source_sha256": "eb852dc7810141e6a8a665c0695323123089253505c0658b8c6912f3e55204e4",
+          "sha256": "b9897202f7fde579b5d589b32625ea6bb1d2ab86a401df13d632eca4288d605d",
+          "comparison": "LF-text",
+          "bytes": 5693
+        },
+        {
+          "path": "details/effectcraft/title-v1.ecproj",
+          "source": "0014-effectcraft-trial/title-v1.ecproj",
+          "source_sha256": "1f057db8049358fcf5c22d5c85383d9c49098771d820c61895443fbb950d9d8a",
+          "sha256": "e3d2a8e3e52c5cd68de03086798aeb01840eb8e0945999023f77d97d93b9378d",
+          "comparison": "LF-text",
+          "bytes": 96739
+        },
+        {
+          "path": "details/effectcraft/title-v2.ecproj",
+          "source": "0014-effectcraft-trial/title-v2.ecproj",
+          "source_sha256": "6339eefb2d09d314ed41fc6809815b3c9d67692c46e02f28d1520aa5b47bbd26",
+          "sha256": "a619c66aa004ebe660cd5bfb24e76cd78878f27ec4c7e47625cfa2200d455c01",
+          "comparison": "LF-text",
+          "bytes": 96745
+        },
+        {
+          "path": "details/effectcraft/trial-record.json",
+          "source": "0014-effectcraft-trial/trial-record.json",
+          "source_sha256": "92ae097bdb727cf391d6d87525bbe6fe5aa48672d0cecc433066905f2c753797",
+          "sha256": "b6f8e67f10e0cdddcdcf4e15cabafe64b13d447681140ba24ce80d2dfa74ac98",
+          "comparison": "LF-text",
+          "bytes": 14499
+        }
+      ],
+      "explicit_exclusions": [
+        {
+          "path": "original runtime/CLI binary; silent source picture.mp4",
+          "reason": "保留脱敏引擎／验证记录，不发布引擎本身；工程路径脱敏，下载后需重关联素材，未验证异机重开。"
+        }
+      ],
+      "entry": "details/effectcraft/web/index.html",
+      "supplemental_entries": []
+    },
+    {
+      "id": "hyperframes",
+      "name": "HyperFrames",
+      "source_project": "0022-hyperframes-value-guide",
+      "inventory": "人物／图表／发布片3例、3套完整任务与取舍",
+      "omitted_at_first_publication": "图表和Inkwell、案例切换、三任务及播放限制",
+      "boundary": "未本机渲染；3任务未执行，原站和嵌入可用性可能不同",
+      "kind": "complete-export",
+      "links": [],
+      "documents": [
+        "assets/SOURCES.md",
+        "OUR_BRIEF.md",
+        "README.md"
+      ],
+      "files": [
+        {
+          "path": "details/hyperframes/assets/SOURCES.md",
+          "source": "0022-hyperframes-value-guide/assets/SOURCES.md",
+          "source_sha256": "4901451e8dbb55b4fc9d7d4f612c5a65a8602bb34a30334a4d59bf26737bf08c",
+          "sha256": "49a34975725580797ba021c62be8ab0575e3b5614b54ff86bc8401658f61e85f",
+          "comparison": "LF-text",
+          "bytes": 210
+        },
+        {
+          "path": "details/hyperframes/cases.json",
+          "source": "0022-hyperframes-value-guide/cases.json",
+          "source_sha256": "4c7300c28806581ac0e261ad615aafdeff0dee36837142458b53834435a503b5",
+          "sha256": "fafbc7d312afd4851437566175abc0c8ddf0ecbb36f117cf047b7bd6f6425c03",
+          "comparison": "LF-text",
+          "bytes": 10823
+        },
+        {
+          "path": "details/hyperframes/OUR_BRIEF.md",
+          "source": "0022-hyperframes-value-guide/OUR_BRIEF.md",
+          "source_sha256": "513aa5b5c0fd89f6a6bc9cccb344c8eeb2f55a0bddfcfd37f358c21005b554f1",
+          "sha256": "275f74919e68c653c58d28145518d0394341a9588dac0e7349d85e2530cd72b6",
+          "comparison": "LF-text",
+          "bytes": 6385
+        },
+        {
+          "path": "details/hyperframes/README.md",
+          "source": "0022-hyperframes-value-guide/README.md",
+          "source_sha256": "3eba805172912fb3c990dc773f82bdee33b670e27b38724ba5abe3e9d6882cbd",
+          "sha256": "af7c8d06329755f37ea6dc16d278785c9d17ad3665682830c8f0d553db0ede02",
+          "comparison": "LF-text",
+          "bytes": 5209
+        },
+        {
+          "path": "details/hyperframes/UPSTREAM-LICENSE.txt",
+          "source": "0022-hyperframes-value-guide/UPSTREAM-LICENSE.txt",
+          "source_sha256": "0b5239b6df18bbcc468b0e41bad659528e4bc280167181fb463277290956f027",
+          "sha256": "0b5239b6df18bbcc468b0e41bad659528e4bc280167181fb463277290956f027",
+          "comparison": "LF-text",
+          "bytes": 10955
+        },
+        {
+          "path": "details/hyperframes/verification.json",
+          "source": "0022-hyperframes-value-guide/verification.json",
+          "source_sha256": "16a9cc3641005bdb032b49487a4be08bfa3245788fda0e22c8e6612e692c31f5",
+          "sha256": "a5d753c9f603a1a4ae5bf8d59dffb3758c9ae00450409dbc2891da2cb2f0757a",
+          "comparison": "LF-text",
+          "bytes": 4415
+        },
+        {
+          "path": "details/hyperframes/web/index.html",
+          "source": "0022-hyperframes-value-guide/web/index.html",
+          "source_sha256": "9d8094880ab000bde8b6e181e6310e75b41b7bb73a328be7bbd4536dc9b555d5",
+          "sha256": "d9094dac9db790d2550f2191f8b0dd7a58d63768e8f6ac8fa186e2f3b8cd7b73",
+          "comparison": "LF-text",
+          "bytes": 24257
+        },
+        {
+          "path": "details/hyperframes/web/styles.css",
+          "source": "0022-hyperframes-value-guide/web/styles.css",
+          "source_sha256": "c9ec1e4f2a4e509d6f3e0ab0bb30a8051340f265be1ca8f862b512563980fc83",
+          "sha256": "6bb7ff018bb79e3e63994f4770ea91498f1dd31e22d5fd4e6effa56cb0336a15",
+          "comparison": "LF-text",
+          "bytes": 7949
+        }
+      ],
+      "explicit_exclusions": [],
+      "entry": "details/hyperframes/web/index.html",
+      "supplemental_entries": []
+    },
+    {
+      "id": "remotion",
+      "name": "Remotion",
+      "source_project": "0001-animation-skills-atlas",
+      "inventory": "已公开三工具6段V1/V2、同帧比较、图谱／实验／来源",
+      "omitted_at_first_publication": "总览未直达已有公开完整图谱、对照与实验入口",
+      "boundary": "无人工总工时；缓存及口径不同，不作跨库速度排名",
+      "kind": "reused-public",
+      "links": [
+        [
+          "六片V1/V2与同帧对照",
+          "https://yydshly.github.io/20261115_codex_project/demos/0001-animation-skills-atlas/compare.html"
+        ],
+        [
+          "整体理解与分工",
+          "https://yydshly.github.io/20261115_codex_project/demos/0001-animation-skills-atlas/summary.html"
+        ],
+        [
+          "作品与案例",
+          "https://yydshly.github.io/20261115_codex_project/demos/0001-animation-skills-atlas/cases.html"
+        ],
+        [
+          "作者效果展示",
+          "https://yydshly.github.io/20261115_codex_project/demos/0001-animation-skills-atlas/showcase.html"
+        ],
+        [
+          "交互实验",
+          "https://yydshly.github.io/20261115_codex_project/demos/0001-animation-skills-atlas/lab.html"
+        ],
+        [
+          "来源与许可",
+          "https://yydshly.github.io/20261115_codex_project/demos/0001-animation-skills-atlas/sources.html"
+        ]
+      ],
+      "documents": [],
+      "files": [],
+      "explicit_exclusions": [],
+      "reused_source_documents": [
+        {
+          "source": "0001-animation-skills-atlas/README.md",
+          "source_sha256": "7d7904d2c6aab341d8d8b5caa9367c8389043488bd22db88b2332708f5be8b8d"
+        }
+      ]
+    },
+    {
+      "id": "remotion-skills",
+      "name": "Remotion Skills",
+      "source_project": "0001-animation-skills-atlas",
+      "inventory": "已公开13官方任务入口与部分应用依据",
+      "omitted_at_first_publication": "总览未保留13任务索引直达入口",
+      "boundary": "与Remotion共用同一作品证据，13项并非全部实测",
+      "kind": "reused-public",
+      "links": [
+        [
+          "13个官方任务入口",
+          "https://yydshly.github.io/20261115_codex_project/demos/0001-animation-skills-atlas/index.html#skills"
+        ],
+        [
+          "运行库与指南分工",
+          "https://yydshly.github.io/20261115_codex_project/demos/0001-animation-skills-atlas/summary.html"
+        ],
+        [
+          "应用的共享样片",
+          "https://yydshly.github.io/20261115_codex_project/demos/0001-animation-skills-atlas/compare.html"
+        ]
+      ],
+      "documents": [],
+      "files": [],
+      "explicit_exclusions": [],
+      "reused_source_documents": [
+        {
+          "source": "0001-animation-skills-atlas/README.md",
+          "source_sha256": "7d7904d2c6aab341d8d8b5caa9367c8389043488bd22db88b2332708f5be8b8d"
+        }
+      ]
+    },
+    {
+      "id": "gsap",
+      "name": "GSAP",
+      "source_project": "0025-gsap-value-guide",
+      "inventory": "2作者片、8秒双风格时间线、播放／倒放／拖动",
+      "omitted_at_first_publication": "第二片、真实时间线、两版差异和完整任务",
+      "boundary": "未导出MP4、未接数字人同步或3D相机；CDN失败未模拟",
+      "kind": "complete-export",
+      "links": [],
+      "documents": [
+        "assets/SOURCES.md",
+        "OUR_BRIEF.md",
+        "README.md",
+        "UPSTREAM-NOTICE.md"
+      ],
+      "files": [
+        {
+          "path": "details/gsap/assets/overview.svg",
+          "source": "0025-gsap-value-guide/assets/overview.svg",
+          "source_sha256": "33cac74ed594043939d24e16f4b80c8a800d72ff2b23a536bf76af182cb460e1",
+          "sha256": "33cac74ed594043939d24e16f4b80c8a800d72ff2b23a536bf76af182cb460e1",
+          "comparison": "LF-text",
+          "bytes": 2396
+        },
+        {
+          "path": "details/gsap/assets/SOURCES.md",
+          "source": "0025-gsap-value-guide/assets/SOURCES.md",
+          "source_sha256": "cb9f0abde5a2aff4a275d467dd4677292b593820c63e49d53f3230a19692aaf9",
+          "sha256": "cb9f0abde5a2aff4a275d467dd4677292b593820c63e49d53f3230a19692aaf9",
+          "comparison": "LF-text",
+          "bytes": 885
+        },
+        {
+          "path": "details/gsap/OUR_BRIEF.md",
+          "source": "0025-gsap-value-guide/OUR_BRIEF.md",
+          "source_sha256": "bc1b290b76bd1d6eb314ecca7498b1414e078a0efd6bc37631237992c3936a70",
+          "sha256": "a6fad88b46677c160929531ff78725691a96409feb09405bc27810fe0b2aaf43",
+          "comparison": "LF-text",
+          "bytes": 1296
+        },
+        {
+          "path": "details/gsap/README.md",
+          "source": "0025-gsap-value-guide/README.md",
+          "source_sha256": "d9e0a146b51dd511051c41ca41fc48cc156f533435c0207711e5d646662e13b6",
+          "sha256": "b11f1c828c42573f3e2f076720439144d1611a0e1ea6942c5925638480e07f50",
+          "comparison": "LF-text",
+          "bytes": 5498
+        },
+        {
+          "path": "details/gsap/source-notes.json",
+          "source": "0025-gsap-value-guide/source-notes.json",
+          "source_sha256": "36109821ad646209c05b4977062dbc52c75d39180c02d608d04fd89997411b96",
+          "sha256": "36109821ad646209c05b4977062dbc52c75d39180c02d608d04fd89997411b96",
+          "comparison": "LF-text",
+          "bytes": 2659
+        },
+        {
+          "path": "details/gsap/UPSTREAM-NOTICE.md",
+          "source": "0025-gsap-value-guide/UPSTREAM-NOTICE.md",
+          "source_sha256": "e2f0424259810cccaee1de736bfc337d5fd943e19085eec99ea62a42a1db9534",
+          "sha256": "e2f0424259810cccaee1de736bfc337d5fd943e19085eec99ea62a42a1db9534",
+          "comparison": "LF-text",
+          "bytes": 1060
+        },
+        {
+          "path": "details/gsap/verification.json",
+          "source": "0025-gsap-value-guide/verification.json",
+          "source_sha256": "67fac62fa90ed0eb8c26976709df514c4e6e49536427b49c1306464574e4a4f5",
+          "sha256": "186c2c0444f64509825ac21886183fdf3955af8505897a190d66f063c1426b3e",
+          "comparison": "LF-text",
+          "bytes": 3233
+        },
+        {
+          "path": "details/gsap/web/app.js",
+          "source": "0025-gsap-value-guide/web/app.js",
+          "source_sha256": "1797fd05bd53980beb750495227d882f4902e57c8e48e16c22723ef03780f498",
+          "sha256": "1797fd05bd53980beb750495227d882f4902e57c8e48e16c22723ef03780f498",
+          "comparison": "LF-text",
+          "bytes": 7294
+        },
+        {
+          "path": "details/gsap/web/index.html",
+          "source": "0025-gsap-value-guide/web/index.html",
+          "source_sha256": "9d33c6bcc436515d47f0566c4401dffed02566d5d02716b69f21b1a61858de59",
+          "sha256": "a5ba16b664ae198a0762bfc844496fbe0061e4c048e469a1d5ea47b7469b9696",
+          "comparison": "LF-text",
+          "bytes": 14546
+        },
+        {
+          "path": "details/gsap/web/styles.css",
+          "source": "0025-gsap-value-guide/web/styles.css",
+          "source_sha256": "cc8a826eff78ae6f1a4bead8d9fc193caf576dde7e6af7e1b7558c3b531cda3c",
+          "sha256": "cc8a826eff78ae6f1a4bead8d9fc193caf576dde7e6af7e1b7558c3b531cda3c",
+          "comparison": "LF-text",
+          "bytes": 6824
+        }
+      ],
+      "explicit_exclusions": [],
+      "entry": "details/gsap/web/index.html",
+      "supplemental_entries": []
+    },
+    {
+      "id": "blender",
+      "name": "Blender MCP",
+      "source_project": "0023-blender-mcp-value-guide",
+      "inventory": "早期作者演示、操作反馈分步原理、完整庭院草案",
+      "omitted_at_first_publication": "原理切换、完整任务、来源与验证记录",
+      "boundary": "未安装或执行Blender；旧演示不能等同当前源码重跑",
+      "kind": "complete-export",
+      "links": [],
+      "documents": [
+        "assets/SOURCES.md",
+        "OUR_BRIEF.md",
+        "README.md"
+      ],
+      "files": [
+        {
+          "path": "details/blender/assets/overview.svg",
+          "source": "0023-blender-mcp-value-guide/assets/overview.svg",
+          "source_sha256": "11b1eba380edbece340c0f722f8f158d458dcae63444f2692804a9dface68494",
+          "sha256": "e0195b0c19d822ed9ec068966e08d7c5410ff06d1c0a1889dbf6da1f40172b01",
+          "comparison": "LF-text",
+          "bytes": 3503
+        },
+        {
+          "path": "details/blender/assets/SOURCES.md",
+          "source": "0023-blender-mcp-value-guide/assets/SOURCES.md",
+          "source_sha256": "9e350d064ac8945577f8748f46f665681db487d46d6fa183711c02250e3059b6",
+          "sha256": "af79b4cc31f4adca725034dda91d773931fada159f539dd90159e8e322323fcf",
+          "comparison": "LF-text",
+          "bytes": 345
+        },
+        {
+          "path": "details/blender/OUR_BRIEF.md",
+          "source": "0023-blender-mcp-value-guide/OUR_BRIEF.md",
+          "source_sha256": "64a19fb572cd902f7ffd9ca96529ba0f983e7a8fed4b7f791919f676d0e5ad92",
+          "sha256": "e528df66c25d1325b68fdc8290e7091f0313859b8f2a1e3a100abfc5e32a370f",
+          "comparison": "LF-text",
+          "bytes": 1789
+        },
+        {
+          "path": "details/blender/page-data.json",
+          "source": "0023-blender-mcp-value-guide/page-data.json",
+          "source_sha256": "c2a003193e09ed3519cfe46f4f1d9308d22d6c346d50a65fe5701108712641e2",
+          "sha256": "52720abb9af803f4b2afc2b58f3d95908b125889a307caed9f13bf4101022cb6",
+          "comparison": "LF-text",
+          "bytes": 4591
+        },
+        {
+          "path": "details/blender/README.md",
+          "source": "0023-blender-mcp-value-guide/README.md",
+          "source_sha256": "6940ff5e7a8be21709309b7b84a9b420836d45de0b70388b15b29cb39937177b",
+          "sha256": "f4b9d4ccca8317a3fae5d164d9add5d6997e151408dfe9e10b7d1a83fc804858",
+          "comparison": "LF-text",
+          "bytes": 4460
+        },
+        {
+          "path": "details/blender/source-notes.json",
+          "source": "0023-blender-mcp-value-guide/source-notes.json",
+          "source_sha256": "710a6e9fcafd9e7ffe800a6e4cb0c45884d66131bd74fcd68682910aac8151f1",
+          "sha256": "710a6e9fcafd9e7ffe800a6e4cb0c45884d66131bd74fcd68682910aac8151f1",
+          "comparison": "LF-text",
+          "bytes": 2918
+        },
+        {
+          "path": "details/blender/UPSTREAM-LICENSE.txt",
+          "source": "0023-blender-mcp-value-guide/UPSTREAM-LICENSE.txt",
+          "source_sha256": "048c8f0b94adbf94c455349754f3b460aa1248e3ad1b4fe5794fdbe18b60ef44",
+          "sha256": "048c8f0b94adbf94c455349754f3b460aa1248e3ad1b4fe5794fdbe18b60ef44",
+          "comparison": "LF-text",
+          "bytes": 1093
+        },
+        {
+          "path": "details/blender/verification.json",
+          "source": "0023-blender-mcp-value-guide/verification.json",
+          "source_sha256": "e9685354c2b0b85c954d9dc42aef9a267b7c22edeb5e590aad0e5d41e94fcc9c",
+          "sha256": "cca7d88184d8d97b8873a79b557d800d241a78fc9c3bb7b1fcc60b25a70bbf51",
+          "comparison": "LF-text",
+          "bytes": 2085
+        },
+        {
+          "path": "details/blender/web/index.html",
+          "source": "0023-blender-mcp-value-guide/web/index.html",
+          "source_sha256": "8827da912155eeac5612eb92b3c8d240218c477f8bd782fe25932f2f2ce1307a",
+          "sha256": "ca8c65ca285050155dfb060e1a1a14ba847db4d14f80302bd8d8a749977e676c",
+          "comparison": "LF-text",
+          "bytes": 16917
+        },
+        {
+          "path": "details/blender/web/styles.css",
+          "source": "0023-blender-mcp-value-guide/web/styles.css",
+          "source_sha256": "2f01ba479ba90377e226600ab3f413b8480f66ce6a9503a83e7d0a31dd802955",
+          "sha256": "194cf672998dab1097b9c21dce3cad13b4c091218a4d7923ce5053c02e1c6c42",
+          "comparison": "LF-text",
+          "bytes": 10131
+        }
+      ],
+      "explicit_exclusions": [],
+      "entry": "details/blender/web/index.html",
+      "supplemental_entries": []
+    },
+    {
+      "id": "three",
+      "name": "Three.js",
+      "source_project": "0012-world-building-lab",
+      "inventory": "已公开世界总览、导览、环境图谱和连续主线",
+      "omitted_at_first_publication": "完整世界入口被降为摘要；11月17图文也已滞后后续研究",
+      "boundary": "新增研究滞后单列；教学尺度，不能称完整游戏或全区域复验",
+      "kind": "reused-public",
+      "links": [
+        [
+          "当前世界研究总览",
+          "https://yydshly.github.io/20261115_codex_project/demos/0012-world-building-lab/world-report.html"
+        ],
+        [
+          "世界导览",
+          "https://yydshly.github.io/20261115_codex_project/demos/0012-world-building-lab/journey.html"
+        ],
+        [
+          "连续主线与生活线",
+          "https://yydshly.github.io/20261115_codex_project/demos/0012-world-building-lab/expedition.html"
+        ],
+        [
+          "环境图谱与未完成项",
+          "https://yydshly.github.io/20261115_codex_project/demos/0012-world-building-lab/environment.html"
+        ]
+      ],
+      "documents": [],
+      "files": [],
+      "explicit_exclusions": [],
+      "reused_source_documents": [
+        {
+          "source": "0012-world-building-lab/README.md",
+          "source_sha256": "e02219ec96b916a6b289fa346ca49819d8b95b82b580d0df21f5d5bb508ad0c0"
+        }
+      ]
+    },
+    {
+      "id": "unslop",
+      "name": "Unslop",
+      "source_project": "0027-unslop-value-guide",
+      "inventory": "过程联系表选1/2/5/8帧、仪表盘／Meadow、局部文案建议",
+      "omitted_at_first_publication": "过程切换、Meadow、局部前后建议和完整任务",
+      "boundary": "未完整执行技能；局部建议未回写ComfyUI原页",
+      "kind": "complete-export",
+      "links": [],
+      "documents": [
+        "assets/SOURCES.md",
+        "OUR_BRIEF.md",
+        "README.md",
+        "UPSTREAM-NOTICE.md"
+      ],
+      "files": [
+        {
+          "path": "details/unslop/assets/overview.svg",
+          "source": "0027-unslop-value-guide/assets/overview.svg",
+          "source_sha256": "2000ebac031b4cc91a800a307a342cd2febbb28fa4127848465e270e66ef3c61",
+          "sha256": "2000ebac031b4cc91a800a307a342cd2febbb28fa4127848465e270e66ef3c61",
+          "comparison": "LF-text",
+          "bytes": 2465
+        },
+        {
+          "path": "details/unslop/assets/SOURCES.md",
+          "source": "0027-unslop-value-guide/assets/SOURCES.md",
+          "source_sha256": "acdf84d4723d9fc507d4780122c6dfb82ac7bf65728d775c0fa8038d6f509e02",
+          "sha256": "acdf84d4723d9fc507d4780122c6dfb82ac7bf65728d775c0fa8038d6f509e02",
+          "comparison": "LF-text",
+          "bytes": 1070
+        },
+        {
+          "path": "details/unslop/OUR_BRIEF.md",
+          "source": "0027-unslop-value-guide/OUR_BRIEF.md",
+          "source_sha256": "940e3a187b483e64c6517b14c4ce3ef698d96bc654d4884f8952663863f2a062",
+          "sha256": "ddd6d08cc740de916f2f0ce5a2b6624565d2fdb85af2311d3dfb34c624da69e0",
+          "comparison": "LF-text",
+          "bytes": 1611
+        },
+        {
+          "path": "details/unslop/README.md",
+          "source": "0027-unslop-value-guide/README.md",
+          "source_sha256": "5144c62d9b3bd77fec39a56f9db6778518e80b3f547b2c74af3b0e317a8869cf",
+          "sha256": "256a221982a0cc102b8bd191893686b9928dc3af7ac0a05683b007cd090dc1b6",
+          "comparison": "LF-text",
+          "bytes": 5985
+        },
+        {
+          "path": "details/unslop/source-notes.json",
+          "source": "0027-unslop-value-guide/source-notes.json",
+          "source_sha256": "0972544bc744f34c585dd011b8b6c85246d0344705c0346ed4f45fe80075be7f",
+          "sha256": "0972544bc744f34c585dd011b8b6c85246d0344705c0346ed4f45fe80075be7f",
+          "comparison": "LF-text",
+          "bytes": 3511
+        },
+        {
+          "path": "details/unslop/UPSTREAM-LICENSE.txt",
+          "source": "0027-unslop-value-guide/UPSTREAM-LICENSE.txt",
+          "source_sha256": "b0795076b6787cb92063ffd73df82a6930705dca321b249e10a9ad5175428fff",
+          "sha256": "b0795076b6787cb92063ffd73df82a6930705dca321b249e10a9ad5175428fff",
+          "comparison": "LF-text",
+          "bytes": 19055
+        },
+        {
+          "path": "details/unslop/UPSTREAM-NOTICE.md",
+          "source": "0027-unslop-value-guide/UPSTREAM-NOTICE.md",
+          "source_sha256": "217895dd0883e27248ace30be618c9d0740cd7c93b6d159cd387f4b3485547fb",
+          "sha256": "217895dd0883e27248ace30be618c9d0740cd7c93b6d159cd387f4b3485547fb",
+          "comparison": "LF-text",
+          "bytes": 1237
+        },
+        {
+          "path": "details/unslop/verification.json",
+          "source": "0027-unslop-value-guide/verification.json",
+          "source_sha256": "16f993dc2f73c6c057ffcb306d1c89a209371698fbcd1a9ec639822142f468f1",
+          "sha256": "2cdd2b1a95eb934b4962f2f152e3b3bf3493f6f40f55abce3f81794d7d433a43",
+          "comparison": "LF-text",
+          "bytes": 2749
+        },
+        {
+          "path": "details/unslop/web/app.js",
+          "source": "0027-unslop-value-guide/web/app.js",
+          "source_sha256": "922fd235738121a0362067bbb424c2ddcf083f08b63f64ceaf343f9ec6e3d286",
+          "sha256": "d6d0c795a703093fc725c9dfcf05daef673c4ce6447b2ad400e5b42c8ffacc7f",
+          "comparison": "LF-text",
+          "bytes": 7168
+        },
+        {
+          "path": "details/unslop/web/index.html",
+          "source": "0027-unslop-value-guide/web/index.html",
+          "source_sha256": "16d8ebca1adee8786b105f667174f171ff175048473155b207ccb7667094f95d",
+          "sha256": "f0946c179105c5ed659d9cb906f83f922c0f7245f739637d7f64dd3b370641d3",
+          "comparison": "LF-text",
+          "bytes": 13774
+        },
+        {
+          "path": "details/unslop/web/styles.css",
+          "source": "0027-unslop-value-guide/web/styles.css",
+          "source_sha256": "1c737cb2d73311675b2027205401eae5a370ba873d08ba61cc14acf2e0c98c0f",
+          "sha256": "7ecc2be884f437493980ffbaf0e37d876150c818d94d1547a2cd1850bac0797c",
+          "comparison": "LF-text",
+          "bytes": 9648
+        }
+      ],
+      "explicit_exclusions": [],
+      "entry": "details/unslop/web/index.html",
+      "supplemental_entries": []
+    },
+    {
+      "id": "impeccable",
+      "name": "Impeccable",
+      "source_project": "0029-impeccable-value-guide",
+      "inventory": "旅馆有／无、Neo设计稿／实站首屏、4命令说明",
+      "omitted_at_first_publication": "before图、Neo两图／入口、命令切换和完整任务",
+      "boundary": "只点过实站轮播；未真audit、检测器或Live，未验业务",
+      "kind": "complete-export",
+      "links": [],
+      "documents": [
+        "assets/SOURCES.md",
+        "OUR_BRIEF.md",
+        "README.md",
+        "UPSTREAM-NOTICE.md"
+      ],
+      "files": [
+        {
+          "path": "details/impeccable/assets/overview.svg",
+          "source": "0029-impeccable-value-guide/assets/overview.svg",
+          "source_sha256": "a3a2a27f6647149c5fe6548c1d1f7f2017e2ef7de1a3413d9f90c0821a170319",
+          "sha256": "a3a2a27f6647149c5fe6548c1d1f7f2017e2ef7de1a3413d9f90c0821a170319",
+          "comparison": "LF-text",
+          "bytes": 2390
+        },
+        {
+          "path": "details/impeccable/assets/SOURCES.md",
+          "source": "0029-impeccable-value-guide/assets/SOURCES.md",
+          "source_sha256": "17566fa6962d32e4cb73bb4174916c812490ff7fb344c97a826233410e76bebb",
+          "sha256": "17566fa6962d32e4cb73bb4174916c812490ff7fb344c97a826233410e76bebb",
+          "comparison": "LF-text",
+          "bytes": 1238
+        },
+        {
+          "path": "details/impeccable/OUR_BRIEF.md",
+          "source": "0029-impeccable-value-guide/OUR_BRIEF.md",
+          "source_sha256": "dd090aa3cfffeba02034a02d682d4517450f2037aa80342dbde09604fdc27f0e",
+          "sha256": "e620261da46964c6467594319e34a096389674b64fc15fb5f39cb9b525433321",
+          "comparison": "LF-text",
+          "bytes": 1663
+        },
+        {
+          "path": "details/impeccable/README.md",
+          "source": "0029-impeccable-value-guide/README.md",
+          "source_sha256": "130bfbf54d5ec39fe216bdc3e98716cbbc7fe6a7e660bdc1dfc53eeaa22ac183",
+          "sha256": "5655137dff0fd9a44e07ef9e32c3fae94812535439a5b179e8dd430f5612783e",
+          "comparison": "LF-text",
+          "bytes": 6619
+        },
+        {
+          "path": "details/impeccable/source-notes.json",
+          "source": "0029-impeccable-value-guide/source-notes.json",
+          "source_sha256": "32fdf7ced055e16e4d0c4b62681984b7bc64ec80e39de64f62c2140418629672",
+          "sha256": "32fdf7ced055e16e4d0c4b62681984b7bc64ec80e39de64f62c2140418629672",
+          "comparison": "LF-text",
+          "bytes": 4130
+        },
+        {
+          "path": "details/impeccable/UPSTREAM-LICENSE.txt",
+          "source": "0029-impeccable-value-guide/UPSTREAM-LICENSE.txt",
+          "source_sha256": "72bdc6c2866074f26236c6313f44acb6e26dd58e605aa7aa8158f4ab7ef9b069",
+          "sha256": "72bdc6c2866074f26236c6313f44acb6e26dd58e605aa7aa8158f4ab7ef9b069",
+          "comparison": "LF-text",
+          "bytes": 10959
+        },
+        {
+          "path": "details/impeccable/UPSTREAM-NOTICE.md",
+          "source": "0029-impeccable-value-guide/UPSTREAM-NOTICE.md",
+          "source_sha256": "1b347de5ccbdc461dce1fd4d0a8d4e517c30d0dbd3b693cec5db2e651dbd668c",
+          "sha256": "1b347de5ccbdc461dce1fd4d0a8d4e517c30d0dbd3b693cec5db2e651dbd668c",
+          "comparison": "LF-text",
+          "bytes": 516
+        },
+        {
+          "path": "details/impeccable/verification.json",
+          "source": "0029-impeccable-value-guide/verification.json",
+          "source_sha256": "1567230abf34061562f8e3001b18230fe0b346f51eb660dc416ea09fc8951213",
+          "sha256": "b9cc1d6b60e9ffac5dc493c703447eff81b894e5f36f036f16106ece5da13f97",
+          "comparison": "LF-text",
+          "bytes": 2893
+        },
+        {
+          "path": "details/impeccable/web/app.js",
+          "source": "0029-impeccable-value-guide/web/app.js",
+          "source_sha256": "6ffa350eaaf6df2ce958e2912db071e8ae3f565c906cf03471b0647534b4cb24",
+          "sha256": "6ffa350eaaf6df2ce958e2912db071e8ae3f565c906cf03471b0647534b4cb24",
+          "comparison": "LF-text",
+          "bytes": 5908
+        },
+        {
+          "path": "details/impeccable/web/index.html",
+          "source": "0029-impeccable-value-guide/web/index.html",
+          "source_sha256": "eaa2076bb396172cf6019a8e0654055227d59a869154bf851ad01bf9fd6588e4",
+          "sha256": "ff0625f9306e21dc4bcf0d9e7d77c2b1806f00b4212a98e83d70cff3cfbe31b9",
+          "comparison": "LF-text",
+          "bytes": 13272
+        },
+        {
+          "path": "details/impeccable/web/styles.css",
+          "source": "0029-impeccable-value-guide/web/styles.css",
+          "source_sha256": "cc58c446b26cc622939da87864514a57a597702e6011e017ba533becc0800429",
+          "sha256": "9deb8a58fc13b0da785b7a6fe8fa079f26c3760841c90ea7e59850238abf7853",
+          "comparison": "LF-text",
+          "bytes": 9054
+        }
+      ],
+      "explicit_exclusions": [],
+      "entry": "details/impeccable/web/index.html",
+      "supplemental_entries": []
+    },
+    {
+      "id": "anthropic",
+      "name": "Anthropic Skills",
+      "source_project": "0030-anthropic-skills-value-guide",
+      "inventory": "首页／博客2组4图、3层读取、3范例、完整任务",
+      "omitted_at_first_publication": "before／博客组、机制切换、范例和完整任务",
+      "boundary": "官方历史图与固定源码日期分开；未安装执行或测收益",
+      "kind": "complete-export",
+      "links": [],
+      "documents": [
+        "assets/SOURCES.md",
+        "OUR_BRIEF.md",
+        "README.md"
+      ],
+      "files": [
+        {
+          "path": "details/anthropic/assets/overview.svg",
+          "source": "0030-anthropic-skills-value-guide/assets/overview.svg",
+          "source_sha256": "14bee47207618e7b9997b448c84fa88e039147f705820e7b32eef6ccf79fbcb2",
+          "sha256": "14bee47207618e7b9997b448c84fa88e039147f705820e7b32eef6ccf79fbcb2",
+          "comparison": "LF-text",
+          "bytes": 1839
+        },
+        {
+          "path": "details/anthropic/assets/SOURCES.md",
+          "source": "0030-anthropic-skills-value-guide/assets/SOURCES.md",
+          "source_sha256": "1f2a88eb505340fbf2e7ab65c86dadd85b95569e1839fcb8be120a89b8936838",
+          "sha256": "1f2a88eb505340fbf2e7ab65c86dadd85b95569e1839fcb8be120a89b8936838",
+          "comparison": "LF-text",
+          "bytes": 877
+        },
+        {
+          "path": "details/anthropic/OUR_BRIEF.md",
+          "source": "0030-anthropic-skills-value-guide/OUR_BRIEF.md",
+          "source_sha256": "c5223289b32c4b23806bc0576f8038e834a0f20d0e02ad966a99cd2c8927fee0",
+          "sha256": "c5223289b32c4b23806bc0576f8038e834a0f20d0e02ad966a99cd2c8927fee0",
+          "comparison": "LF-text",
+          "bytes": 1626
+        },
+        {
+          "path": "details/anthropic/README.md",
+          "source": "0030-anthropic-skills-value-guide/README.md",
+          "source_sha256": "da856f199034ba95c71cda2a162200fe2db2d65a0d2f6e59041c47c1e6f03217",
+          "sha256": "4ed297a26a62005ba4f97822e5398fb7eb9998ee5c9ace075a081872609b5670",
+          "comparison": "LF-text",
+          "bytes": 4606
+        },
+        {
+          "path": "details/anthropic/source-notes.json",
+          "source": "0030-anthropic-skills-value-guide/source-notes.json",
+          "source_sha256": "ddb5b8486efe6c76d53a0da08984ad6e93a120ed76ebb73df3d253c0dd224e06",
+          "sha256": "e5cc3a13ad5a45e19f10d66d80fb53d9c33d036258b67a3246b73175e4af2a88",
+          "comparison": "LF-text",
+          "bytes": 2720
+        },
+        {
+          "path": "details/anthropic/UPSTREAM-LICENSE.txt",
+          "source": "0030-anthropic-skills-value-guide/UPSTREAM-LICENSE.txt",
+          "source_sha256": "809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0",
+          "sha256": "809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0",
+          "comparison": "LF-text",
+          "bytes": 10353
+        },
+        {
+          "path": "details/anthropic/verification.json",
+          "source": "0030-anthropic-skills-value-guide/verification.json",
+          "source_sha256": "36e22b534086a802c20898b271285b96c399be3a091de2970199763b7eaa3c1d",
+          "sha256": "4bed8d9b2cc1c8e5366714f75a349ea031169ae738969437f6f73204ae59c403",
+          "comparison": "LF-text",
+          "bytes": 2894
+        },
+        {
+          "path": "details/anthropic/web/app.js",
+          "source": "0030-anthropic-skills-value-guide/web/app.js",
+          "source_sha256": "9f98eedb242b7240f10342efa25541a1056a395b7d089b79783e95258fe635bd",
+          "sha256": "9f98eedb242b7240f10342efa25541a1056a395b7d089b79783e95258fe635bd",
+          "comparison": "LF-text",
+          "bytes": 4061
+        },
+        {
+          "path": "details/anthropic/web/index.html",
+          "source": "0030-anthropic-skills-value-guide/web/index.html",
+          "source_sha256": "acbd403ff5dd9537cf4421452844b08031be4d7bc0a60f48582a074bbae40123",
+          "sha256": "acbd403ff5dd9537cf4421452844b08031be4d7bc0a60f48582a074bbae40123",
+          "comparison": "LF-text",
+          "bytes": 11936
+        },
+        {
+          "path": "details/anthropic/web/styles.css",
+          "source": "0030-anthropic-skills-value-guide/web/styles.css",
+          "source_sha256": "7abf0a881752067bd366116fc2f15e99d45cdd106069d181147a5916d620eca5",
+          "sha256": "7abf0a881752067bd366116fc2f15e99d45cdd106069d181147a5916d620eca5",
+          "comparison": "LF-text",
+          "bytes": 5082
+        }
+      ],
+      "explicit_exclusions": [],
+      "entry": "details/anthropic/web/index.html",
+      "supplemental_entries": []
+    }
+  ],
+  "source_files": 228,
+  "media_manifest": "detail-media.json",
+  "guide_policy": "继续沿用3200×10440原图，SHA-256锁定；新增完整研究入口与覆盖清单，不重绘历史图。"
+}

@@ -1,0 +1,319 @@
+{
+  "date": "2026-11-16",
+  "scene": {
+    "duration": 12,
+    "fps": 30,
+    "camera": {
+      "x": 183,
+      "y": 92
+    },
+    "player": {
+      "x": 365,
+      "y": 248,
+      "facing": "right"
+    },
+    "cat": {
+      "x": 346,
+      "y": 251,
+      "facing": 1
+    },
+    "weather": "rain",
+    "seed": 4,
+    "manualRippleSeconds": [
+      3,
+      8
+    ]
+  },
+  "modes": {
+    "off": {
+      "name": "A · 关闭 PixelFX",
+      "description": "保留人物、撑伞、树动、湿地面和灯窗"
+    },
+    "current": {
+      "name": "B · 当前效果",
+      "description": "此前小庭的雨和水纹设置"
+    },
+    "refined": {
+      "name": "C · 自然风格返修",
+      "description": "雨更疏、更缓；冷灰雨线，水纹和光更克制"
+    }
+  },
+  "refinement": {
+    "rainDensity": 0.22,
+    "rainSpeed": 0.72,
+    "rainLight": 0.14,
+    "rainOpacity": 0.78,
+    "waterLight": 0.08,
+    "waterOpacity": 0.55,
+    "rainPalette": [
+      "#172b35",
+      "#29414e",
+      "#3f5966",
+      "#5b7380",
+      "#7d9299",
+      "#a0b0b1",
+      "#c0c9c0",
+      "#d9ddcf"
+    ],
+    "waterPalette": [
+      "#173540",
+      "#264955",
+      "#3c6370",
+      "#527d88",
+      "#749b9e",
+      "#a5b8ad"
+    ]
+  },
+  "refinementScope": "PixelFX rain/ripple options, rain update rate, and host effect-layer opacity. No changes to world artwork, geometry, host animation, host lamp/window light or local save.",
+  "fixedHostScope": "Umbrella, tree motion, cottage chimney smoke, wet ground, water highlights and warm window/lamp light remain in A/B/C. A disables effect recipe draw calls, not every core-library utility.",
+  "timing": {
+    "createdAt": "2026-11-16T08:18:37.379Z",
+    "taskStartedAt": "2026-11-16T08:12:24Z",
+    "scene": {
+      "duration": 12,
+      "fps": 30,
+      "camera": {
+        "x": 183,
+        "y": 92
+      },
+      "player": {
+        "x": 365,
+        "y": 248,
+        "facing": "right"
+      },
+      "cat": {
+        "x": 346,
+        "y": 251,
+        "facing": 1
+      },
+      "weather": "rain",
+      "seed": 4,
+      "manualRippleSeconds": [
+        3,
+        8
+      ]
+    },
+    "worldSha256": "5ab38cea6294ed16dc6e7514d7535b9cbd848972ef3ba241fd507d5e0b7d2866",
+    "snapshotTime": 4,
+    "styleRevisionStartedAt": "2026-11-16T08:18:38.588682+00:00",
+    "styleRevisionFinishedAt": "2026-11-16T08:20:57.539665+00:00",
+    "styleRevisionWallSeconds": 138.950983,
+    "styleRevisionMeaning": "Wall-clock parameter edit plus first static visual review. Subsequent export, player UI and motion QA are timed separately.",
+    "threeVideoRenderWallSeconds": 7.04,
+    "labelledAssemblyWallSeconds": 2.111,
+    "taskFinishedAt": "2026-11-16T08:33:55.909528+00:00",
+    "totalWallSeconds": 1291.91,
+    "stagesSeconds": {
+      "baselineAndExperimentSetup": 374.589,
+      "styleParametersAndFirstStaticReview": 138.951,
+      "exportsPlayerMotionChecksDocumentationAndFinalValidation": 778.37
+    },
+    "accountingNote": "Stage intervals sum to total wall time. The 7.040-second render and 2.111-second labelled assembly are sub-operations inside the last interval; do not add them again. Wall times include reasoning, edits, tool waits and inspections, not only CPU or typing time."
+  },
+  "checks": [
+    "Existing world.mjs SHA256 is unchanged.",
+    "All 360 frames share exactly the same underlying scenery pixels, player/cat/camera and saved world state.",
+    "Off and current frames at 4 s match the pre-revision baseline byte for byte.",
+    "Same world seed, elapsed time and ripple trigger events in all versions."
+  ],
+  "snapshots": [
+    {
+      "seconds": 2,
+      "currentAgainstOff": {
+        "changedPixels": 3299,
+        "meanAbsoluteChannelDelta": 1.508
+      },
+      "refinedAgainstOff": {
+        "changedPixels": 2762,
+        "meanAbsoluteChannelDelta": 0.596
+      },
+      "interpretation": "Pixel differences show contribution and intensity; they are not a quality score."
+    },
+    {
+      "seconds": 4,
+      "currentAgainstOff": {
+        "changedPixels": 3942,
+        "meanAbsoluteChannelDelta": 1.614
+      },
+      "refinedAgainstOff": {
+        "changedPixels": 3321,
+        "meanAbsoluteChannelDelta": 0.661
+      },
+      "interpretation": "Pixel differences show contribution and intensity; they are not a quality score."
+    },
+    {
+      "seconds": 6,
+      "currentAgainstOff": {
+        "changedPixels": 1450,
+        "meanAbsoluteChannelDelta": 0.836
+      },
+      "refinedAgainstOff": {
+        "changedPixels": 601,
+        "meanAbsoluteChannelDelta": 0.425
+      },
+      "interpretation": "Pixel differences show contribution and intensity; they are not a quality score."
+    },
+    {
+      "seconds": 8.5,
+      "currentAgainstOff": {
+        "changedPixels": 3973,
+        "meanAbsoluteChannelDelta": 1.516
+      },
+      "refinedAgainstOff": {
+        "changedPixels": 3399,
+        "meanAbsoluteChannelDelta": 0.621
+      },
+      "interpretation": "Pixel differences show contribution and intensity; they are not a quality score."
+    },
+    {
+      "seconds": 11,
+      "currentAgainstOff": {
+        "changedPixels": 1359,
+        "meanAbsoluteChannelDelta": 0.913
+      },
+      "refinedAgainstOff": {
+        "changedPixels": 600,
+        "meanAbsoluteChannelDelta": 0.39
+      },
+      "interpretation": "Pixel differences show contribution and intensity; they are not a quality score."
+    }
+  ],
+  "worldSourceSha256": "5ab38cea6294ed16dc6e7514d7535b9cbd848972ef3ba241fd507d5e0b7d2866",
+  "comparisonSourceSha256": "15f07323b814a9bde991dd250444c09804ab8bde96d3d56ef4e0f56ebbd4b42a",
+  "outputs": {
+    "off": {
+      "path": "renders/comparison/off.mp4",
+      "duration": 12,
+      "fps": 30,
+      "source": [
+        320,
+        180
+      ],
+      "output": [
+        1280,
+        720
+      ],
+      "audio": false,
+      "sha256": "83b38e6f3825d5b20a814fa0e5e0faf92b2f209b1f4cd3d6431b8064e5763c73",
+      "ffprobe": {
+        "programs": [],
+        "streams": [
+          {
+            "codec_name": "h264",
+            "codec_type": "video",
+            "width": 1280,
+            "height": 720,
+            "r_frame_rate": "30/1",
+            "nb_frames": "360"
+          }
+        ],
+        "format": {
+          "duration": "12.000000"
+        }
+      }
+    },
+    "current": {
+      "path": "renders/comparison/current.mp4",
+      "duration": 12,
+      "fps": 30,
+      "source": [
+        320,
+        180
+      ],
+      "output": [
+        1280,
+        720
+      ],
+      "audio": false,
+      "sha256": "099d521ad6bbe0f6bf32d6ee948a996a20e26a6432cdf986d15faf192bcace54",
+      "ffprobe": {
+        "programs": [],
+        "streams": [
+          {
+            "codec_name": "h264",
+            "codec_type": "video",
+            "width": 1280,
+            "height": 720,
+            "r_frame_rate": "30/1",
+            "nb_frames": "360"
+          }
+        ],
+        "format": {
+          "duration": "12.000000"
+        }
+      }
+    },
+    "refined": {
+      "path": "renders/comparison/refined.mp4",
+      "duration": 12,
+      "fps": 30,
+      "source": [
+        320,
+        180
+      ],
+      "output": [
+        1280,
+        720
+      ],
+      "audio": false,
+      "sha256": "e65baad3db61998f327a506b4c1559a4df01769efc445c2d38343c8d8e3b8be7",
+      "ffprobe": {
+        "programs": [],
+        "streams": [
+          {
+            "codec_name": "h264",
+            "codec_type": "video",
+            "width": 1280,
+            "height": 720,
+            "r_frame_rate": "30/1",
+            "nb_frames": "360"
+          }
+        ],
+        "format": {
+          "duration": "12.000000"
+        }
+      }
+    },
+    "comparison": {
+      "path": "renders/comparison/abc-synchronized.mp4",
+      "duration": 12,
+      "fps": 30,
+      "output": [
+        1920,
+        530
+      ],
+      "audio": false,
+      "sha256": "24a37d407ab3492c5979ea1a3c78f9b7def846853b65a11997be79be09e58c08",
+      "ffprobe": {
+        "programs": [],
+        "streams": [
+          {
+            "codec_name": "h264",
+            "codec_type": "video",
+            "width": 1920,
+            "height": 530,
+            "r_frame_rate": "30/1",
+            "nb_frames": "360"
+          }
+        ],
+        "format": {
+          "duration": "12.000000"
+        }
+      }
+    }
+  },
+  "browser": {
+    "passed": true,
+    "method": "Actual in-app browser DOM, controls and screenshot inspection",
+    "checks": [
+      "Three columns show the same 4.0-second moment.",
+      "A, B and C can each be enlarged without changing the paused time.",
+      "Continue advances the time; replay returns near zero.",
+      "Pause/freeze control holds all versions at 4.0 seconds.",
+      "390x844 responsive layout stacks cards; document width 375, viewport width 390, no horizontal overflow.",
+      "Temporary viewport override reset; final comparison tab retained."
+    ],
+    "consoleWarningsOrErrors": [],
+    "screenshotNote": "Browser views inspected through CUA; retained JPG/PNG/MP4 are outputs of the shared pixel renderer, not browser screenshots."
+  }
+}

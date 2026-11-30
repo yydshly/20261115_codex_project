@@ -1,0 +1,41 @@
+{
+  "steps": [
+    {
+      "title": "1 · 你说明意图，AI拆成三维操作",
+      "detail": "自然语言由AI理解。它需要决定建什么、怎么布局、用什么材质，以及先检查哪一步。MCP为下一步提供实际工具。",
+      "example": "我们的例子：把雨后小庭拆成房屋、石径、池水、树与一个固定相机。",
+      "source": "https://github.com/ahujasid/mcp-for-blender/blob/b6a2ce30c14636a562b5549684d9db6fc01f29ab/README.md#capabilities"
+    },
+    {
+      "title": "2 · 先查询场景里已有些什么",
+      "detail": "get_scene_info返回对象名称、位置、尺寸、材质与设置等信息，AI据此选择目标；图片观察通过另一个看图接口完成。",
+      "example": "我们的例子：找到石径对象，确认它的名字、位置和使用的材质，避免改到整片地形。",
+      "source": "https://github.com/ahujasid/mcp-for-blender/blob/b6a2ce30c14636a562b5549684d9db6fc01f29ab/src/blender_mcp/server.py#L610"
+    },
+    {
+      "title": "3 · 把脚本送进真实的Blender",
+      "detail": "execute_blender_code通过连接发送命令。Blender插件执行包含bpy的Python代码，并把执行结果或错误返回给AI。",
+      "example": "我们的例子：只修改石径材质的粗糙度与反射条件，保留房屋、池水和相机的位置。",
+      "source": "https://github.com/ahujasid/mcp-for-blender/blob/b6a2ce30c14636a562b5549684d9db6fc01f29ab/src/blender_mcp/server.py#L741"
+    },
+    {
+      "title": "4 · 从画面与数据查看结果",
+      "detail": "look支持视口、相机、多角度、动画选帧和不同着色方式。AI可结合图像和场景数据检查；判断和返修质量仍取决于AI及任务要求。",
+      "example": "我们的例子：看固定机位的反光是否过强，再从侧面看池水和石径有没有穿插。",
+      "source": "https://github.com/ahujasid/mcp-for-blender/blob/b6a2ce30c14636a562b5549684d9db6fc01f29ab/src/blender_mcp/server.py#L1528"
+    },
+    {
+      "title": "5 · 将看到的问题变成具体修改",
+      "detail": "AI根据反馈重新决定操作，再调用查询、执行和看图工具。这个循环提供局部返修的条件，实际能否改对仍需验证。",
+      "example": "我们的例子：光照不变，只把石路从干改湿，保存前后图后再单独调整光色。",
+      "source": "https://github.com/ahujasid/mcp-for-blender/blob/b6a2ce30c14636a562b5549684d9db6fc01f29ab/src/blender_mcp/server.py#L741"
+    },
+    {
+      "title": "6 · 留下工程，再按目标输出",
+      "detail": "保存和渲染属于Blender工作流，可由Python操作承载。我们的验收要检查工程能否重开、对象是否仍可编辑，以及预览是否与工程一致。",
+      "example": "我们的例子：保留.blend、固定机位对照与12秒镜头预览；后续导入实时引擎时另验兼容性。",
+      "source": "https://github.com/ahujasid/mcp-for-blender/blob/b6a2ce30c14636a562b5549684d9db6fc01f29ab/README.md#capabilities"
+    }
+  ],
+  "prompt": "使用 MCP for Blender，在独立的新 Blender 工程里制作一处小型雨后庭院，用来验证三维场景能否保持结构并做局部修改。先交付小样，不覆盖现有工程。\n\n范围：一间小屋、一条石径、一处浅水池、两棵树。对象清楚命名并分组，保留可编辑的几何、材质、灯光与相机。\n体验：一个人愿意在雨后停留的庭院。先通过石路湿润反光、屋檐与水池的空间关系体现这种感受；本轮先把空间和质感做清楚。\n过程：先读场景信息，再搭比例与布局草模；查看固定相机与侧面结果，通过后再添加材质、环境光和局部细节。素材用本地已有或来源与许可明确的资源，记录所用资产；缺项如实列出。\n镜头：设置一个固定相机用于所有前后比较，再设置一段12秒的缓慢相机观察，不以快速镜头掩盖结构问题。\n返修：保持几何与机位不变，将同一条石径从偏干改成雨后湿润；随后只微调环境光色，分别保存前后图，说明改动对象及参数。\n验收：房屋与道路比例可信，池水和地面没有明显穿插；材质返修没有改变场景布局，镜头运动保持空间连贯。保存可重新打开的.blend工程、固定机位对照图和12秒预览。\n记录：AI操作时间、等待素材的时间、渲染时间分开统计；列出失败步骤、素材来源与未完成项。"
+}

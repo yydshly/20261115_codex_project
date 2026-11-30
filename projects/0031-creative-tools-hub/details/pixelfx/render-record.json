@@ -1,0 +1,23 @@
+{
+  "date": "2026-11-16",
+  "fps": 30,
+  "duration": 20,
+  "sourceSize": [
+    320,
+    180
+  ],
+  "outputSize": [
+    1280,
+    720
+  ],
+  "frames": 600,
+  "wallSeconds": 6.82,
+  "sequence": [
+    "0–5 night",
+    "5–10 rain",
+    "10–15 petals",
+    "15–20 moon"
+  ],
+  "sound": false,
+  "sha256": "a7152312523963e0a499f19b7a141b5df802bb4c652d772d354c24f5a8c0c974"
+}

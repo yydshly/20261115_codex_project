@@ -1,0 +1,46 @@
+{
+  "date": "2026-11-17",
+  "repository": "https://github.com/greensock/GSAP",
+  "commit": "5e6c35ff8eedea12d4f229129def635277d8b0f2",
+  "commitDate": "2026-11-04T00:56:17Z",
+  "version": "3.15.1",
+  "read": [
+    "https://github.com/greensock/GSAP/blob/5e6c35ff8eedea12d4f229129def635277d8b0f2/README.md",
+    "https://github.com/greensock/GSAP/blob/5e6c35ff8eedea12d4f229129def635277d8b0f2/package.json",
+    "https://github.com/greensock/GSAP/blob/5e6c35ff8eedea12d4f229129def635277d8b0f2/dist/gsap.min.js",
+    "https://gsap.com/docs/v3/GSAP/Timeline/",
+    "https://gsap.com/docs/v3/GSAP/gsap.to()/",
+    "https://gsap.com/docs/v3/Installation/",
+    "https://gsap.com/docs/v3/Plugins/ScrollTrigger/",
+    "https://gsap.com/standard-license/"
+  ],
+  "media": [
+    {
+      "name": "GSAP Showreel 2025",
+      "creator": "GSAP and the respective creators featured in the reel",
+      "source": "https://gsap.com/",
+      "url": "https://gsap.com/community/uploads/pages_media/showreel-2-25-small.mp4?_cb=1769447017",
+      "provenance": "Read from an actual video/source element on the public official homepage. Played remotely in the local study page; no download or mirror."
+    },
+    {
+      "name": "Nocturnal Dream",
+      "creator": "Liubomyr Ulytskyi",
+      "source": "https://gsap.com/text/",
+      "url": "https://gsap.com/community/uploads/monthly_2026_10/NocturnalDream-site-of-the-week.mp4.51a593f6882a8603f6ae6ad8c2c81d31.mp4",
+      "provenance": "The official site lists the creator and exposes this media as a showcase preview. Complete work includes other contributions; not entirely attributed to GSAP."
+    }
+  ],
+  "runtime": {
+    "url": "https://cdn.jsdelivr.net/npm/gsap@3.15.1/dist/gsap.min.js",
+    "expectedVersion": "3.15.1",
+    "vendored": false,
+    "license": "GSAP Standard License; not MIT",
+    "licenseNote": "The pinned repository root has no standalone LICENSE file; README and the original script header point to gsap.com/standard-license. No third-party library notice removed."
+  },
+  "attribution": {
+    "official": "Author videos, library capabilities and API documentation. Marketing performance or accuracy claims not independently tested.",
+    "ours": "Chinese interpretation, garden SVG, two motion variants, playback controls and implementation brief.",
+    "inference": "Potential use in digital-human overlays and existing 3D applications; no such integration tested this round.",
+    "notClaimed": "AI image/video generation, real 3D scene, automatic lip-sync, audio synchronization, MP4 export, production time savings or performance superiority."
+  }
+}

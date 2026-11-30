@@ -1,0 +1,67 @@
+{
+  "date": "2026-11-17",
+  "commit": "5e6c35ff8eedea12d4f229129def635277d8b0f2",
+  "version": "3.15.1",
+  "environment": "Windows local static server and ChatGPT in-app Chromium browser; GSAP loaded remotely through a pinned CDN URL.",
+  "scope": "Official media playback at selected moments plus a locally implemented browser animation. No exported film or real 3D/avatar integration.",
+  "authorMedia": [
+    {
+      "name": "GSAP Showreel 2025",
+      "played": true,
+      "durationSeconds": 41.9029,
+      "width": 1280,
+      "height": 720,
+      "observedSeconds": [
+        0.3052,
+        8
+      ],
+      "observation": "Opening GSAP mark and a multi-image webpage gallery at8s."
+    },
+    {
+      "name": "Nocturnal Dream",
+      "played": true,
+      "durationSeconds": 26.083333,
+      "width": 1600,
+      "height": 1200,
+      "observedSeconds": [
+        0.344,
+        8
+      ],
+      "observation": "Dark webpage with a fan of cards and a title at8s."
+    }
+  ],
+  "audioReviewed": false,
+  "mediaDownloaded": false,
+  "uiChecks": [
+    "Both author tabs switch the source and attribution. Native playback succeeds. Seek-to8s pauses and displays a readyState4 frame.",
+    "Runtime status confirms GSAP3.15.1 loaded; initial animation time0 with no autoplay.",
+    "Play advances the time readout; title changes opacity and position.",
+    "Quiet at0.35s: title opacity0.4601 and y6.4792px. Lively at0.35s: title y-6px, rotation0.3deg. Returning to quiet restores the same values.",
+    "Quiet at3.5s: label opacities1,0.901,0. Seeking to6s and back to3.5s reproduces the same displayed styles.",
+    "Reverse from6s advances backward to5.60s; pause and reset return the displayed time to0.00s.",
+    "Switching motion mode rebuilds the timeline and resets the time. No accumulating styles observed in the tested sequence.",
+    "Task selection covers all398 characters.",
+    "390x844 responsive viewport: no horizontal overflow, diagram and controls remain visible. Temporary viewport override reset; default1280 viewport also has no horizontal overflow."
+  ],
+  "staticChecks": {
+    "javascriptSyntax": "node --check passed",
+    "readingOrder": "author effects -> value -> own implemented example -> principle and roles -> reference wording -> own goal and adapted brief",
+    "remoteScripts": 1,
+    "remoteScriptPurpose": "pinned GSAP3.15.1 runtime only",
+    "mediaAutoplay": false,
+    "dependenciesInstalled": false,
+    "frameworkBuild": "not required"
+  },
+  "notTested": [
+    "All GSAP plugins",
+    "Reduced-motion browser emulation and blocked-CDN failure emulation",
+    "Automatic voice/video synchronization",
+    "Real3D scene or camera control",
+    "MP4 export",
+    "Whole-video frame/audio audit",
+    "Performance comparison",
+    "Real production revision-time savings"
+  ],
+  "localPreview": "https://yydshly.github.io/20261115_codex_project/demos/0031-creative-tools-hub/studies/gsap.html",
+  "previewNetwork": "Initial sandbox-bound server was not reachable. That owned process was stopped and replaced by an approved loopback-only server; HTTP200 and browser loading verified. No security configuration changed."
+}

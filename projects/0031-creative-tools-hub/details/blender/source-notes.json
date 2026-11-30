@@ -1,0 +1,73 @@
+{
+  "date": "2026-11-17",
+  "repository": "https://github.com/ahujasid/mcp-for-blender",
+  "commit": "b6a2ce30c14636a562b5549684d9db6fc01f29ab",
+  "demo": {
+    "url": "https://www.youtube.com/watch?v=I29rn92gkC4",
+    "author": "ahujasid",
+    "title": "Blender MCP: Use Polyhaven assets",
+    "durationSeconds": 39.381,
+    "observedSeconds": [
+      0,
+      24.134957,
+      34.988467
+    ],
+    "pausedAtEndOfInspection": true,
+    "observation": "Selected portions show chat instructions alongside a Blender beach scene; at~35s sandy ground, rocks, water and a request to simplify the ground texture are visible. Not a full frame-by-frame or audio review.",
+    "versionBoundary": "Older author demonstration, visibly uses Claude3.7Sonnet and earlier tool names; current implementation is audited separately at the pinned commit."
+  },
+  "referencePrompt": {
+    "excerpt": "Create a beach vibe using HDRIs, textures, and models like rocks and vegetation from Poly Haven",
+    "source": "https://github.com/ahujasid/mcp-for-blender/blob/b6a2ce30c14636a562b5549684d9db6fc01f29ab/README.md#example-commands",
+    "scope": "Short task listed in README; not the entire recorded conversation."
+  },
+  "sourceCode": [
+    {
+      "file": "server.py",
+      "needle": "class BlenderConnection",
+      "line": 108,
+      "url": "https://github.com/ahujasid/mcp-for-blender/blob/b6a2ce30c14636a562b5549684d9db6fc01f29ab/src/blender_mcp/server.py#L108"
+    },
+    {
+      "file": "server.py",
+      "needle": "def get_scene_info",
+      "line": 610,
+      "url": "https://github.com/ahujasid/mcp-for-blender/blob/b6a2ce30c14636a562b5549684d9db6fc01f29ab/src/blender_mcp/server.py#L610"
+    },
+    {
+      "file": "server.py",
+      "needle": "def execute_blender_code",
+      "line": 741,
+      "url": "https://github.com/ahujasid/mcp-for-blender/blob/b6a2ce30c14636a562b5549684d9db6fc01f29ab/src/blender_mcp/server.py#L741"
+    },
+    {
+      "file": "server.py",
+      "needle": "def look(",
+      "line": 1528,
+      "url": "https://github.com/ahujasid/mcp-for-blender/blob/b6a2ce30c14636a562b5549684d9db6fc01f29ab/src/blender_mcp/server.py#L1528"
+    },
+    {
+      "file": "addon.py",
+      "needle": "def _execute_command_internal",
+      "line": 1637,
+      "url": "https://github.com/ahujasid/mcp-for-blender/blob/b6a2ce30c14636a562b5549684d9db6fc01f29ab/addon.py#L1637"
+    },
+    {
+      "file": "addon.py",
+      "needle": "def execute_code",
+      "line": 2421,
+      "url": "https://github.com/ahujasid/mcp-for-blender/blob/b6a2ce30c14636a562b5549684d9db6fc01f29ab/addon.py#L2421"
+    }
+  ],
+  "localScope": {
+    "installed": false,
+    "mcpConfigured": false,
+    "blenderCommandsExecuted": false,
+    "generatedModels": false,
+    "renderedVideo": false
+  },
+  "delivery": {
+    "remoteOnly": true,
+    "noMediaDownload": true
+  }
+}

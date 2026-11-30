@@ -1,0 +1,493 @@
+{
+  "version": "0.24.1",
+  "sourceCommit": "582344dd4ef462362c02e56e3094de7af01847ab",
+  "startedAt": "2026-11-16T09:08:46.076052+00:00",
+  "renderer": "CPU headless",
+  "canvas": [
+    640,
+    360
+  ],
+  "fps": 24,
+  "duration": 6,
+  "audio": false,
+  "operations": [
+    {
+      "command": "comp.new",
+      "params": {
+        "name": "风来小庭 · 标题编辑验证",
+        "width": 640,
+        "height": 360,
+        "frameRate": 24,
+        "duration": 6
+      },
+      "result": {
+        "comp": 1
+      },
+      "wallSeconds": 0.0048
+    },
+    {
+      "command": "file.import",
+      "params": {
+        "paths": [
+          "〈本机路径已隐去〉"
+        ],
+        "addToComp": true
+      },
+      "result": {
+        "comps": [],
+        "errors": [],
+        "items": [
+          2
+        ],
+        "unlabeledAlpha": [],
+        "warnings": []
+      },
+      "wallSeconds": 0.0246
+    },
+    {
+      "command": "layer.newText",
+      "params": {
+        "text": "风来小庭",
+        "name": "Main Title",
+        "font": "Microsoft YaHei",
+        "size": 30,
+        "fill": "#384c41",
+        "position": [
+          44,
+          56
+        ],
+        "justify": "left"
+      },
+      "result": {
+        "layer": 26
+      },
+      "wallSeconds": 0.0024
+    },
+    {
+      "command": "layer.newText",
+      "params": {
+        "text": "停一会儿，看看风经过。",
+        "name": "Subtitle",
+        "font": "Microsoft YaHei",
+        "size": 13,
+        "fill": "#5e7460",
+        "position": [
+          45,
+          83
+        ],
+        "justify": "left"
+      },
+      "result": {
+        "layer": 65
+      },
+      "wallSeconds": 0.0002
+    },
+    {
+      "command": "renderQueue.add",
+      "params": {
+        "comp": 1,
+        "format": "h264",
+        "output": "〈本机路径已隐去〉",
+        "audio": "off",
+        "bitrate": 1800
+      },
+      "result": {
+        "comp": 1,
+        "compName": "风来小庭 · 标题编辑验证",
+        "extraOutputs": [],
+        "frames": 144,
+        "height": 360,
+        "id": 1,
+        "index": 1,
+        "item": 1,
+        "last_output": null,
+        "logLabel": "Errors Only",
+        "logPath": "〈本机路径已隐去〉",
+        "output": {
+          "alpha_mode": "Straight",
+          "audio": "Off",
+          "audio_channels": 2,
+          "audio_format": "S16",
+          "audio_sample_rate": 48000,
+          "bitrate_kbps": 1800,
+          "channels": "Rgb",
+          "codec": {
+            "level": null,
+            "profile": "Main",
+            "quality": 70,
+            "rate_control": "Bitrate"
+          },
+          "crop": {
+            "bottom": 0,
+            "enabled": false,
+            "left": 0,
+            "right": 0,
+            "roi": null,
+            "top": 0,
+            "use_roi": false
+          },
+          "exr_bit_depth": "Float",
+          "exr_compression": "Zip",
+          "format": "H264",
+          "gif_loop": true,
+          "include_project_link": true,
+          "keyframe_interval": 0,
+          "name": "Custom",
+          "opus_application": "Audio",
+          "opus_bitrate_kbps": 192,
+          "output": "〈本机路径已隐去〉",
+          "prores_profile": "Hq",
+          "quality": 90,
+          "resize": {
+            "enabled": false,
+            "height": 1080,
+            "lock_aspect": true,
+            "quality": "High",
+            "width": 1920
+          },
+          "webm_bitrate": false,
+          "webm_codec": "Vp9"
+        },
+        "outputModuleSummary": "Custom",
+        "outputModules": 1,
+        "outputPath": "〈本机路径已隐去〉",
+        "postRenderAction": "None",
+        "render": true,
+        "renderSettingsSummary": "Best Settings",
+        "render_time": null,
+        "settings": {
+          "color_depth": "Current",
+          "effects": "Current",
+          "field_render": "Off",
+          "frame_blending": "OnForChecked",
+          "frame_rate": null,
+          "guide_layers": "AllOff",
+          "motion_blur": true,
+          "motion_blur_mode": "OnForChecked",
+          "name": "Best Settings",
+          "proxy_use": "UseNone",
+          "pulldown": "Off",
+          "quality": "Best",
+          "resolution": 1.0,
+          "skip_existing": false,
+          "solo": "Current",
+          "storage_overflow": true,
+          "time_span": {
+            "kind": "WorkArea"
+          }
+        },
+        "started": null,
+        "status": "Queued",
+        "statusLabel": "Queued",
+        "width": 640
+      },
+      "wallSeconds": 0.004
+    },
+    {
+      "command": "renderQueue.render",
+      "params": {
+        "wait": true
+      },
+      "result": {
+        "failed": 0,
+        "items": [
+          {
+            "comp": 1,
+            "compName": "风来小庭 · 标题编辑验证",
+            "extraOutputs": [],
+            "frames": 144,
+            "height": 360,
+            "id": 1,
+            "index": 1,
+            "last_output": "〈本机路径已隐去〉",
+            "logLabel": "Errors Only",
+            "logPath": "〈本机路径已隐去〉",
+            "output": {
+              "alpha_mode": "Straight",
+              "audio": "Off",
+              "audio_channels": 2,
+              "audio_format": "S16",
+              "audio_sample_rate": 48000,
+              "bitrate_kbps": 1800,
+              "channels": "Rgb",
+              "codec": {
+                "level": null,
+                "profile": "Main",
+                "quality": 70,
+                "rate_control": "Bitrate"
+              },
+              "crop": {
+                "bottom": 0,
+                "enabled": false,
+                "left": 0,
+                "right": 0,
+                "roi": null,
+                "top": 0,
+                "use_roi": false
+              },
+              "exr_bit_depth": "Float",
+              "exr_compression": "Zip",
+              "format": "H264",
+              "gif_loop": true,
+              "include_project_link": true,
+              "keyframe_interval": 0,
+              "name": "Custom",
+              "opus_application": "Audio",
+              "opus_bitrate_kbps": 192,
+              "output": "〈本机路径已隐去〉",
+              "prores_profile": "Hq",
+              "quality": 90,
+              "resize": {
+                "enabled": false,
+                "height": 1080,
+                "lock_aspect": true,
+                "quality": "High",
+                "width": 1920
+              },
+              "webm_bitrate": false,
+              "webm_codec": "Vp9"
+            },
+            "outputModuleSummary": "Custom",
+            "outputModules": 1,
+            "outputPath": "〈本机路径已隐去〉",
+            "postRenderAction": "None",
+            "render": true,
+            "renderSettingsSummary": "Best Settings",
+            "render_time": 1.8109525,
+            "settings": {
+              "color_depth": "Current",
+              "effects": "Current",
+              "field_render": "Off",
+              "frame_blending": "OnForChecked",
+              "frame_rate": null,
+              "guide_layers": "AllOff",
+              "motion_blur": true,
+              "motion_blur_mode": "OnForChecked",
+              "name": "Best Settings",
+              "proxy_use": "UseNone",
+              "pulldown": "Off",
+              "quality": "Best",
+              "resolution": 1.0,
+              "skip_existing": false,
+              "solo": "Current",
+              "storage_overflow": true,
+              "time_span": {
+                "kind": "WorkArea"
+              }
+            },
+            "started": 1794820129,
+            "status": "Done",
+            "statusLabel": "Done",
+            "width": 640
+          }
+        ],
+        "rendering": false
+      },
+      "wallSeconds": 1.8817
+    }
+  ],
+  "sourceVideo": "〈本机路径已隐去〉",
+  "fonts": {
+    "added": 0,
+    "count": 2,
+    "families": [
+      {
+        "family": "Microsoft YaHei",
+        "nativeName": "微软雅黑",
+        "origin": "system",
+        "styles": [
+          "Light",
+          "Regular",
+          "Bold"
+        ],
+        "variable": false
+      },
+      {
+        "family": "Microsoft YaHei UI",
+        "origin": "system",
+        "styles": [
+          "Light",
+          "Regular",
+          "Bold"
+        ],
+        "variable": false
+      }
+    ]
+  },
+  "v1RenderWallSeconds": 1.882,
+  "ids": {
+    "comp": 1,
+    "title": 26,
+    "subtitle": 65
+  },
+  "finishedAt": "2026-11-16T09:08:51.076470+00:00",
+  "revision": {
+    "reason": "First rendered frame showed the added title overlapping text already baked into the source film. Move the new title to the upper-right open sky, change the wording and colour; retain the underlying source.",
+    "startedAt": "2026-11-16T09:10:33.942862+00:00",
+    "edits": [
+      "Title text and colour, font size 30 to 26.",
+      "Title animation moved from left to right-side sky.",
+      "Subtitle wording, colour and position."
+    ],
+    "engineEditWallSeconds": 0.0052,
+    "timingScope": "Scripted property operations only, excluding design, coding, look and export.",
+    "finishedAt": "2026-11-16T09:10:36.633057+00:00"
+  },
+  "v2RenderWallSeconds": 1.962,
+  "v2RenderResult": {
+    "failed": 0,
+    "items": [
+      {
+        "comp": 1,
+        "compName": "风来小庭 · 标题编辑验证",
+        "extraOutputs": [],
+        "frames": 144,
+        "height": 360,
+        "id": 1,
+        "index": 1,
+        "last_output": "〈本机路径已隐去〉",
+        "logLabel": "Errors Only",
+        "logPath": "〈本机路径已隐去〉",
+        "output": {
+          "alpha_mode": "Straight",
+          "audio": "Off",
+          "audio_channels": 2,
+          "audio_format": "S16",
+          "audio_sample_rate": 48000,
+          "bitrate_kbps": 1800,
+          "channels": "Rgb",
+          "codec": {
+            "level": null,
+            "profile": "Main",
+            "quality": 70,
+            "rate_control": "Bitrate"
+          },
+          "crop": {
+            "bottom": 0,
+            "enabled": false,
+            "left": 0,
+            "right": 0,
+            "roi": null,
+            "top": 0,
+            "use_roi": false
+          },
+          "exr_bit_depth": "Float",
+          "exr_compression": "Zip",
+          "format": "H264",
+          "gif_loop": true,
+          "include_project_link": true,
+          "keyframe_interval": 0,
+          "name": "Custom",
+          "opus_application": "Audio",
+          "opus_bitrate_kbps": 192,
+          "output": "〈本机路径已隐去〉",
+          "prores_profile": "Hq",
+          "quality": 90,
+          "resize": {
+            "enabled": false,
+            "height": 1080,
+            "lock_aspect": true,
+            "quality": "High",
+            "width": 1920
+          },
+          "webm_bitrate": false,
+          "webm_codec": "Vp9"
+        },
+        "outputModuleSummary": "Custom",
+        "outputModules": 1,
+        "outputPath": "〈本机路径已隐去〉",
+        "postRenderAction": "None",
+        "render": true,
+        "renderSettingsSummary": "Best Settings",
+        "render_time": 1.907426,
+        "settings": {
+          "color_depth": "Current",
+          "effects": "Current",
+          "field_render": "Off",
+          "frame_blending": "OnForChecked",
+          "frame_rate": null,
+          "guide_layers": "AllOff",
+          "motion_blur": true,
+          "motion_blur_mode": "OnForChecked",
+          "name": "Best Settings",
+          "proxy_use": "UseNone",
+          "pulldown": "Off",
+          "quality": "Best",
+          "resolution": 1.0,
+          "skip_existing": false,
+          "solo": "Current",
+          "storage_overflow": true,
+          "time_span": {
+            "kind": "WorkArea"
+          }
+        },
+        "started": 1794820234,
+        "status": "Done",
+        "statusLabel": "Done",
+        "width": 640
+      }
+    ],
+    "rendering": false
+  },
+  "mediaVerification": {
+    "v1": {
+      "ffprobe": {
+        "programs": [],
+        "streams": [
+          {
+            "codec_name": "h264",
+            "codec_type": "video",
+            "width": 640,
+            "height": 360,
+            "r_frame_rate": "24/1",
+            "nb_frames": "144"
+          }
+        ],
+        "format": {
+          "duration": "6.000000"
+        }
+      },
+      "sha256": "20ab51af6d9bf73ccb329d2bd7f24263ad3178041383ed60d69e78a114cd13e7"
+    },
+    "v2": {
+      "ffprobe": {
+        "programs": [],
+        "streams": [
+          {
+            "codec_name": "h264",
+            "codec_type": "video",
+            "width": 640,
+            "height": 360,
+            "r_frame_rate": "24/1",
+            "nb_frames": "144"
+          }
+        ],
+        "format": {
+          "duration": "6.000000"
+        }
+      },
+      "sha256": "d0d5e000729ee7f95d7ed4163d94b4b47d779132ca1782269bb02afb97692f25"
+    }
+  },
+  "checks": [
+    "Import of existing H264 video returned no warnings or errors; actual footage is visible in native-rendered frames.",
+    "Chinese Microsoft YaHei text renders, opacity fades and position keyframes are visible.",
+    "V1 saved, engine closed, V1 reopened, text/colour/position revised and V2 exported.",
+    "V1 and V2 start/end pixels remain identical when added text is fully transparent; middle pixels change.",
+    "Both exports are 6 seconds, 144 frames, 24 fps, 640x360 H264, without audio."
+  ],
+  "officialBinary": {
+    "asset": "effectcraft-0.24.1-windows-x64-portable.zip",
+    "bytes": 85071674,
+    "sha256": "707bb7480783904e153fd71fd43ffaaf806fbbaa7f803090c2d32f5d920bd996",
+    "verifiedBeforeExtraction": true,
+    "url": "https://github.com/storytold/effectcraft/releases/download/v0.24.1/effectcraft-0.24.1-windows-x64-portable.zip"
+  },
+  "notTested": [
+    "Desktop UI operations",
+    "3D compositing or realistic 3D scenes",
+    "Long timelines or high-resolution stability",
+    "Audio editing and export",
+    "Full 308-effect catalogue"
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "date": "2026-11-17",
+  "coreCommit": "ee34406f56f84f6bc89996b8b77a4bedec98a2b9",
+  "coreVersion": "0.45.0",
+  "scope": "Pinned docs/source/template review, official media observation and a local explanatory reading page. No ComfyUI inference.",
+  "environment": "Windows and ChatGPT in-app browser; loopback-only Python static server.",
+  "imageComparison": {
+    "loadedInLocalPage": true,
+    "inputWidth": 1024,
+    "inputHeight": 1024,
+    "outputWidth": 1024,
+    "outputHeight": 1024,
+    "observation": "Blue-haired side-profile illustration compared with cloud-and-sky head/neck contour composition."
+  },
+  "video": {
+    "officialPagePlayed": true,
+    "officialPageObservedSeconds": [
+      0.3178
+    ],
+    "localPagePlayed": true,
+    "durationSeconds": 5.0625,
+    "width": 640,
+    "height": 640,
+    "inputWidth": 1664,
+    "inputHeight": 936,
+    "localObservedSeconds": [
+      2.5,
+      5.0625
+    ],
+    "observation": "White dragon-shaped armored warrior close-up. Published input is wider; output is square. No complete frame-by-frame consistency audit."
+  },
+  "audioReviewed": false,
+  "uiChecks": [
+    "Two cases switch media, labels, attribution and links. Image-case video controls hidden; no autoplay.",
+    "Pinned official video plays, reaches its end and can seek/pause at2.5s with readyState4.",
+    "All six node buttons update explanation and retain exactly one selected state.",
+    "All three editing-thought buttons update explanation and retain exactly one selected state; no model calls.",
+    "Task selection covers all905 characters.",
+    "Left/right arrow keys switch author-case tabs and retain no-autoplay behavior.",
+    "390x844 mobile: no horizontal overflow; graph and detail visually inspected. Viewport override reset; default1280 viewport has no horizontal overflow."
+  ],
+  "staticChecks": {
+    "javascriptSyntax": "node --check passed",
+    "remoteScripts": 0,
+    "frameworkDependenciesInstalled": false,
+    "mediaAutoplay": false,
+    "readingOrder": "author effects -> value -> principle and editing -> reference excerpt -> our goal -> adaptations and unexecuted task -> tool roles",
+    "svg": "parsed XML",
+    "interactiveNodes": 6,
+    "editExplanations": 3
+  },
+  "notTested": [
+    "ComfyUI install",
+    "Any model inference",
+    "GPU/VRAM suitability",
+    "Runtime caching",
+    "Exact regeneration of published output",
+    "Whole-video frame/audio review",
+    "Our own image/video generation",
+    "Real production revision-time savings"
+  ],
+  "localPreview": "https://yydshly.github.io/20261115_codex_project/demos/0031-creative-tools-hub/studies/comfyui.html",
+  "httpCheck": 200
+}

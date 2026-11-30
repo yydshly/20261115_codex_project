@@ -1,0 +1,83 @@
+--- v1/scene.js
++++ v2/scene.js
+@@ -8,6 +8,15 @@
+ const brush = (S, pts, width, color, a = .7, extra = {}) => S.push(mk(pts, width, color, {a, ...extra}));
+ const stroke = (S,x0,y0,x1,y1,bend,w,col,a=.7,extra={}) => brush(S,qcurve(x0,y0,x1,y1,bend,14),w,col,a,extra);
+ const stamp = S => ({S, cache:sprite(S)});
++const revised = () => CFG.material === 'pooled-wash';
++function washSheet(polygons){
++  const c=off(3500,1450),g=c.getContext('2d');g.translate(400,0);
++  withSeed(983,()=>{for(const {points,color,alpha} of polygons)for(let j=0;j<3;j++){
++    g.beginPath();points.forEach(([x,y],i)=>{const xx=x+rnd(-11,11),yy=(i===0||i===points.length-1?1450:y)+rnd(-9,9);i?g.lineTo(xx,yy):g.moveTo(xx,yy);});g.closePath();g.fillStyle=rgba(color,alpha/3);g.fill();
++  }});
++  const mist=g.createLinearGradient(0,565,0,815);mist.addColorStop(0,'rgba(0,0,0,1)');mist.addColorStop(1,'rgba(0,0,0,0)');g.globalCompositeOperation='destination-in';g.fillStyle=mist;g.fillRect(-400,0,3500,1450);
++  return {S:[],cache:{cv:c,x0:-400,y0:0}};
++}
+ function paintObj(c,o,p=1){if(p<=0)return;if(p>=1)c.drawImage(o.cache.cv,o.cache.x0,o.cache.y0);else drawList(c,o.S,p);}
+ 
+ function makeTree(sc,seed,willow=false){return withSeed(seed,()=>{
+@@ -63,16 +72,25 @@
+ function makeLand(){return withSeed(CFG.seed,()=>{
+   const sky=[],hill=[],ground=[],bank=[],river=[];
+   for(let i=0;i<38;i++){let y=175+i*9;stroke(sky,-450,y,3050,y,rnd(-50,50),25,'#d0d8cc',.05,{prof:'leaf',rough:.35});}
+-  for(let z=0;z<3;z++)for(let i=0;i<22;i++){
++  for(let z=0;!revised()&&z<3;z++)for(let i=0;i<22;i++){
+     const x=-400+i*170, h=100+80*fbm(i*.6+z*12), y=585-z*60;
+     stroke(hill,x,y,x+340,y,-h,94-z*12,['#9eafa2','#b3bdb0','#c7cbbb'][z],.13,{prof:'leaf'});
+   }
+-  for(let i=0;i<55;i++){const y=670+i*8;stroke(ground,-300,y,3000,y,rnd(-65,50),24,pick(['#a3b18b','#bbc09c','#d3c7a0']),.12,{prof:'leaf'});}
++  if(revised()){
++    for(let i=0;i<330;i++){const x=rnd(-200,2900),y=rnd(690,1160),len=rnd(65,230);stroke(ground,x,y,x+len,y+rnd(-12,12),rnd(-28,28),rnd(18,47),pick(['#a6b18b','#bbc29b','#cabc97','#8fa182']),rnd(.07,.18),{prof:'leaf',rough:.4});}
++  }else for(let i=0;i<55;i++){const y=670+i*8;stroke(ground,-300,y,3000,y,rnd(-65,50),24,pick(['#a3b18b','#bbc09c','#d3c7a0']),.12,{prof:'leaf'});}
+   const riverX=y=>1480-(y-680)*.95+Math.sin((y-680)/210)*95;
+   for(let y=680;y<1300;y+=7){let x=riverX(y),w=35+(y-680)*.48;stroke(river,x-w,y,x+w,y,rnd(-4,4),18,CFG.palette.water,.25,{prof:'leaf',rough:.4});}
+   for(let side of [-1,1])for(let y=700;y<1280;y+=15){let x=riverX(y)+side*(45+(y-680)*.48);stroke(bank,x-15,y,x+55,y,-8,20,pick(CFG.palette.leaf),.22,{prof:'leaf'});}
+   const path=[];for(let y=700;y<1100;y+=10){let x=620+(y-700)*.42;stroke(path,x-68,y,x+85,y,-7,20,'#d0b78b',.22,{prof:'leaf'});}
+   stillLayers=[stamp(sky),stamp(hill),stamp(ground),stamp(river),stamp(bank),stamp(path)];
++  if(revised()){
++    stillLayers[1]=washSheet([
++      {points:[[-400,620],[-400,480],[-80,420],[180,435],[390,335],[620,380],[870,310],[1130,350],[1360,285],[1550,365],[1830,300],[2120,370],[2480,340],[2940,420],[3100,620]],color:'#b9c2b2',alpha:.43},
++      {points:[[-400,645],[-400,540],[-90,450],[180,505],[470,435],[720,485],[965,395],[1280,470],[1530,410],[1740,460],[2020,390],[2320,480],[2600,445],[3100,535],[3100,645]],color:'#9cad9c',alpha:.30},
++      {points:[[-400,680],[-400,610],[-70,555],[230,590],[510,530],[800,580],[1060,540],[1370,605],[1690,560],[2010,600],[2400,540],[2740,600],[3100,575],[3100,680]],color:'#91a58c',alpha:.18}
++    ]);
++  }
+   for(let i=0;i<62;i++){let x=rnd(1050,1560),y=rnd(765,1110);pondStrokes.push(mk(qcurve(x-20,y,x+40,y,1,10),rnd(1,3),'#587f88',{a:rnd(.15,.4),prof:'leaf',nb:0}));}
+ });}
+ let HOUSE, BRIDGE;
+@@ -80,9 +98,9 @@
+   makeLand();HOUSE=makeHouse();BRIDGE=makeBridge();
+   trees=[{x:2040,y:780,s:1.12,o:makeTree(1.12,123,true),start:13.8,end:17.8},{x:1730,y:705,s:.47,o:makeTree(.47,456),start:9.8,end:11.3},{x:195,y:745,s:.52,o:makeTree(.52,789),start:-1,end:.8}];
+   withSeed(521,()=>{
+-    for(let i=0;i<160;i++){
++    for(let i=0;i<(revised()?230:160);i++){
+       const x=rnd(80,2500),y=rnd(752,1110);if(x>960&&x<1550&&y>810)continue;
+-      const s=rnd(.45,1.25)*(y/1000);let p=tussock(s,CFG.palette.leaf,Math.round(rnd(11,19)));
++      const s=rnd(.45,1.25)*(y/1000);let p=revised()&&i%4===0?shrub(s*.45,CFG.palette.leaf):tussock(s,CFG.palette.leaf,Math.round(rnd(11,19)));
+       herbs.push({x,y,s,phase:rnd(0,TAU),o:stamp(p.S),start:Math.max(0,(x-600)/180+2),end:Math.max(1,(x-600)/180+3.2)});
+     }
+     for(let i=0;i<48;i++){const x=rnd(700,1090),y=rnd(820,1015),s=rnd(.45,.95);flowers.push({x,y,s,phase:rnd(0,TAU),o:makeFlower(s,800+i)});}
+@@ -92,7 +110,7 @@
+ }
+ 
+ function wind(t,x){const w=CFG.wind;const at=w.gustAt+(x-600)/1800*w.travelSeconds;return (.3+.7*Math.exp(-(((t-at)/2.3)**2)))*(.72+Math.sin(t*1.3-x*.002)*.28);}
+-function placed(o,x,y,t,p,sway=0,phase=0){ctx.save();ctx.translate(x,y);ctx.transform(1,0,sway*(.75*Math.sin(t*1.15+phase)+.25*Math.sin(2.7*t+phase*2)),1,0,0);paintObj(ctx,o,p);ctx.restore();}
++function placed(o,x,y,t,p,sway=0,phase=0){ctx.save();ctx.translate(x,y);const flow=revised()?(.65+.25*Math.sin(t*1.15+phase*.2)+.1*Math.sin(2.7*t+phase)):(.75*Math.sin(t*1.15+phase)+.25*Math.sin(2.7*t+phase*2));ctx.transform(1,0,sway*flow,1,0,0);paintObj(ctx,o,p);ctx.restore();}
+ function traveler(c,t,model=false){return withSeed(707,()=>{
+   const S=[], walk=model?0:1-ss(seg(t,1.0,2.6)),phase=t*7.2;
+   const reach=ss(seg(t,3.0,5.0))*CFG.person.armReach;
+@@ -140,11 +158,13 @@
+   for(const r of stones)placed(r.o,r.x,r.y,t,ss(seg(t,8,9.5)));
+   for(let i=0;i<pondStrokes.length;i++){const s=pondStrokes[i];ctx.save();ctx.globalAlpha=.25+.6*(.5+.5*Math.sin(t*1.5+i));ctx.translate(Math.sin(t*.6+i)*5,0);drawS(ctx,s);ctx.restore();}
+   const waves=[{x:1290,y:942,at:10.2},{x:1455,y:815,at:11.5}];
+-  for(const w of waves){for(let k=0;k<4;k++){let u=((t-w.at+k*.9)%4+4)%4/4;ctx.save();ctx.globalAlpha=(1-u)*.3*ss(seg(t,8,10));ctx.strokeStyle='#6f9397';ctx.lineWidth=1.4;ctx.beginPath();ctx.ellipse(w.x,w.y,14+u*66,2+u*12,0,.1,Math.PI*1.9);ctx.stroke();ctx.restore();}}
++  for(const w of waves){for(let k=0;k<4;k++){let u=((t-w.at+k*.9)%4+4)%4/4;ctx.save();ctx.globalAlpha=(1-u)*.3*ss(seg(t,8,10));
++    if(revised())withSeed(992+k,()=>{const pts=[];for(let j=0;j<20;j++){const a=.1+j/19*Math.PI*1.8;pts.push([w.x+Math.cos(a)*(14+u*66),w.y+Math.sin(a)*(2+u*12)]);}drawS(ctx,mk(pts,1.9,'#6f9397',{prof:'leaf',nb:2,rough:.4}));});
++    else{ctx.strokeStyle='#6f9397';ctx.lineWidth=1.4;ctx.beginPath();ctx.ellipse(w.x,w.y,14+u*66,2+u*12,0,.1,Math.PI*1.9);ctx.stroke();}ctx.restore();}}
+   for(const h of herbs){let p=ss(seg(t,h.start,h.end));placed(h.o,h.x,h.y,t,p,-CFG.wind.amplitude*wind(t,h.x),h.phase);}
+   for(const f of flowers)placed(f.o,f.x,f.y,t,ss(seg(t,5.4+(f.x-700)/260,7.2+(f.x-700)/260)),-.032*wind(t,f.x),f.phase);
+   const px=590+25*ss(seg(t,0,2.6));ctx.save();ctx.translate(px,795);ctx.scale(CFG.person.scale,CFG.person.scale);traveler(ctx,t);ctx.restore();
+-  const tr=trees[0];placed(tr.o,tr.x,tr.y,t,ss(seg(t,...CFG.treeReveal)),-.007*wind(t,tr.x),.3);
++  const tr=trees[0];placed(tr.o,tr.x,tr.y,t,ss(seg(t,...CFG.treeReveal)),-(revised()?.012:.007)*wind(t,tr.x),.3);
+   // Sparse carried leaves connect the person's gesture to the garden; no unmotivated particle overlay.
+   for(let i=0;i<5;i++){const u=seg(t,5+i*.28,12+i*.28);if(u<=0||u>=1)continue;const x=690+u*990,y=605+Math.sin(u*TAU+i)*28-u*30;ctx.save();ctx.translate(x,y);ctx.rotate(u*6+i);withSeed(900+i,()=>drawS(ctx,mk(qcurve(-7,0,8,0,2,5),6,'#a5ac77',{prof:'leaf',nb:0,a:.65})));ctx.restore();}
+   ctx.restore();

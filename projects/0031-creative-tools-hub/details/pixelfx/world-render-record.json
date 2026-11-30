@@ -1,0 +1,87 @@
+{
+  "date": "2026-11-16",
+  "duration": 30,
+  "fps": 30,
+  "frames": 900,
+  "source": [
+    320,
+    180
+  ],
+  "output": [
+    1280,
+    720
+  ],
+  "continuous": true,
+  "speed": 1,
+  "sound": false,
+  "route": [
+    "lamp-home",
+    "cat",
+    "lamp-pond",
+    "pond",
+    "lamp-hill",
+    "flowers",
+    "home"
+  ],
+  "arrivals": [
+    {
+      "id": "lamp-home",
+      "seconds": 5.93
+    },
+    {
+      "id": "cat",
+      "seconds": 6.67
+    },
+    {
+      "id": "lamp-pond",
+      "seconds": 9.13
+    },
+    {
+      "id": "pond",
+      "seconds": 10.6
+    },
+    {
+      "id": "lamp-hill",
+      "seconds": 17.17
+    },
+    {
+      "id": "flowers",
+      "seconds": 25.43
+    }
+  ],
+  "ending": {
+    "version": 1,
+    "player": {
+      "x": 272,
+      "y": 191
+    },
+    "weather": "night",
+    "lamps": [
+      "lamp-home",
+      "lamp-pond",
+      "lamp-hill"
+    ],
+    "flowers": 1,
+    "catBond": true,
+    "tea": true,
+    "visited": [
+      "orchard",
+      "home",
+      "pond",
+      "hill",
+      "flowers"
+    ]
+  },
+  "wallSeconds": 8.65,
+  "sha256": "1232b91542fa855f3cc4b0bd1339aedc6f4eec2585c550a9de6625fec459b2f4",
+  "rendererSha256": "5ab38cea6294ed16dc6e7514d7535b9cbd848972ef3ba241fd507d5e0b7d2866",
+  "probe": {
+    "codec": "h264",
+    "width": 1280,
+    "height": 720,
+    "fps": "30/1",
+    "frames": 900,
+    "durationSeconds": 30.0,
+    "audioStreams": 0
+  }
+}

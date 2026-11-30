@@ -1,0 +1,59 @@
+{
+  "date": "2026-11-17",
+  "repository": "https://github.com/Comfy-Org/ComfyUI",
+  "core": {
+    "commit": "ee34406f56f84f6bc89996b8b77a4bedec98a2b9",
+    "version": "0.45.0",
+    "commitDate": "2026-11-17T05:22:29Z",
+    "license": "GPL-3.0",
+    "read": [
+      "https://github.com/Comfy-Org/ComfyUI/blob/ee34406f56f84f6bc89996b8b77a4bedec98a2b9/README.md",
+      "https://github.com/Comfy-Org/ComfyUI/blob/ee34406f56f84f6bc89996b8b77a4bedec98a2b9/LICENSE",
+      "https://github.com/Comfy-Org/ComfyUI/blob/ee34406f56f84f6bc89996b8b77a4bedec98a2b9/comfyui_version.py",
+      "https://github.com/Comfy-Org/ComfyUI/blob/ee34406f56f84f6bc89996b8b77a4bedec98a2b9/execution.py"
+    ]
+  },
+  "exampleWorkflowsCommit": "5a7f3a85528002b735a869cb659ef88e18fd326e",
+  "workflowTemplatesCommit": "37da976016cf4a83105e66280f916d13fabc25ac",
+  "docs": [
+    "https://docs.comfy.org/tutorials/basic/image-to-image",
+    "https://docs.comfy.org/tutorials/basic/text-to-image",
+    "https://docs.comfy.org/tutorials/video/wan/wan2_2",
+    "https://docs.comfy.org/basic-concepts/workflow",
+    "https://docs.comfy.org/basic-concepts/models",
+    "https://docs.comfy.org/tutorials/partner-nodes/overview"
+  ],
+  "media": [
+    {
+      "name": "Basic image-to-image",
+      "publisher": "ComfyUI official documentation and Comfy-Org/example_workflows",
+      "source": "https://docs.comfy.org/tutorials/basic/image-to-image",
+      "input": "https://mintcdn.com/dripart/OltlUSVBSNcJsDMs/images/tutorial/basic/img2img/input.jpeg?w=1650&fit=max&auto=format&n=OltlUSVBSNcJsDMs&q=85&s=7dcb3f779c1a36505bde2f7f50828ea3",
+      "output": "https://raw.githubusercontent.com/Comfy-Org/example_workflows/5a7f3a85528002b735a869cb659ef88e18fd326e/image_to_image/workflow.png",
+      "provenance": "Actual image elements on official tutorial. Input is a remote docs CDN derivative; output pinned to examples commit. Both visually observed in source and local page."
+    },
+    {
+      "name": "Wan2.2 14B image-to-video",
+      "publisher": "ComfyUI official documentation and Comfy-Org/workflow_templates",
+      "source": "https://docs.comfy.org/tutorials/video/wan/wan2_2",
+      "input": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/37da976016cf4a83105e66280f916d13fabc25ac/input/video_wan2_2_14B_i2v_input_image.jpg",
+      "output": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/37da976016cf4a83105e66280f916d13fabc25ac/output/video_wan2_2_14B_i2v.mp4",
+      "workflow": "https://github.com/Comfy-Org/workflow_templates/blob/37da976016cf4a83105e66280f916d13fabc25ac/templates/video_wan2_2_14B_i2v.json",
+      "provenance": "Actual public video and input-image elements on official tutorial; pinned links also loaded in local study page. Published result not independently regenerated."
+    }
+  ],
+  "attribution": {
+    "official": "Published input/output media, current template fields and API/node documentation.",
+    "ours": "Chinese interpretation, six-step simplified diagram, three modification explanations, original garden task and overview.svg.",
+    "inference": "Potential use in our garden asset and short-video process; no working integration built.",
+    "notClaimed": "Local inference performance, GPU suitability, exact reproducibility, model quality, automatic consistency or production-time savings."
+  },
+  "limits": {
+    "engineInstalled": false,
+    "modelsDownloaded": false,
+    "mediaDownloaded": false,
+    "customNodesInstalled": false,
+    "userMediaUploaded": false,
+    "paidAPICalled": false
+  }
+}

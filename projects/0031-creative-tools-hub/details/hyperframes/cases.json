@@ -1,0 +1,110 @@
+[
+  {
+    "id": "presenter",
+    "tab": "01 · 人物与信息",
+    "title": "人物讲述，画面接过解释",
+    "officialTitle": "Code2Video Bench, presented by an avatar",
+    "source": "https://hyperframes.heygen.com/guides/avatar-presenter",
+    "pinnedSource": "https://github.com/heygen-com/hyperframes/blob/b29e40d707d6942953265e0dfc90a18fd98f654e/docs/guides/avatar-presenter.mdx",
+    "media": "https://static.heygen.ai/hyperframes-oss/homepage/showcase/hq/explainer-code2video-bench-v1.mp4",
+    "poster": "https://static.heygen.ai/hyperframes-oss/homepage/showcase/poster/explainer-code2video-bench-v1.jpg",
+    "duration": "1:28",
+    "observedTime": 42.64,
+    "effect": "实播片段中，人物在户外讲述，画面也会切到网页和信息展示，并配有字幕。观看者的注意可以在人、内容和说明之间转移。",
+    "value": "适合我们把数字人口播扩展成讲解视频：安排人物何时出现、何时让位给图片、图表和关键词，再统一字幕与导出。人物视频由 HeyGen 或我们已有的素材提供，HyperFrames 负责周围的编排。",
+    "boundary": "官方数字人路线需要 HeyGen 账号和相应额度；也可以直接使用已有口播。本轮没有调用数字人生成，没有验证中文音画同步。",
+    "sourceType": "官方任务示例 · 不是这支样片公开的完整制作提示词",
+    "excerpt": "Then show each feature full screen with captions, and bring the presenter back to close.",
+    "sourceSummary": "官方用30秒产品更新说明结构：人物开场，随后全屏展示各项功能并配字幕，最后人物回来收尾。这里参考的是出场与切换结构，不把这段通用例子当作上方基准讲解片的原始配方。",
+    "goal": "用我们已有的中文口播，做一段20秒的“怎样感受风”讲解：人物建立入口，草木、水面和衣角的变化承担解释。",
+    "changes": [
+      [
+        "人物开场、信息全屏、人物收尾",
+        "保留注意力交接；将产品功能换成风对实体的作用。"
+      ],
+      [
+        "字幕与人物、图形同时编排",
+        "改为克制的中文字幕、低饱和自然色，给自然细节留观看时间。"
+      ],
+      [
+        "通用任务没有我们的素材与验收条件",
+        "补充使用已有同步口播，保留原声音，核对字幕、遮挡与一次改稿。"
+      ]
+    ],
+    "prompt": "使用 HyperFrames，把我们提供的已有中文同步口播与自然素材，编排成20秒、1920×1080、25fps的讲解视频。主题是“你要写风，就不能只写风”。\n\n素材：使用已经确认的口播片段、草地受风、衣角和树冠三个画面。先核对素材时长与实际口播，不生成新人物或新声音。缺素材时列出缺项。\n结构：0—4秒由人物建立体验入口；4—15秒跟随口播切到衣角、草浪和树冠，最多突出一个关键词；15—20秒回到人物或展开完整田野，让环境承接他的感受。根据真实语速微调切点。\n风格：米白、灰绿、自然光，细线和留白；字幕两行以内，不遮脸或自然作用的关键位置。\n制作：人物、字幕、辅助图片和时间安排保持可编辑，素材固定为项目文件。先给预览，再导出MP4。\n验收：全文、数字和字幕时点正确，切换与实际语义一致；保留纯口播与合成版的同时间对照。按反馈只改一项字幕位置或切点，记录修改及重新导出耗时。",
+    "next": "先验证20秒已有口播的编排，人物生成与后期合成分别记录。"
+  },
+  {
+    "id": "chart",
+    "tab": "02 · 数据变画面",
+    "title": "让数据按理解的顺序出现",
+    "officialTitle": "Chart languages",
+    "source": "https://hyperframes.heygen.com/prompting/data-and-maps",
+    "pinnedSource": "https://github.com/heygen-com/hyperframes/blob/b29e40d707d6942953265e0dfc90a18fd98f654e/docs/prompting/data-and-maps.mdx",
+    "media": "https://static.heygen.ai/hyperframes-oss/docs/images/prompting/chart-languages.mp4#t=0.1",
+    "poster": "",
+    "duration": "0:12",
+    "observedTime": 2.8,
+    "effect": "实播中，柱形依次长出，数值标签随之变化；上一项仍在完成时，下一项开始出现。它把一张静态表格变成有节奏的数据说明。",
+    "value": "适合把我们的研究统计、对比结果或后续批量数据，编排成可修改的图表短片。价值在数据、标注和时间安排可以一起调整；仍要由我们解释数字代表什么。",
+    "boundary": "样片中的语言比例是官方演示输入，本轮没有核实它是否来自真实调查，不作为真实统计引用。未实测批量生成或修改耗时。",
+    "sourceType": "官方公开的样片任务 · 文档说明该片按其上方提示词渲染",
+    "excerpt": "Use the `data-chart` registry block. No audio.",
+    "sourceSummary": "官方要求12秒横屏图表，给出标题、五种语言的示例数值、依次展开和标签计数，并指定data-chart模块、无音频。数字内容与运动方式分别说明。",
+    "goal": "用上一个库已经核对的703条记录，做12秒研究说明：207条标为不完整，496条未标节选，让读者理解“记录数不等于完整配方数”。",
+    "changes": [
+      [
+        "指定图表模块和明确数值",
+        "保留：使用data-chart作为起点，输入固定数据。"
+      ],
+      [
+        "演示语言比例和百分号",
+        "改为我们的真实核对计数；单位为条，不混用比例或性能数据。"
+      ],
+      [
+        "逐项揭示与标签计数",
+        "补充总数与分组关系、数据版本、措辞限制及最后的阅读结论。"
+      ]
+    ],
+    "prompt": "使用 HyperFrames 制作12秒、1920×1080、30fps的研究数据短片，无音频。主题是“案例数量，不等于完整配方数量”。\n\n数据来源：我们对 Awesome Opus Videos 固定提交92aee2f的实际核对。总记录703条，其中“标为不完整”207条、“未标节选”496条。两组相加703。不要把496条写成“完整提示词”。\n画面：0—3秒显示703条总记录；3—8秒按相同数值尺度依次展开两个分组条形，数字计数到207与496；8—12秒保持可读，出现“先看案例，再核对提示词范围”。底部保留版本和核对日期2026-11-16。\n风格：米白背景、灰绿与浅褐配色，中文宋体标题与清楚的数字，克制的过渡。用data-chart模块作为起点，并按两组计数语义调整布局；不要引入虚构数据。\n实现：数据在制作阶段固定，文案、数值、颜色和出现时间可修改；保留HTML工程与MP4预览。\n验收：703=207+496，标签与画面对应，496始终写作“未标节选”；所有文字在12秒内可读。改一次分组颜色并重新导出，记录实际修改与导出耗时。",
+    "next": "先用现有核对数据做一条小样，再决定是否值得加入批量研究报告流程。"
+  },
+  {
+    "id": "launch",
+    "tab": "03 · 短片与片头",
+    "title": "把文案、图形和素材组织成一支片",
+    "officialTitle": "Inkwell, made with HyperFrames",
+    "source": "https://hyperframes.heygen.com/guides/hyperframes-vs-remotion",
+    "pinnedSource": "https://github.com/heygen-com/hyperframes/blob/b29e40d707d6942953265e0dfc90a18fd98f654e/docs/guides/hyperframes-vs-remotion.mdx",
+    "media": "https://static.heygen.ai/hyperframes-oss/docs/films/vs-hyperframes-v1.mp4",
+    "poster": "https://hyperframes.heygen.com/public/images/films/vs-hyperframes-v1.jpg",
+    "duration": "0:15",
+    "observedTime": [
+      4.5,
+      15
+    ],
+    "effect": "实播到结尾，并回看4.5秒：蓝色底上的功能短句搭配键盘图形，结尾回到白底标志与标语。文字、图形和场景颜色一起服务产品说明。",
+    "value": "适合用HTML/CSS与动画时间线组织片头、标题、图片和既有视频，形成可编辑的成片。我们已有Remotion工作流；当输入主要是网页或现成网页动画时，HyperFrames值得作为补充评估。",
+    "boundary": "此片来自HyperFrames官方的单次Remotion对照；它不能证明某个工具普遍画质更高或更省时。本轮不迁移现有Remotion工程。",
+    "sourceType": "官方公开的同案任务 · 两个工具分别做同一15秒产品视频",
+    "excerpt": "Logo reveal, three short feature lines, then an end card with the tagline.",
+    "sourceSummary": "官方任务是给虚构笔记应用Inkwell制作15秒横屏产品介绍，包含标志揭示、三条功能文字和结尾标语，并要求最终MP4。我们参考结构，不沿用其虚构品牌或广告文案。",
+    "goal": "将已有《风来小庭》成片整理成15秒作品介绍，用标题与三处自然细节引导观看，保留原有的自然节奏。",
+    "changes": [
+      [
+        "标志、三条信息、结尾标语",
+        "保留三段结构，改为作品名、自然细节与结尾邀请。"
+      ],
+      [
+        "产品发布的快速信息传达",
+        "改为缓慢、留白的作品介绍，让文字服务已有影像。"
+      ],
+      [
+        "明确时长与最终MP4",
+        "补充素材不变形、字幕不抢主体、图层可编辑及同帧改稿核对。"
+      ]
+    ],
+    "prompt": "使用 HyperFrames，把我们提供的《风来小庭》已有成片编排成一支15秒、1920×1080、24fps的作品介绍。保留底片已有风格，先交付可编辑工程与MP4预览。\n\n素材：使用我们确认的已有成片及其已核对的声音素材，不重新生成庭院或人物。缺少合适的15秒片段时先列出候选切点供查看。\n结构：0—4秒轻缓出现作品名“风来小庭”；4—11秒随片中实际出现的衣角、草木或水面，分别给出不超过六字的观察提示，一次只出现一处；11—15秒留出完整场景，出现“在这里，多停一会儿”。画面没有对应细节时不硬加提示。\n风格：灰绿与米白，细字、少量透明底、缓慢淡入淡出；文字避开人物与细节，底片不拉伸、不裁掉关键动作。\n实现：标题、提示、底片与音频的时间可独立修改。预览通过后导出MP4，并保留源文件。\n验收：逐帧查看文字入出场，确认自然细节仍有观看时间。保留无新增文字与有文字的同帧对照；进行一次标题位置和颜色修改，记录实际编辑与重新导出耗时。",
+    "next": "只做既有成片的15秒编排小样，与现有Remotion方案比较编辑体验后再决定采用。"
+  }
+]

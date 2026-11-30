@@ -1,0 +1,124 @@
+{
+  "v1": {
+    "wallSeconds": 60.162,
+    "bytes": 12037479,
+    "sha256": "0a4d3a20d479e6e336c5c8ea92c1c283e5ca28449b955bb7e8261787a5908117",
+    "hasBlackInterval": false,
+    "loudnessSummary": "Summary:\n\n  Integrated loudness:\n    I:         -14.0 LUFS\n    Threshold: -24.1 LUFS\n\n  Loudness range:\n    LRA:         3.5 LU\n    Threshold: -33.9 LUFS\n    LRA low:   -15.6 LUFS\n    LRA high:  -12.1 LUFS\n\n  True peak:\n    Peak:       -2.5 dBFS\n",
+    "timeLocal": "2026-11-16 12:11:36",
+    "pictureRenderSeconds": 45.017,
+    "duration": 24.0,
+    "streams": [
+      {
+        "codec": "h264",
+        "type": "video",
+        "frames": "1440",
+        "fps": "60/1",
+        "sampleRate": null
+      },
+      {
+        "codec": "aac",
+        "type": "audio",
+        "frames": "1126",
+        "fps": "0/0",
+        "sampleRate": "48000"
+      }
+    ]
+  },
+  "v2": {
+    "wallSeconds": 50.088,
+    "bytes": 10034295,
+    "sha256": "50530d3fa937df2f39aa11e052a54a6fe117a3d3f436d8c6a0ffb4dbdbb460c2",
+    "hasBlackInterval": false,
+    "loudnessSummary": "Summary:\n\n  Integrated loudness:\n    I:         -14.0 LUFS\n    Threshold: -24.1 LUFS\n\n  Loudness range:\n    LRA:         3.4 LU\n    Threshold: -33.9 LUFS\n    LRA low:   -15.5 LUFS\n    LRA high:  -12.1 LUFS\n\n  True peak:\n    Peak:       -2.5 dBFS\n",
+    "timeLocal": "2026-11-16 12:15:42",
+    "pictureRenderSeconds": 41.647,
+    "duration": 24.0,
+    "streams": [
+      {
+        "codec": "h264",
+        "type": "video",
+        "frames": "1440",
+        "fps": "60/1",
+        "sampleRate": null
+      },
+      {
+        "codec": "aac",
+        "type": "audio",
+        "frames": "1126",
+        "fps": "0/0",
+        "sampleRate": "48000"
+      }
+    ]
+  },
+  "sourceChange": {
+    "sceneAddedLines": 27,
+    "sceneRemovedLines": 7,
+    "configurationFiles": "versions/v1.json → versions/v2.json",
+    "sharedBrushEngineChanged": false,
+    "sharedPlantsChanged": false
+  },
+  "review": {
+    "encodedFrameTimes": [
+      0,
+      2,
+      3.8,
+      4,
+      6,
+      7.5,
+      8,
+      10,
+      12,
+      14,
+      16,
+      17,
+      18,
+      20,
+      22,
+      23.8
+    ],
+    "outOfOrderFrameDeterminism": true,
+    "fullSpeedPlayback": {
+      "status": "completed in in-app browser",
+      "v1": {
+        "duration": 24,
+        "currentTime": 24,
+        "ended": true,
+        "readyState": 4
+      },
+      "v2": {
+        "duration": 24,
+        "currentTime": 24,
+        "ended": true,
+        "readyState": 4
+      },
+      "observedPlaybackFrames": "person, moving into creek, final panorama",
+      "audioOutput": "v1 muted, v2 unmuted; no human listening verdict"
+    },
+    "humanAudioListening": "not performed; synthesized mix and measured loudness only",
+    "gestureStrip": {
+      "source": "encoded v2",
+      "times": [
+        3.0,
+        3.2,
+        3.4,
+        3.6,
+        3.8,
+        4.0,
+        4.2,
+        4.4,
+        4.6,
+        4.8,
+        5.0,
+        5.2
+      ],
+      "file": "assets/gesture-review.jpg"
+    },
+    "v1RegressionFrame": {
+      "time": 3.8,
+      "unchangedAfterAddingV2": true,
+      "sha256": "6f1c49dd0c637b0d14abc67bca578c65249f15a944d0665c0534d57b094526db"
+    }
+  },
+  "generatedAt": "2026-11-16 12:17:13"
+}

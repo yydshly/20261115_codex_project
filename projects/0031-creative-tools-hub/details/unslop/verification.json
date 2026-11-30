@@ -1,0 +1,64 @@
+{
+  "date": "2026-11-17",
+  "commit": "620163eedb3529d9cd23a3994ed8d287d06f760d",
+  "environment": "Windows, loopback-only Python static server and ChatGPT in-app browser.",
+  "scope": "Source/reference review, original author-image observation and local explanatory page. Not a full installed-skill run.",
+  "authorMedia": {
+    "contactSheet": {
+      "observed": true,
+      "width": 2400,
+      "height": 1200,
+      "selectedFrames": [
+        1,
+        2,
+        5,
+        8
+      ],
+      "originalFileModified": false
+    },
+    "dashboardAfter": {
+      "observed": true,
+      "width": 1600,
+      "height": 1600
+    },
+    "meadowFooter": {
+      "observed": true,
+      "width": 1920,
+      "height": 1200
+    },
+    "mediaSavedToWorkspace": false,
+    "storyVideoPlayed": false
+  },
+  "uiChecks": [
+    "All four process-frame controls update caption, alt text, crop position and exactly one active state.",
+    "Crop positions for frames1,2,5,8: (0,0),(-100%,0),(0,-100%),(-300%,-100%).",
+    "Both finished-image tabs load the correct source and dimensions; right-arrow navigation selects Meadow. Loading status clears after image load.",
+    "Three pass controls update their explanation and exactly one active state.",
+    "Copy selection covers all459 characters of the original draft.",
+    "390x844 mobile inspected; no horizontal overflow. An internal crop-scroll defect was found during focus/locator targeting, then fixed with a non-scrollable clip container. Retest shows scrollTop/scrollLeft0 and the correct full second frame.",
+    "Viewport override reset; default1280 viewport has no horizontal overflow and both crop containers remain unscrolled."
+  ],
+  "staticChecks": {
+    "javascriptSyntax": "node --check passed before and after gallery changes",
+    "remoteScripts": 0,
+    "dependenciesInstalled": false,
+    "mediaType": "Still author images, no video player or simulated generation",
+    "readingOrder": "author effects -> our value -> principle -> local copy illustration -> reference guidance -> goal and adaptations -> original unexecuted task",
+    "svg": "parsed XML",
+    "frameControls": 4,
+    "finishedTabs": 2,
+    "passControls": 3
+  },
+  "notTested": [
+    "Full Unslop installation and run",
+    "Author snapshot/story scripts",
+    "Paid image generation",
+    "Business functionality and chart semantics",
+    "Complete original prompt reconstruction",
+    "User preference or usability outcomes",
+    "Performance or production time savings",
+    "Blocked-image error simulation"
+  ],
+  "localPreview": "https://yydshly.github.io/20261115_codex_project/demos/0031-creative-tools-hub/studies/unslop.html",
+  "httpCheck": 200
+}
