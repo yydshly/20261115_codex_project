@@ -32,6 +32,11 @@ def main():
             for path in (project/folder).rglob('*'):
                 if not path.is_file() or any(x in path.relative_to(project).parts for x in ['node_modules','dist','.cache','__pycache__']):continue
                 if path.suffix in EXTENSIONS or path.name in ['LICENSE','NOTICE','CREDITS']:candidates.append(path)
+        if bundle['id']=='lemo':
+            episode=project/'episodes/wind-in-the-garden'
+            for path in episode.rglob('*'):
+                if not path.is_file() or any(x in path.relative_to(episode).parts for x in ['renders','audio','snapshots','.cache','__pycache__']):continue
+                if path.suffix in EXTENSIONS or path.name=='CREDITS':candidates.append(path)
         for path in candidates:
             relative=path.relative_to(source).as_posix()
             if relative not in known:unreviewed.append(relative)
