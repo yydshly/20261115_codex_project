@@ -1,0 +1,3205 @@
+{
+  "checked_at_utc": "2026-11-30T14:53:59.224834+00:00",
+  "url": "https://yydshly.github.io/20261115_codex_project/demos/0031-creative-tools-hub/",
+  "comparison": "Exact binary bytes; LF-only normalization for text. Expected export built from git archive HEAD.",
+  "resources": [
+    {
+      "path": "COMPLETENESS_AUDIT.html",
+      "status": 200,
+      "bytes": 5431,
+      "sha256": "63c9a10c304f79257da50c299073dd4d031dfb67eb260865bc5b5a558f64f622",
+      "match": true,
+      "mode": "bytes"
+    },
+    {
+      "path": "COMPLETENESS_AUDIT.md",
+      "status": 200,
+      "bytes": 3360,
+      "sha256": "a007f3418d5f7b3506e06e832d4a347814ce16b585ec2386936b4e8fad579164",
+      "match": true,
+      "mode": "bytes"
+    },
+    {
+      "path": "README.html",
+      "status": 200,
+      "bytes": 9116,
+      "sha256": "98339539a6e79cb2be5039cde8aeec869297090d8b0bc3e8e93b222e68e6c39e",
+      "match": true,
+      "mode": "LF-text"
+    },
+    {
+      "path": "README.md",
+      "status": 200,
+      "bytes": 6543,
+      "sha256": "b68dc45b0a5b562cc05b44c85531a8766f351fd4d542671a064969a1c507cf72",
+      "match": true,
+      "mode": "bytes"
+    },
+    {
+      "path": "THIRD_PARTY_NOTICES.html",
+      "status": 200,
+      "bytes": 6331,
+      "sha256": "ef48ef8afbcaa96cc2c0627b4627a2e25dd6c5667cf87c3b4d4104093c7038b3",
+      "match": true,
+      "mode": "bytes"
+    },
+    {
+      "path": "THIRD_PARTY_NOTICES.md",
+      "status": 200,
+      "bytes": 4119,
+      "sha256": "385144dc53ed2460a876a5fcf104e60945fa9396aa51087d5ac9d343e050507a",
+      "match": true,
+      "mode": "bytes"
+    },
+    {
+      "path": "app.js",
+      "status": 200,
+      "bytes": 6027,
+      "sha256": "0f8fb0833aa94ca029e65e6e36f6deefa7c045977629370fb0ae9b92ed1e3e26",
+      "match": true,
+      "mode": "LF-text"
+    },
+    {
+      "path": "assets/SOURCES.md",
+      "status": 200,
+      "bytes": 4862,
+      "sha256": "d93337e73aca88a70cc0ea99979375e7edcb9542202603015f31507b4538835e",
+      "match": true,
+      "mode": "bytes"
+    },
+    {
+      "path": "assets/creative-tools-overview-preview.jpg",
+      "status": 200,
+      "bytes": 701268,
+      "sha256": "833e0c54bb86dc210ca30f8f0d2782da768af380b06ffbb98d37ad56b14d6446",
+      "match": true,
+      "mode": "bytes"
+    },
+    {
+      "path": "assets/creative-tools-overview.png",
+      "status": 200,
+      "bytes": 5315151,
+      "sha256": "e41c8fdbdf549304220d70487aa102d532c85ca87bc9f52538c721a221ae7c7f",
+      "match": true,
+      "mode": "bytes"
+    },
+    {
+      "path": "assets/creative-tools-overview.svg",
+      "status": 200,
+      "bytes": 2032837,
+      "sha256": "d1c97ab81921797b001428bc5c6bcc7e9d2248642cf2180d58b36546a14a5051",
+      "match": true,
+      "mode": "bytes"
+    },
+    {
+      "path": "assets/mark.svg",
+      "status": 200,
+      "bytes": 244,
+      "sha256": "2b50638ba90be8ebdf98af8eb8901028061e63c1e20d21d7cdd22ebd32a0bafe",
+      "match": true,
+      "mode": "bytes"
+    },
+    {
+      "path": "assets/overview-cover.jpg",
+      "status": 200,
+      "bytes": 238338,
+      "sha256": "bc1e1cad48f2f8858ec7b92af7bc1b79ae122d602e873f1afd6937652e23fc7d",
+      "match": true,
+      "mode": "bytes"
+    },
+    {
+      "path": "assets/thumbs/anthropic.jpg",
+      "status": 200,
+      "bytes": 81230,
+      "sha256": "d7609213127b3c093315fef5e0acd7a8a4ed70b721832a7f39cf0efed198524c",
+      "match": true,
+      "mode": "bytes"
+    },
+    {
+      "path": "assets/thumbs/blender.jpg",
+      "status": 200,
+      "bytes": 72448,
+      "sha256": "1a777b6510c51be8b14dc85c15ce89e1c31b87dcdce7b84409fabfcd9b6b6b3d",
+      "match": true,
+      "mode": "bytes"
+    },
+    {
+      "path": "assets/thumbs/comfyui.jpg",
+      "status": 200,
+      "bytes": 106324,
+      "sha256": "fc9d9a5d63ab41cf7cb8c3b7ea3a02ce10f69bf3cd83a767c7309089c24b1531",
+      "match": true,
+      "mode": "bytes"
+    },
+    {
+      "path": "assets/thumbs/effectcraft.jpg",
+      "status": 200,
+      "bytes": 81887,
+      "sha256": "23c52c158027aa2dabad1f0e47d57485f50889b43ef4b0e01d096e4ae40f4e77",
+      "match": true,
+      "mode": "bytes"
+    },
+    {
+      "path": "assets/thumbs/gsap.jpg",
+      "status": 200,
+      "bytes": 58928,
+      "sha256": "0a9616be5bc130f70a455498133c35677f4ad5a2cb2caba139b17f629908a3b6",
+      "match": true,
+      "mode": "bytes"
+    },
+    {
+      "path": "assets/thumbs/hyperframes.jpg",
+      "status": 200,
+      "bytes": 37929,
+      "sha256": "cf0d05319fb9d75b402969e8066ca435352f486d26716c9e6eda035899de77df",
+      "match": true,
+      "mode": "bytes"
+    },
+    {
+      "path": "assets/thumbs/impeccable.jpg",
+      "status": 200,
+      "bytes": 276101,
+      "sha256": "b1571041bb28fb78c92d1bde7952ef94d703b6ad3ad492b31ed630ae8a52c346",
+      "match": true,
+      "mode": "bytes"
+    },
+    {
+      "path": "assets/thumbs/lemo.jpg",
+      "status": 200,
+      "bytes": 101876,
+      "sha256": "53f3d1af5ed5f27dddbb49e9ba0c53cd5fd03b8e275772301bc994db8457689c",
+      "match": true,
+      "mode": "bytes"
+    },
+    {
+      "path": "assets/thumbs/opus.jpg",
+      "status": 200,
+      "bytes": 91103,
+      "sha256": "addffb7b1dae2267030332538dfead165d6e9c780cc18fd1df8aafa6645e0bfd",
+      "match": true,
+      "mode": "bytes"
+    },
+    {
+      "path": "assets/thumbs/pixelfx.jpg",
+      "status": 200,
+      "bytes": 111584,
+      "sha256": "ca4b12a58e25125508fa7ea3122ec0fe35e8c3f35132b1fc423c921637458a47",
+      "match": true,
+      "mode": "bytes"
+    },
+    {
+      "path": "assets/thumbs/rea.jpg",
+      "status": 200,
+      "bytes": 163909,
+      "sha256": "51491e542ecc35590a73e1d3e11f3b92950e983c18ef2883efb3649f028547df",
+      "match": true,
+      "mode": "bytes"
+    },
+    {
+      "path": "assets/thumbs/remotion.jpg",
+      "status": 200,
+      "bytes": 65873,
+      "sha256": "fe3f0b7f13de4f6cceb500e786039fd821bd2a6197a8d1942ae0c175a3b7e42a",
+      "match": true,
+      "mode": "bytes"
+    },
+    {
+      "path": "assets/thumbs/three.jpg",
+      "status": 200,
+      "bytes": 105229,
+      "sha256": "7c620ebd32d77761a9ef989751ee230b93f6d32b9b1ff29e84be15e2962298be",
+      "match": true,
+      "mode": "bytes"
+    },
+    {
+      "path": "assets/thumbs/unslop.jpg",
+      "status": 200,
+      "bytes": 80147,
+      "sha256": "4bf5d750f36b9d8ad60f29ee7139e673772035722eef29c4f644061121a32c22",
+      "match": true,
+      "mode": "bytes"
+    },
+    {
+      "path": "audit.html",
+      "status": 200,
+      "bytes": 5431,
+      "sha256": "63c9a10c304f79257da50c299073dd4d031dfb67eb260865bc5b5a558f64f622",
+      "match": true,
+      "mode": "bytes"
+    },
+    {
+      "path": "complete-verification.json",
+      "status": 200,
+      "bytes": 2507,
+      "sha256": "a676f31b92e9b2a5cb39695f0c9c09705a6a6511feaeaf642936d7e0565a93df",
+      "match": true,
+      "mode": "bytes"
+    },
+    {
+      "path": "coverage.html",
+      "status": 200,
+      "bytes": 15120,
+      "sha256": "fb2f4517d6ff95f0d7a8bea9eeec1d4db72be54d2d1aac3b95eedf81463529bf",
+      "match": true,
+      "mode": "bytes"
+    },
+    {
+      "path": "detail-media.json",
+      "status": 200,
+      "bytes": 3872,
+      "sha256": "2c816ec345922741495996087b2de79fba4953449bec3a4f42325a2dbe336706",
+      "match": true,
+      "mode": "bytes"
+    },
+    {
+      "path": "details/anthropic/OUR_BRIEF.html",
+      "status": 200,
+      "bytes": 3609,
+      "sha256": "15c35646cb7d8b7dd11bf3197730f8881d99b322d6964c4110065c5c0e911aca",
+      "match": true,
+      "mode": "LF-text"
+    },
+    {
+      "path": "details/anthropic/OUR_BRIEF.md",
+      "status": 200,
+      "bytes": 1604,
+      "sha256": "c5223289b32c4b23806bc0576f8038e834a0f20d0e02ad966a99cd2c8927fee0",
+      "match": true,
+      "mode": "bytes"
+    },
+    {
+      "path": "details/anthropic/README.html",
+      "status": 200,
+      "bytes": 6995,
+      "sha256": "c46fdffdd911895f41eb9e098b441b876ce358194d57a2e1d90364eda14f8be9",
+      "match": true,
+      "mode": "bytes"
+    },
+    {
+      "path": "details/anthropic/README.md",
+      "status": 200,
+      "bytes": 4542,
+      "sha256": "4ed297a26a62005ba4f97822e5398fb7eb9998ee5c9ace075a081872609b5670",
+      "match": true,
+      "mode": "bytes"
+    },
+    {
+      "path": "details/anthropic/UPSTREAM-LICENSE.txt",
+      "status": 200,
+      "bytes": 10175,
+      "sha256": "809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0",
+      "match": true,
+      "mode": "LF-text"
+    },
+    {
+      "path": "details/anthropic/assets/SOURCES.html",
+      "status": 200,
+      "bytes": 2928,
+      "sha256": "0e85178670ef4bb50f208b588d25390c5aa0602292d91247726ac0fc427e13c9",
+      "match": true,
+      "mode": "bytes"
+    },
+    {
+      "path": "details/anthropic/assets/SOURCES.md",
+      "status": 200,
+      "bytes": 869,
+      "sha256": "1f2a88eb505340fbf2e7ab65c86dadd85b95569e1839fcb8be120a89b8936838",
+      "match": true,
+      "mode": "bytes"
+    },
+    {
+      "path": "details/anthropic/assets/overview.svg",
+      "status": 200,
+      "bytes": 1839,
+      "sha256": "14bee47207618e7b9997b448c84fa88e039147f705820e7b32eef6ccf79fbcb2",
+      "match": true,
+      "mode": "bytes"
+    },
+    {
+      "path": "details/anthropic/documents.html",
+      "status": 200,
+      "bytes": 2712,
+      "sha256": "c4ce51cd139fe0324462f8e3b440de9dddaf53fbdc80473a97f04550e6c158a5",
+      "match": true,
+      "mode": "bytes"
+    },
+    {
+      "path": "details/anthropic/source-notes.json",
+      "status": 200,
+      "bytes": 2644,
+      "sha256": "e5cc3a13ad5a45e19f10d66d80fb53d9c33d036258b67a3246b73175e4af2a88",
+      "match": true,
+      "mode": "bytes"
+    },
+    {
+      "path": "details/anthropic/verification.json",
+      "status": 200,
+      "bytes": 2797,
+      "sha256": "4bed8d9b2cc1c8e5366714f75a349ea031169ae738969437f6f73204ae59c403",
+      "match": true,
+      "mode": "bytes"
+    },
+    {
+      "path": "details/anthropic/web/app.js",
+      "status": 200,
+      "bytes": 4006,
+      "sha256": "9f98eedb242b7240f10342efa25541a1056a395b7d089b79783e95258fe635bd",
+      "match": true,
+      "mode": "LF-text"
+    },
+    {
+      "path": "details/anthropic/web/index.html",
+      "status": 200,
+      "bytes": 12371,
+      "sha256": "ba1fe886292f1ad98f2a5f8ff7525fa1a9218e221d7d69e8b5dae4688d9b2cfb",
+      "match": true,
+      "mode": "LF-text"
+    },
+    {
+      "path": "details/anthropic/web/styles.css",
+      "status": 200,
+      "bytes": 5078,
+      "sha256": "7abf0a881752067bd366116fc2f15e99d45cdd106069d181147a5916d620eca5",
+      "match": true,
+      "mode": "LF-text"
+    },
+    {
+      "path": "details/blender/OUR_BRIEF.html",
+      "status": 200,
+      "bytes": 3819,
+      "sha256": "ae07fdc63bb91c1262ad37cc406e065d9e63d770cee007a4b8585e10af862d60",
+      "match": true,
+      "mode": "bytes"
+    },
+    {
+      "path": "details/blender/OUR_BRIEF.md",
+      "status": 200,
+      "bytes": 1774,
+      "sha256": "e528df66c25d1325b68fdc8290e7091f0313859b8f2a1e3a100abfc5e32a370f",
+      "match": true,
+      "mode": "bytes"
+    },
+    {
+      "path": "details/blender/README.html",
+      "status": 200,
+      "bytes": 6871,
+      "sha256": "1b95ed93d9b75ec21bb3e24099678c7f456fe9659f00b4e233904875cdde9720",
+      "match": true,
+      "mode": "bytes"
+    },
+    {
+      "path": "details/blender/README.md",
+      "status": 200,
+      "bytes": 4403,
+      "sha256": "f4b9d4ccca8317a3fae5d164d9add5d6997e151408dfe9e10b7d1a83fc804858",
+      "match": true,
+      "mode": "bytes"
+    },
+    {
+      "path": "details/blender/UPSTREAM-LICENSE.txt",
+      "status": 200,
+      "bytes": 1072,
+      "sha256": "048c8f0b94adbf94c455349754f3b460aa1248e3ad1b4fe5794fdbe18b60ef44",
+      "match": true,
+      "mode": "LF-text"
+    },
+    {
+      "path": "details/blender/assets/SOURCES.html",
+      "status": 200,
+      "bytes": 2338,
+      "sha256": "b27c4b59e9826f6cb5098362ec304838896866bb3edfa9b87293d9e12a194d62",
+      "match": true,
+      "mode": "bytes"
+    },
+    {
+      "path": "details/blender/assets/SOURCES.md",
+      "status": 200,
+      "bytes": 340,
+      "sha256": "af79b4cc31f4adca725034dda91d773931fada159f539dd90159e8e322323fcf",
+      "match": true,
+      "mode": "bytes"
+    },
+    {
+      "path": "details/blender/assets/overview.svg",
+      "status": 200,
+      "bytes": 3476,
+      "sha256": "e0195b0c19d822ed9ec068966e08d7c5410ff06d1c0a1889dbf6da1f40172b01",
+      "match": true,
+      "mode": "bytes"
+    },
+    {
+      "path": "details/blender/documents.html",
+      "status": 200,
+      "bytes": 2752,
+      "sha256": "8c9d247d23caf0865e10d1d3b5d3b83f9ca78c1dd4018f834f6615d77767b568",
+      "match": true,
+      "mode": "bytes"
+    },
+    {
+      "path": "details/blender/page-data.json",
+      "status": 200,
+      "bytes": 4550,
+      "sha256": "52720abb9af803f4b2afc2b58f3d95908b125889a307caed9f13bf4101022cb6",
+      "match": true,
+      "mode": "bytes"
+    },
+    {
+      "path": "details/blender/source-notes.json",
+      "status": 200,
+      "bytes": 2845,
+      "sha256": "710a6e9fcafd9e7ffe800a6e4cb0c45884d66131bd74fcd68682910aac8151f1",
+      "match": true,
+      "mode": "bytes"
+    },
+    {
+      "path": "details/blender/verification.json",
+      "status": 200,
+      "bytes": 2046,
+      "sha256": "cca7d88184d8d97b8873a79b557d800d241a78fc9c3bb7b1fcc60b25a70bbf51",
+      "match": true,
+      "mode": "bytes"
+    },
+    {
+      "path": "details/blender/web/index.html",
+      "status": 200,
+      "bytes": 17393,
+      "sha256": "c02307a8ab4319fded343fd8147f1be8f098702534fe1b449a0e895bc98af92f",
+      "match": true,
+      "mode": "LF-text"
+    },
+    {
+      "path": "details/blender/web/styles.css",
+      "status": 200,
+      "bytes": 10120,
+      "sha256": "194cf672998dab1097b9c21dce3cad13b4c091218a4d7923ce5053c02e1c6c42",
+      "match": true,
+      "mode": "LF-text"
+    },
+    {
+      "path": "details/comfyui/OUR_BRIEF.html",
+      "status": 200,
+      "bytes": 3930,
+      "sha256": "808074a4b3b618d8ece2fffe8d70540047deaa4f7b453439adcf2e9cd13db528",
+      "match": true,
+      "mode": "bytes"
+    },
+    {
+      "path": "details/comfyui/OUR_BRIEF.md",
+      "status": 200,
+      "bytes": 1890,
+      "sha256": "2f80f7944a75efffb8566c03ebdbeec903138a43ae88a498dcbc743d7f3cc207",
+      "match": true,
+      "mode": "bytes"
+    },
+    {
+      "path": "details/comfyui/README.html",
+      "status": 200,
+      "bytes": 8248,
+      "sha256": "31ddea762fb31a8913aef841c9d5bdf0580bb8375342080047468ff0a7ee83f4",
+      "match": true,
+      "mode": "bytes"
+    },
+    {
+      "path": "details/comfyui/README.md",
+      "status": 200,
+      "bytes": 5620,
+      "sha256": "daa0ec022d4c6fc81dc1da4ba4ab55661944ede926fdd640d4fd17d314eca5f3",
+      "match": true,
+      "mode": "bytes"
+    },
+    {
+      "path": "details/comfyui/UPSTREAM-NOTICE.html",
+      "status": 200,
+      "bytes": 3269,
+      "sha256": "3a5cf7a8515ff2a00f21f87ff528520fcf667dc6e885b00bbfe0c2e92f2f4355",
+      "match": true,
+      "mode": "bytes"
+    },
+    {
+      "path": "details/comfyui/UPSTREAM-NOTICE.md",
+      "status": 200,
+      "bytes": 1223,
+      "sha256": "6aefae4f208dd41ded285c8c53247b87eea7ccbe03b50ca0ac4b378f3d5aef40",
+      "match": true,
+      "mode": "bytes"
+    },
+    {
+      "path": "details/comfyui/assets/SOURCES.html",
+      "status": 200,
+      "bytes": 3163,
+      "sha256": "83f1966261501bc9c9b51d959c2e53db2f60619cf2fa36b824b225aba097b2be",
+      "match": true,
+      "mode": "bytes"
+    },
+    {
+      "path": "details/comfyui/assets/SOURCES.md",
+      "status": 200,
+      "bytes": 1099,
+      "sha256": "e12ef329c71d8dc81d7aa0b20f4a8b3f0e66c9c197b1ff8afc3d77f4018e26d8",
+      "match": true,
+      "mode": "bytes"
+    },
+    {
+      "path": "details/comfyui/assets/overview.svg",
+      "status": 200,
+      "bytes": 2399,
+      "sha256": "794cf39cbafc07c798361fc7d9e5f01dc575aadb06038458754f2ec2daeaaa62",
+      "match": true,
+      "mode": "bytes"
+    },
+    {
+      "path": "details/comfyui/documents.html",
+      "status": 200,
+      "bytes": 2850,
+      "sha256": "de0ea9ef79aaa6ead27ae3239de40135b002a9a425430e46374684cf7ee88b09",
+      "match": true,
+      "mode": "bytes"
+    },
+    {
+      "path": "details/comfyui/source-notes.json",
+      "status": 200,
+      "bytes": 3547,
+      "sha256": "a9887f8f2d21018373d9543878f0332ac9019d3eccb9eb8639b5a66da05fd0cb",
+      "match": true,
+      "mode": "bytes"
+    },
+    {
+      "path": "details/comfyui/template-review.json",
+      "status": 200,
+      "bytes": 1571,
+      "sha256": "568a6175f5db16ab1a39463d31a5ccdd3356806f83811edbf51a9469c045367d",
+      "match": true,
+      "mode": "bytes"
+    },
+    {
+      "path": "details/comfyui/verification.json",
+      "status": 200,
+      "bytes": 2665,
+      "sha256": "800b8db656f39794d66abe2d0d908e779ef06733e90843b9ff000ff2b77aa3c4",
+      "match": true,
+      "mode": "bytes"
+    },
+    {
+      "path": "details/comfyui/web/app.js",
+      "status": 200,
+      "bytes": 10013,
+      "sha256": "5bf828e7ade3b9a3d33a80cc6cd8721336e5cec692a1b0920c8746238f350bb7",
+      "match": true,
+      "mode": "LF-text"
+    },
+    {
+      "path": "details/comfyui/web/index.html",
+      "status": 200,
+      "bytes": 15136,
+      "sha256": "80b14f989ea55e5ce4cfd02a9b29a4bd024dc749cf085e366cd2263c4c8a9a19",
+      "match": true,
+      "mode": "LF-text"
+    },
+    {
+      "path": "details/comfyui/web/styles.css",
+      "status": 200,
+      "bytes": 10281,
+      "sha256": "e63f1448dd27158c5e001ad9d13d9722eaac1e83200182a3f5197171cfe9960e",
+      "match": true,
+      "mode": "LF-text"
+    },
+    {
+      "path": "details/effectcraft/BRIEF.html",
+      "status": 200,
+      "bytes": 4193,
+      "sha256": "743b7ecb9c1db2754f0576b3461556ded2d734a6e19805ee7be488debb4ac96e",
+      "match": true,
+      "mode": "bytes"
+    },
+    {
+      "path": "details/effectcraft/BRIEF.md",
+      "status": 200,
+      "bytes": 2041,
+      "sha256": "f9321d10500645b38257dbcc84f9074d83df7228d6d6271f3e458cfba7b88b4d",
+      "match": true,
+      "mode": "bytes"
+    },
+    {
+      "path": "details/effectcraft/README.html",
+      "status": 200,
+      "bytes": 8272,
+      "sha256": "cfe08f9565de93017dd1d657961e66e56b3f9cb07e11d0ea69285a9bf773cab6",
+      "match": true,
+      "mode": "LF-text"
+    },
+    {
+      "path": "details/effectcraft/README.md",
+      "status": 200,
+      "bytes": 5629,
+      "sha256": "b9897202f7fde579b5d589b32625ea6bb1d2ab86a401df13d632eca4288d605d",
+      "match": true,
+      "mode": "bytes"
+    },
+    {
+      "path": "details/effectcraft/assets/SOURCES.html",
+      "status": 200,
+      "bytes": 2555,
+      "sha256": "316e9e2f0ba2d48689fd45de6d868dba0f7452a56a8c55a71bee9a141c3a8e2a",
+      "match": true,
+      "mode": "bytes"
+    },
+    {
+      "path": "details/effectcraft/assets/SOURCES.md",
+      "status": 200,
+      "bytes": 553,
+      "sha256": "46b68a4b8a34e94438fb35a3bf890d754f8d2b847c84bbe8903054155e811f95",
+      "match": true,
+      "mode": "bytes"
+    },
+    {
+      "path": "details/effectcraft/assets/import-probe.png",
+      "status": 200,
+      "bytes": 118591,
+      "sha256": "f66e7cb29fa1bbc4b9708285f8cb81e5e4e22b40b42ce5976fe577dbfcbe8c4d",
+      "match": true,
+      "mode": "bytes"
+    },
+    {
+      "path": "details/effectcraft/assets/title-comparison.jpg",
+      "status": 200,
+      "bytes": 98342,
+      "sha256": "78100138084924048aaa680dd3a9cac4ebc52a1fe66b255b2d2f7171053aadb3",
+      "match": true,
+      "mode": "bytes"
+    },
+    {
+      "path": "details/effectcraft/assets/v1-end.png",
+      "status": 200,
+      "bytes": 220274,
+      "sha256": "f79d82f2a03f39312cbab0c9687b8e51337d75cba02e0f85e9e66fd8cb462917",
+      "match": true,
+      "mode": "bytes"
+    },
+    {
+      "path": "details/effectcraft/assets/v1-middle.png",
+      "status": 200,
+      "bytes": 196056,
+      "sha256": "59f85ce67ac7414d6d84452711d3949a2336ae8ddfea2037af449afa70b76f5b",
+      "match": true,
+      "mode": "bytes"
+    },
+    {
+      "path": "details/effectcraft/assets/v1-start.png",
+      "status": 200,
+      "bytes": 148141,
+      "sha256": "56a0a8cabdd9d93121871d69b1fb4050dc27f1c206a3919b0a9f3c766d8ffe63",
+      "match": true,
+      "mode": "bytes"
+    },
+    {
+      "path": "details/effectcraft/assets/v2-end.png",
+      "status": 200,
+      "bytes": 220274,
+      "sha256": "f79d82f2a03f39312cbab0c9687b8e51337d75cba02e0f85e9e66fd8cb462917",
+      "match": true,
+      "mode": "bytes"
+    },
+    {
+      "path": "details/effectcraft/assets/v2-middle.png",
+      "status": 200,
+      "bytes": 197632,
+      "sha256": "a55aa6722e8a4d1451c3a747dd75c466f795141511d22bbafea9f6e4c30c2503",
+      "match": true,
+      "mode": "bytes"
+    },
+    {
+      "path": "details/effectcraft/assets/v2-start.png",
+      "status": 200,
+      "bytes": 148141,
+      "sha256": "56a0a8cabdd9d93121871d69b1fb4050dc27f1c206a3919b0a9f3c766d8ffe63",
+      "match": true,
+      "mode": "bytes"
+    },
+    {
+      "path": "details/effectcraft/documents.html",
+      "status": 200,
+      "bytes": 2944,
+      "sha256": "6c4ad06b2609be0c9b05bbb8610887fd8e0eec7cb0f825d8a0e31fc4e3f2c9cb",
+      "match": true,
+      "mode": "bytes"
+    },
+    {
+      "path": "details/effectcraft/engine-state.json",
+      "status": 200,
+      "bytes": 4512,
+      "sha256": "164161e32064d143a6868e080538f3bc11a66ba8c62b31c2d17cf8fd959c804b",
+      "match": true,
+      "mode": "bytes"
+    },
+    {
+      "path": "details/effectcraft/title-v1.ecproj",
+      "status": 200,
+      "bytes": 94109,
+      "sha256": "e3d2a8e3e52c5cd68de03086798aeb01840eb8e0945999023f77d97d93b9378d",
+      "match": true,
+      "mode": "LF-text"
+    },
+    {
+      "path": "details/effectcraft/title-v2.ecproj",
+      "status": 200,
+      "bytes": 94115,
+      "sha256": "a619c66aa004ebe660cd5bfb24e76cd78878f27ec4c7e47625cfa2200d455c01",
+      "match": true,
+      "mode": "LF-text"
+    },
+    {
+      "path": "details/effectcraft/trial-record.json",
+      "status": 200,
+      "bytes": 14006,
+      "sha256": "b6f8e67f10e0cdddcdcf4e15cabafe64b13d447681140ba24ce80d2dfa74ac98",
+      "match": true,
+      "mode": "bytes"
+    },
+    {
+      "path": "details/effectcraft/web/index.html",
+      "status": 200,
+      "bytes": 3336,
+      "sha256": "3ce451292c564ee67fa75287ab4ea3538e4d1318c62be2f83ef98e5f38e33ace",
+      "match": true,
+      "mode": "bytes"
+    },
+    {
+      "path": "details/gsap/OUR_BRIEF.html",
+      "status": 200,
+      "bytes": 3310,
+      "sha256": "d3abbcc5e66f38ae7863cc29ca413ec52f07c0622605b8937c5f2d484aec0ef2",
+      "match": true,
+      "mode": "bytes"
+    },
+    {
+      "path": "details/gsap/OUR_BRIEF.md",
+      "status": 200,
+      "bytes": 1285,
+      "sha256": "a6fad88b46677c160929531ff78725691a96409feb09405bc27810fe0b2aaf43",
+      "match": true,
+      "mode": "bytes"
+    },
+    {
+      "path": "details/gsap/README.html",
+      "status": 200,
+      "bytes": 8056,
+      "sha256": "a8ddbdede8a5ca76d88dbec20dfd90975694f5cf8b4a0cc89a1d2903be5c7709",
+      "match": true,
+      "mode": "bytes"
+    },
+    {
+      "path": "details/gsap/README.md",
+      "status": 200,
+      "bytes": 5431,
+      "sha256": "b11f1c828c42573f3e2f076720439144d1611a0e1ea6942c5925638480e07f50",
+      "match": true,
+      "mode": "bytes"
+    },
+    {
+      "path": "details/gsap/UPSTREAM-NOTICE.html",
+      "status": 200,
+      "bytes": 3100,
+      "sha256": "a7683b95817350cb35b30dfa7f36ea73bccf9c87522f20eef496797674081454",
+      "match": true,
+      "mode": "bytes"
+    },
+    {
+      "path": "details/gsap/UPSTREAM-NOTICE.md",
+      "status": 200,
+      "bytes": 1047,
+      "sha256": "e2f0424259810cccaee1de736bfc337d5fd943e19085eec99ea62a42a1db9534",
+      "match": true,
+      "mode": "bytes"
+    },
+    {
+      "path": "details/gsap/assets/SOURCES.html",
+      "status": 200,
+      "bytes": 2910,
+      "sha256": "b9da97bb2daee0ee71858d50677569d6ac1d3d09cf0b04b302119368d36560d8",
+      "match": true,
+      "mode": "bytes"
+    },
+    {
+      "path": "details/gsap/assets/SOURCES.md",
+      "status": 200,
+      "bytes": 876,
+      "sha256": "cb9f0abde5a2aff4a275d467dd4677292b593820c63e49d53f3230a19692aaf9",
+      "match": true,
+      "mode": "bytes"
+    },
+    {
+      "path": "details/gsap/assets/overview.svg",
+      "status": 200,
+      "bytes": 2396,
+      "sha256": "33cac74ed594043939d24e16f4b80c8a800d72ff2b23a536bf76af182cb460e1",
+      "match": true,
+      "mode": "bytes"
+    },
+    {
+      "path": "details/gsap/documents.html",
+      "status": 200,
+      "bytes": 2790,
+      "sha256": "291a5be4f5de42332de3d7b4c8ad0324b0921b0410b05517d85c91e59e14f53d",
+      "match": true,
+      "mode": "bytes"
+    },
+    {
+      "path": "details/gsap/source-notes.json",
+      "status": 200,
+      "bytes": 2613,
+      "sha256": "36109821ad646209c05b4977062dbc52c75d39180c02d608d04fd89997411b96",
+      "match": true,
+      "mode": "bytes"
+    },
+    {
+      "path": "details/gsap/verification.json",
+      "status": 200,
+      "bytes": 3166,
+      "sha256": "186c2c0444f64509825ac21886183fdf3955af8505897a190d66f063c1426b3e",
+      "match": true,
+      "mode": "bytes"
+    },
+    {
+      "path": "details/gsap/web/app.js",
+      "status": 200,
+      "bytes": 7227,
+      "sha256": "1797fd05bd53980beb750495227d882f4902e57c8e48e16c22723ef03780f498",
+      "match": true,
+      "mode": "LF-text"
+    },
+    {
+      "path": "details/gsap/web/index.html",
+      "status": 200,
+      "bytes": 14997,
+      "sha256": "fac04a48372e69a58ef4b230fde977a87835c8f2a11482b7f6b764683b6ebd86",
+      "match": true,
+      "mode": "LF-text"
+    },
+    {
+      "path": "details/gsap/web/styles.css",
+      "status": 200,
+      "bytes": 6823,
+      "sha256": "cc8a826eff78ae6f1a4bead8d9fc193caf576dde7e6af7e1b7558c3b531cda3c",
+      "match": true,
+      "mode": "LF-text"
+    },
+    {
+      "path": "details/hyperframes/OUR_BRIEF.html",
+      "status": 200,
+      "bytes": 9055,
+      "sha256": "229533e15f5bd604173b2757e050ef0c6f7eabeb9e3808a665f12f967063b103",
+      "match": true,
+      "mode": "bytes"
+    },
+    {
+      "path": "details/hyperframes/OUR_BRIEF.md",
+      "status": 200,
+      "bytes": 6315,
+      "sha256": "275f74919e68c653c58d28145518d0394341a9588dac0e7349d85e2530cd72b6",
+      "match": true,
+      "mode": "bytes"
+    },
+    {
+      "path": "details/hyperframes/README.html",
+      "status": 200,
+      "bytes": 7643,
+      "sha256": "46c2049b0add1423010ce433dc11f703ec11e2cb451cc0ce6237210f5d9d3abf",
+      "match": true,
+      "mode": "bytes"
+    },
+    {
+      "path": "details/hyperframes/README.md",
+      "status": 200,
+      "bytes": 5153,
+      "sha256": "af7c8d06329755f37ea6dc16d278785c9d17ad3665682830c8f0d553db0ede02",
+      "match": true,
+      "mode": "bytes"
+    },
+    {
+      "path": "details/hyperframes/UPSTREAM-LICENSE.txt",
+      "status": 200,
+      "bytes": 10764,
+      "sha256": "0b5239b6df18bbcc468b0e41bad659528e4bc280167181fb463277290956f027",
+      "match": true,
+      "mode": "LF-text"
+    },
+    {
+      "path": "details/hyperframes/assets/SOURCES.html",
+      "status": 200,
+      "bytes": 2191,
+      "sha256": "91cb8e75987efdb4a62467f5f103171f4e40bfd1ec50e7622dca09c7064f2cd9",
+      "match": true,
+      "mode": "bytes"
+    },
+    {
+      "path": "details/hyperframes/assets/SOURCES.md",
+      "status": 200,
+      "bytes": 207,
+      "sha256": "49a34975725580797ba021c62be8ab0575e3b5614b54ff86bc8401658f61e85f",
+      "match": true,
+      "mode": "bytes"
+    },
+    {
+      "path": "details/hyperframes/cases.json",
+      "status": 200,
+      "bytes": 10713,
+      "sha256": "fafbc7d312afd4851437566175abc0c8ddf0ecbb36f117cf047b7bd6f6425c03",
+      "match": true,
+      "mode": "bytes"
+    },
+    {
+      "path": "details/hyperframes/documents.html",
+      "status": 200,
+      "bytes": 2687,
+      "sha256": "008e7865afaaf09e0a1dd2c6d699bf8715965851a3bde98c263ca1a681bfa209",
+      "match": true,
+      "mode": "bytes"
+    },
+    {
+      "path": "details/hyperframes/verification.json",
+      "status": 200,
+      "bytes": 4332,
+      "sha256": "a5d753c9f603a1a4ae5bf8d59dffb3758c9ae00450409dbc2891da2cb2f0757a",
+      "match": true,
+      "mode": "bytes"
+    },
+    {
+      "path": "details/hyperframes/web/index.html",
+      "status": 200,
+      "bytes": 24622,
+      "sha256": "32fdface42fdb6eab76ca9bc8c798e78b4104ff8c543579c33163e6c58ce1d9b",
+      "match": true,
+      "mode": "LF-text"
+    },
+    {
+      "path": "details/hyperframes/web/styles.css",
+      "status": 200,
+      "bytes": 7942,
+      "sha256": "6bb7ff018bb79e3e63994f4770ea91498f1dd31e22d5fd4e6effa56cb0336a15",
+      "match": true,
+      "mode": "LF-text"
+    },
+    {
+      "path": "details/impeccable/OUR_BRIEF.html",
+      "status": 200,
+      "bytes": 3703,
+      "sha256": "8ca9bfddbc04d59797fdc107b5789b43c9262bd972b1ead629d72b7204903d71",
+      "match": true,
+      "mode": "bytes"
+    },
+    {
+      "path": "details/impeccable/OUR_BRIEF.md",
+      "status": 200,
+      "bytes": 1651,
+      "sha256": "e620261da46964c6467594319e34a096389674b64fc15fb5f39cb9b525433321",
+      "match": true,
+      "mode": "bytes"
+    },
+    {
+      "path": "details/impeccable/README.html",
+      "status": 200,
+      "bytes": 9315,
+      "sha256": "1a4b346db81abb51af777efb28d2352a67067b946096d303eba1e07905b848e7",
+      "match": true,
+      "mode": "bytes"
+    },
+    {
+      "path": "details/impeccable/README.md",
+      "status": 200,
+      "bytes": 6546,
+      "sha256": "5655137dff0fd9a44e07ef9e32c3fae94812535439a5b179e8dd430f5612783e",
+      "match": true,
+      "mode": "bytes"
+    },
+    {
+      "path": "details/impeccable/UPSTREAM-LICENSE.txt",
+      "status": 200,
+      "bytes": 10767,
+      "sha256": "72bdc6c2866074f26236c6313f44acb6e26dd58e605aa7aa8158f4ab7ef9b069",
+      "match": true,
+      "mode": "LF-text"
+    },
+    {
+      "path": "details/impeccable/UPSTREAM-NOTICE.html",
+      "status": 200,
+      "bytes": 2633,
+      "sha256": "d3ce1bc33588524f7f41bac7588f8961f00ec2dc1e76283c8697a1d64c1b59cd",
+      "match": true,
+      "mode": "bytes"
+    },
+    {
+      "path": "details/impeccable/UPSTREAM-NOTICE.md",
+      "status": 200,
+      "bytes": 504,
+      "sha256": "1b347de5ccbdc461dce1fd4d0a8d4e517c30d0dbd3b693cec5db2e651dbd668c",
+      "match": true,
+      "mode": "bytes"
+    },
+    {
+      "path": "details/impeccable/assets/SOURCES.html",
+      "status": 200,
+      "bytes": 3351,
+      "sha256": "634d5e13e7496cc49079badca670a1826408d1675465f31727b15484ed3fbc31",
+      "match": true,
+      "mode": "bytes"
+    },
+    {
+      "path": "details/impeccable/assets/SOURCES.md",
+      "status": 200,
+      "bytes": 1222,
+      "sha256": "17566fa6962d32e4cb73bb4174916c812490ff7fb344c97a826233410e76bebb",
+      "match": true,
+      "mode": "bytes"
+    },
+    {
+      "path": "details/impeccable/assets/overview.svg",
+      "status": 200,
+      "bytes": 2390,
+      "sha256": "a3a2a27f6647149c5fe6548c1d1f7f2017e2ef7de1a3413d9f90c0821a170319",
+      "match": true,
+      "mode": "bytes"
+    },
+    {
+      "path": "details/impeccable/documents.html",
+      "status": 200,
+      "bytes": 2864,
+      "sha256": "1b4daf3978f4447cf94eb6ad8de0d1cd8f7373773a1596f1cb10ce3088f6f7d1",
+      "match": true,
+      "mode": "bytes"
+    },
+    {
+      "path": "details/impeccable/source-notes.json",
+      "status": 200,
+      "bytes": 4054,
+      "sha256": "32fdf7ced055e16e4d0c4b62681984b7bc64ec80e39de64f62c2140418629672",
+      "match": true,
+      "mode": "bytes"
+    },
+    {
+      "path": "details/impeccable/verification.json",
+      "status": 200,
+      "bytes": 2819,
+      "sha256": "b9cc1d6b60e9ffac5dc493c703447eff81b894e5f36f036f16106ece5da13f97",
+      "match": true,
+      "mode": "bytes"
+    },
+    {
+      "path": "details/impeccable/web/app.js",
+      "status": 200,
+      "bytes": 5878,
+      "sha256": "6ffa350eaaf6df2ce958e2912db071e8ae3f565c906cf03471b0647534b4cb24",
+      "match": true,
+      "mode": "LF-text"
+    },
+    {
+      "path": "details/impeccable/web/index.html",
+      "status": 200,
+      "bytes": 13759,
+      "sha256": "2d4287eae88c4af0cf8c74c98889a5a36c66cc6f24c8e16db81b64600a2e9a28",
+      "match": true,
+      "mode": "LF-text"
+    },
+    {
+      "path": "details/impeccable/web/styles.css",
+      "status": 200,
+      "bytes": 9051,
+      "sha256": "9deb8a58fc13b0da785b7a6fe8fa079f26c3760841c90ea7e59850238abf7853",
+      "match": true,
+      "mode": "LF-text"
+    },
+    {
+      "path": "details/lemo/README.html",
+      "status": 200,
+      "bytes": 10220,
+      "sha256": "37def5b1dcdc3c35911cde677f0be84625271259637f140e16a63aadc9aae267",
+      "match": true,
+      "mode": "LF-text"
+    },
+    {
+      "path": "details/lemo/README.md",
+      "status": 200,
+      "bytes": 7241,
+      "sha256": "969cc0f8207b5004a0fe4ac85e1bc74e237376108d246c18a6b62db730e588d2",
+      "match": true,
+      "mode": "bytes"
+    },
+    {
+      "path": "details/lemo/REFERENCE_COMPARISON.html",
+      "status": 200,
+      "bytes": 12262,
+      "sha256": "d54e9b89104cc54a991f850df4086c667946564f88bb8bf186d5da2d3737f49a",
+      "match": true,
+      "mode": "bytes"
+    },
+    {
+      "path": "details/lemo/REFERENCE_COMPARISON.md",
+      "status": 200,
+      "bytes": 9042,
+      "sha256": "b5ef789cf722380448b72253cc22125a90722a566c7c051f2158b502f4b12d31",
+      "match": true,
+      "mode": "bytes"
+    },
+    {
+      "path": "details/lemo/assets/author-contact.jpg",
+      "status": 200,
+      "bytes": 571352,
+      "sha256": "a7f3a47b5757248445d59549959bc037428e1d7954903c96a9d2eafa4093a5c2",
+      "match": true,
+      "mode": "bytes"
+    },
+    {
+      "path": "details/lemo/assets/author-vs-ours-detail.jpg",
+      "status": 200,
+      "bytes": 275402,
+      "sha256": "2072592dc9e8f872c3d7967a819a514fc143a322940d4be16847f36dc64c2eda",
+      "match": true,
+      "mode": "bytes"
+    },
+    {
+      "path": "details/lemo/assets/author-vs-ours.jpg",
+      "status": 200,
+      "bytes": 285150,
+      "sha256": "31ff8a3517866d4fd7311ad4c2ea8c09033a02118511923bad8677e1a82a8c58",
+      "match": true,
+      "mode": "bytes"
+    },
+    {
+      "path": "details/lemo/assets/contact-v1.jpg",
+      "status": 200,
+      "bytes": 519751,
+      "sha256": "8966411ffd250f03fa5ca398158ca8bcfcbf233ca877c5ecdbdfdc141ef94484",
+      "match": true,
+      "mode": "bytes"
+    },
+    {
+      "path": "details/lemo/assets/contact-v2.jpg",
+      "status": 200,
+      "bytes": 499857,
+      "sha256": "3d529f2ebb5016a4bc1f2b955e7e52cde0e76c215b6de049661c4ee8b1a63b90",
+      "match": true,
+      "mode": "bytes"
+    },
+    {
+      "path": "details/lemo/assets/gesture-review.jpg",
+      "status": 200,
+      "bytes": 276160,
+      "sha256": "d9dcbd3a9dbdec2b58d9e4be4ff701cec570281874e4f4e55178497968b2a514",
+      "match": true,
+      "mode": "bytes"
+    },
+    {
+      "path": "details/lemo/assets/overview.jpg",
+      "status": 200,
+      "bytes": 194347,
+      "sha256": "9f4a57432d4f2bbddc2f84b24af256ad5171be74f8633ed9643290d828bfd79d",
+      "match": true,
+      "mode": "bytes"
+    },
+    {
+      "path": "details/lemo/assets/revision-comparison.jpg",
+      "status": 200,
+      "bytes": 550535,
+      "sha256": "5030c6cf40ab2e6b56a3bbd8b902e20bd133cf1a0f909c97906550393c99256d",
+      "match": true,
+      "mode": "bytes"
+    },
+    {
+      "path": "details/lemo/documents.html",
+      "status": 200,
+      "bytes": 4518,
+      "sha256": "ccc30b02d0a4a5824d34d1aaa337edfcb0099cff0eb8d8e99fd8f202402aeda6",
+      "match": true,
+      "mode": "bytes"
+    },
+    {
+      "path": "details/lemo/episodes/wind-in-the-garden/CREDITS",
+      "status": 200,
+      "bytes": 1652,
+      "sha256": "2b6a54edc2409d44a5d1ddee9e6190625f26d7c2f7b39b72d6d21f1c7ad515aa",
+      "match": true,
+      "mode": "LF-text"
+    },
+    {
+      "path": "details/lemo/episodes/wind-in-the-garden/REVISION.html",
+      "status": 200,
+      "bytes": 4086,
+      "sha256": "99247e148bcf662fa3746d0f729c13db39088518f769229d25d08e2c6a8c885c",
+      "match": true,
+      "mode": "bytes"
+    },
+    {
+      "path": "details/lemo/episodes/wind-in-the-garden/REVISION.md",
+      "status": 200,
+      "bytes": 1906,
+      "sha256": "3e88e576d409f6272a3f943932c1606f52b53a1c6f3d3ba7c2fb6a1395ef0864",
+      "match": true,
+      "mode": "bytes"
+    },
+    {
+      "path": "details/lemo/episodes/wind-in-the-garden/TREATMENT.html",
+      "status": 200,
+      "bytes": 7340,
+      "sha256": "106118a81b9c8c8786de443e0d7d80ed7cd2656dfbf4770f13e0da89fc1fe50e",
+      "match": true,
+      "mode": "bytes"
+    },
+    {
+      "path": "details/lemo/episodes/wind-in-the-garden/TREATMENT.md",
+      "status": 200,
+      "bytes": 4777,
+      "sha256": "2e6b14641d83d69156ed7bda64cba0b3524c2ab723faa2f1a94ddfc2e10a8450",
+      "match": true,
+      "mode": "bytes"
+    },
+    {
+      "path": "details/lemo/episodes/wind-in-the-garden/capture.mjs",
+      "status": 200,
+      "bytes": 5784,
+      "sha256": "55d3e239a0b26bef447d6361fbe1c3052bd78f64b1932ecaf317d0d8a670efcb",
+      "match": true,
+      "mode": "LF-text"
+    },
+    {
+      "path": "details/lemo/episodes/wind-in-the-garden/fonts/OFL.txt",
+      "status": 200,
+      "bytes": 4350,
+      "sha256": "5e0da210fb04058a8c0087985d2d456b931c2579811a49655721d3cf0c36b6d6",
+      "match": true,
+      "mode": "LF-text"
+    },
+    {
+      "path": "details/lemo/episodes/wind-in-the-garden/fonts/garden-serif.woff2",
+      "status": 200,
+      "bytes": 15056,
+      "sha256": "3aed21a48e37e1303e160c84391ae0b9c8f5abc5fc83cbff50ddbabbb46d8070",
+      "match": true,
+      "mode": "bytes"
+    },
+    {
+      "path": "details/lemo/episodes/wind-in-the-garden/index.html",
+      "status": 200,
+      "bytes": 902,
+      "sha256": "1f3c8444671d01ce1b52feea68349142a0dacdfe0862045c391760f53190900c",
+      "match": true,
+      "mode": "LF-text"
+    },
+    {
+      "path": "details/lemo/episodes/wind-in-the-garden/package.json",
+      "status": 200,
+      "bytes": 134,
+      "sha256": "e86168bbf11c2cb905b9ff3b0b6b3425d1a58c464a5aee9ae72fbdecb0c270b7",
+      "match": true,
+      "mode": "bytes"
+    },
+    {
+      "path": "details/lemo/episodes/wind-in-the-garden/paper.jpg",
+      "status": 200,
+      "bytes": 120589,
+      "sha256": "bf1701bb87e7bf42d2b549d2424c4587609b19a492de8b97a38c252d8c18eaef",
+      "match": true,
+      "mode": "bytes"
+    },
+    {
+      "path": "details/lemo/episodes/wind-in-the-garden/poster.jpg",
+      "status": 200,
+      "bytes": 194347,
+      "sha256": "9f4a57432d4f2bbddc2f84b24af256ad5171be74f8633ed9643290d828bfd79d",
+      "match": true,
+      "mode": "bytes"
+    },
+    {
+      "path": "details/lemo/episodes/wind-in-the-garden/renders/comparison.mp4",
+      "status": 200,
+      "bytes": 3741124,
+      "sha256": "6eb855566d55db7cf2b44fb2ac7a1184ce39607f74083c4882da4018c339d61d",
+      "match": true,
+      "mode": "bytes"
+    },
+    {
+      "path": "details/lemo/episodes/wind-in-the-garden/renders/reference-comparison/paint-in.mp4",
+      "status": 200,
+      "bytes": 947366,
+      "sha256": "ef68d1d0883407c9f67a87331e8f1c3d5eddd3e545c961a0fac2823b006d41a3",
+      "match": true,
+      "mode": "bytes"
+    },
+    {
+      "path": "details/lemo/episodes/wind-in-the-garden/renders/reference-comparison/spatial.mp4",
+      "status": 200,
+      "bytes": 1810288,
+      "sha256": "ed1a42d9a54a1c1ec2f4080e5e994c8f1f5f60ac0b43c82de6159060a8ca58c6",
+      "match": true,
+      "mode": "bytes"
+    },
+    {
+      "path": "details/lemo/episodes/wind-in-the-garden/review.html",
+      "status": 200,
+      "bytes": 3594,
+      "sha256": "c783291228abe5d154496726836b89aa7e0d44cff5e3b6370277beb4c4be7187",
+      "match": true,
+      "mode": "LF-text"
+    },
+    {
+      "path": "details/lemo/episodes/wind-in-the-garden/revision-start.txt",
+      "status": 200,
+      "bytes": 34,
+      "sha256": "255472d4db572bb55e15a97bf3a61d3f45dcd580f045b7c93d4f8dc2051260bd",
+      "match": true,
+      "mode": "LF-text"
+    },
+    {
+      "path": "details/lemo/episodes/wind-in-the-garden/scene-revision.diff",
+      "status": 200,
+      "bytes": 7665,
+      "sha256": "2a0709cd950e860fb37effa9024b588c1950ce6e7a5fc1413a7b1551056cd357",
+      "match": true,
+      "mode": "LF-text"
+    },
+    {
+      "path": "details/lemo/episodes/wind-in-the-garden/scene.js",
+      "status": 200,
+      "bytes": 15043,
+      "sha256": "83beb09fcd0a905d2071d5bc05bd32ad011222dbe6ef6c75ecabaede6b3abb49",
+      "match": true,
+      "mode": "LF-text"
+    },
+    {
+      "path": "details/lemo/episodes/wind-in-the-garden/vendor/LICENSE-MIT.txt",
+      "status": 200,
+      "bytes": 1078,
+      "sha256": "b05785f9f18e6716bab63424b11454513b9943a222595b70411009202fc592b5",
+      "match": true,
+      "mode": "LF-text"
+    },
+    {
+      "path": "details/lemo/episodes/wind-in-the-garden/vendor/UPSTREAM-LICENSE.txt",
+      "status": 200,
+      "bytes": 6692,
+      "sha256": "aee72797af4389583c0f531f7fc89c87c87cb939bdba43d888926dd8aaea8d26",
+      "match": true,
+      "mode": "LF-text"
+    },
+    {
+      "path": "details/lemo/episodes/wind-in-the-garden/vendor/plants.js",
+      "status": 200,
+      "bytes": 14039,
+      "sha256": "757b0d40cb0846baed0a2ed14751d09cebd7e62a5a7c5b7a8aceba137918bf17",
+      "match": true,
+      "mode": "LF-text"
+    },
+    {
+      "path": "details/lemo/episodes/wind-in-the-garden/vendor/watercolor-engine.js",
+      "status": 200,
+      "bytes": 8486,
+      "sha256": "493f6505274bc5b8054b475b55ea8400af275e2018db59d895b3270b69e3fcf7",
+      "match": true,
+      "mode": "LF-text"
+    },
+    {
+      "path": "details/lemo/episodes/wind-in-the-garden/versions/v1.json",
+      "status": 200,
+      "bytes": 1384,
+      "sha256": "d3d4dcbbbacd52e786b20e0ee58a765fb455841ac40a9a2b375f0771392365f2",
+      "match": true,
+      "mode": "bytes"
+    },
+    {
+      "path": "details/lemo/episodes/wind-in-the-garden/versions/v2.json",
+      "status": 200,
+      "bytes": 1409,
+      "sha256": "1b400325fd90b9cb4b48dab32756661a2ea4c3d1cca04b033100d6e00a366c80",
+      "match": true,
+      "mode": "bytes"
+    },
+    {
+      "path": "details/lemo/episodes/wind-in-the-garden/wind-in-the-garden-v1.srt",
+      "status": 200,
+      "bytes": 176,
+      "sha256": "45fd5856435bef0d0bd26773676480e92f85c91fc38395723924cdf52f00ca29",
+      "match": true,
+      "mode": "LF-text"
+    },
+    {
+      "path": "details/lemo/episodes/wind-in-the-garden/wind-in-the-garden-v2.srt",
+      "status": 200,
+      "bytes": 176,
+      "sha256": "ea1c08d4986f849ef381e0a701872601b45ad2f4dbe37ea90b1326d0c940e6ef",
+      "match": true,
+      "mode": "LF-text"
+    },
+    {
+      "path": "details/lemo/reference-evidence.json",
+      "status": 200,
+      "bytes": 5082,
+      "sha256": "362b55a865c2bfd9bd25af9b7f4c3d8252dbe35e62658db077fba9f761f34f28",
+      "match": true,
+      "mode": "bytes"
+    },
+    {
+      "path": "details/lemo/verification.json",
+      "status": 200,
+      "bytes": 3272,
+      "sha256": "95e7e768d061438577628d939a212e9b911d157072b1d68957a478df4d0fdb29",
+      "match": true,
+      "mode": "bytes"
+    },
+    {
+      "path": "details/opus/OUR_BRIEF.html",
+      "status": 200,
+      "bytes": 8938,
+      "sha256": "f315856236756b3297e89d5d888399e83b1af0421313762dbd33fa0c2bad676a",
+      "match": true,
+      "mode": "bytes"
+    },
+    {
+      "path": "details/opus/OUR_BRIEF.md",
+      "status": 200,
+      "bytes": 6181,
+      "sha256": "110b09d7d2d93d98a02f60e418c4b6777c0b1da4f2a4fd247fa30f0cea8bf9f1",
+      "match": true,
+      "mode": "bytes"
+    },
+    {
+      "path": "details/opus/README.html",
+      "status": 200,
+      "bytes": 8170,
+      "sha256": "911323b6deaf39f5ddee349925189a07df2aa85dfe4f0fe406673f32bec2a220",
+      "match": true,
+      "mode": "bytes"
+    },
+    {
+      "path": "details/opus/README.md",
+      "status": 200,
+      "bytes": 5576,
+      "sha256": "5663f86d5b9d3efad96b1588dad255bc54c7a7983a9c9ae2ed294cb2a8e92f30",
+      "match": true,
+      "mode": "bytes"
+    },
+    {
+      "path": "details/opus/UPSTREAM-LICENSE.txt",
+      "status": 200,
+      "bytes": 1067,
+      "sha256": "ebc805807aa0acacc2bcff67c31210ecf4533b64da8583bbbc4333ce93a4ffe2",
+      "match": true,
+      "mode": "LF-text"
+    },
+    {
+      "path": "details/opus/assets/SOURCES.html",
+      "status": 200,
+      "bytes": 2487,
+      "sha256": "8d52a1335a525867c9f454bd85c8008c257d4df44a9cb5bf08c64470e339eeec",
+      "match": true,
+      "mode": "bytes"
+    },
+    {
+      "path": "details/opus/assets/SOURCES.md",
+      "status": 200,
+      "bytes": 448,
+      "sha256": "9ff6416591c922748b136a51a6b4a1b7e176f622f16ff2cb1fbebe816504ebd4",
+      "match": true,
+      "mode": "bytes"
+    },
+    {
+      "path": "details/opus/assets/overview.png",
+      "status": 200,
+      "bytes": 138313,
+      "sha256": "c492e3b93eaf9c72e5500d053b5978c55e422d834728f1590aefd0102fd997f3",
+      "match": true,
+      "mode": "bytes"
+    },
+    {
+      "path": "details/opus/documents.html",
+      "status": 200,
+      "bytes": 2707,
+      "sha256": "505f0d8add36e32a10dd9012f96073e2a23af4089c1ab675ae0adc3d028f1d19",
+      "match": true,
+      "mode": "bytes"
+    },
+    {
+      "path": "details/opus/selected-cases.json",
+      "status": 200,
+      "bytes": 12803,
+      "sha256": "f3b6c259b29f871ceb8ba4f90f725b41981022388938e088d2817ad932c8f5ab",
+      "match": true,
+      "mode": "bytes"
+    },
+    {
+      "path": "details/opus/verification.json",
+      "status": 200,
+      "bytes": 18069,
+      "sha256": "cb745fa172c2afedeb23a26fa43b56337910bc1988314e781d86e048ed76bf00",
+      "match": true,
+      "mode": "bytes"
+    },
+    {
+      "path": "details/opus/web/index.html",
+      "status": 200,
+      "bytes": 29989,
+      "sha256": "35d49117a96a2d6fc1e10c64b4c8cb2e04bff31de62f6cf1464c4368de42a4eb",
+      "match": true,
+      "mode": "LF-text"
+    },
+    {
+      "path": "details/pixelfx/BRIEF.html",
+      "status": 200,
+      "bytes": 3656,
+      "sha256": "f28ffcc84f1701c6cf04f6dc08b7d83b8c4beb9d11f603d4e705e21ed5c08763",
+      "match": true,
+      "mode": "bytes"
+    },
+    {
+      "path": "details/pixelfx/BRIEF.md",
+      "status": 200,
+      "bytes": 1645,
+      "sha256": "bf24fc7cff24ed947518f191aa7ff5be850f29bce2b0287bb3a4f4eea2dce563",
+      "match": true,
+      "mode": "bytes"
+    },
+    {
+      "path": "details/pixelfx/COMPARISON.html",
+      "status": 200,
+      "bytes": 7377,
+      "sha256": "b49ef22433e0696812365c8465a6030e6f7d30a45e7ab69b9b945896a08fbac3",
+      "match": true,
+      "mode": "LF-text"
+    },
+    {
+      "path": "details/pixelfx/COMPARISON.md",
+      "status": 200,
+      "bytes": 4751,
+      "sha256": "22b2bf9b208f9feefc56ef02f71b1389c3cb8dea374d349646714df2ed11dd15",
+      "match": true,
+      "mode": "bytes"
+    },
+    {
+      "path": "details/pixelfx/README.html",
+      "status": 200,
+      "bytes": 13113,
+      "sha256": "04b134da74fce4cdfc154cc61427f2a6d06146962fcad31e1d0551d30d4d0521",
+      "match": true,
+      "mode": "LF-text"
+    },
+    {
+      "path": "details/pixelfx/README.md",
+      "status": 200,
+      "bytes": 9964,
+      "sha256": "bb44d244ee17296215a7fc24da0fd8a560e4e7e856b8441dc801f631f4ffbc02",
+      "match": true,
+      "mode": "bytes"
+    },
+    {
+      "path": "details/pixelfx/WORLD.html",
+      "status": 200,
+      "bytes": 5555,
+      "sha256": "f090de030d04f5cab8c8bfe83293358917303ba69f8fb052e51782bf561b3b19",
+      "match": true,
+      "mode": "bytes"
+    },
+    {
+      "path": "details/pixelfx/WORLD.md",
+      "status": 200,
+      "bytes": 3339,
+      "sha256": "e4c97f26aa87c8be267ced5b8d2151e3c0b8951f19fd5e40ef5f0d232c72d153",
+      "match": true,
+      "mode": "bytes"
+    },
+    {
+      "path": "details/pixelfx/assets/comparison/current-11s.png",
+      "status": 200,
+      "bytes": 19268,
+      "sha256": "3843c3ff7b5d3bf7df06005c851f38e25e499791e805a2d2739c24c00041b398",
+      "match": true,
+      "mode": "bytes"
+    },
+    {
+      "path": "details/pixelfx/assets/comparison/current-2s.png",
+      "status": 200,
+      "bytes": 22194,
+      "sha256": "1a65759e3e6257ba69be02c76b559164ce43453e3c03e22fa6da77c7ce9d1631",
+      "match": true,
+      "mode": "bytes"
+    },
+    {
+      "path": "details/pixelfx/assets/comparison/current-4s.png",
+      "status": 200,
+      "bytes": 22560,
+      "sha256": "692f7c46901a806c57e31cea4b935542b4957037dd3337f06cbfb08ac7ea5c7f",
+      "match": true,
+      "mode": "bytes"
+    },
+    {
+      "path": "details/pixelfx/assets/comparison/current-6s.png",
+      "status": 200,
+      "bytes": 19578,
+      "sha256": "49f126000af45bb4d017bde3253f25fd0945fc29defd74cbd6909fb6450eb32b",
+      "match": true,
+      "mode": "bytes"
+    },
+    {
+      "path": "details/pixelfx/assets/comparison/current-8.5s.png",
+      "status": 200,
+      "bytes": 22431,
+      "sha256": "ea84eee48dbd8ff6c4e9a5b9542a52c0bd42c9ffa4b40618e0de508eb6e80cef",
+      "match": true,
+      "mode": "bytes"
+    },
+    {
+      "path": "details/pixelfx/assets/comparison/off-11s.png",
+      "status": 200,
+      "bytes": 15360,
+      "sha256": "ad320cfb15f0d6ba137d8000fe8cc9ff5a1988c44cb51593a1404c550b1e2d76",
+      "match": true,
+      "mode": "bytes"
+    },
+    {
+      "path": "details/pixelfx/assets/comparison/off-2s.png",
+      "status": 200,
+      "bytes": 15360,
+      "sha256": "e5d17f2510a3d393219a9e2305ff33bef597ec6e4d5e0ef8f0029cf52d193a26",
+      "match": true,
+      "mode": "bytes"
+    },
+    {
+      "path": "details/pixelfx/assets/comparison/off-4s.png",
+      "status": 200,
+      "bytes": 15378,
+      "sha256": "15d242279b2b567502649c855f3bf81340db33c091586a5559d44b210ea14f2d",
+      "match": true,
+      "mode": "bytes"
+    },
+    {
+      "path": "details/pixelfx/assets/comparison/off-6s.png",
+      "status": 200,
+      "bytes": 15378,
+      "sha256": "9c95fa48d3440e3118e1fde9485baa07d709653803db306ff21a33b1e3e6d1a0",
+      "match": true,
+      "mode": "bytes"
+    },
+    {
+      "path": "details/pixelfx/assets/comparison/off-8.5s.png",
+      "status": 200,
+      "bytes": 15369,
+      "sha256": "5bff77bf23154bd8050eb1d7317ab3b3db51e4dea8bfdfa61bc5547fb2306668",
+      "match": true,
+      "mode": "bytes"
+    },
+    {
+      "path": "details/pixelfx/assets/comparison/refined-11s.png",
+      "status": 200,
+      "bytes": 17515,
+      "sha256": "ebdcb6809cea069a0ba474c51bb85ade47fc996900c1882756d6f8af690a65e3",
+      "match": true,
+      "mode": "bytes"
+    },
+    {
+      "path": "details/pixelfx/assets/comparison/refined-2s.png",
+      "status": 200,
+      "bytes": 19711,
+      "sha256": "1e5a74a8fab822a13ee2e914f58d94bb27c15f21f02ae05fef25266732f337f3",
+      "match": true,
+      "mode": "bytes"
+    },
+    {
+      "path": "details/pixelfx/assets/comparison/refined-4s.png",
+      "status": 200,
+      "bytes": 19577,
+      "sha256": "28bc31d7aef32ab8a0f941b6e90bc5b6e71fb2e8a08e596beebfb1764f1fc062",
+      "match": true,
+      "mode": "bytes"
+    },
+    {
+      "path": "details/pixelfx/assets/comparison/refined-6s.png",
+      "status": 200,
+      "bytes": 17529,
+      "sha256": "6040fee7e7b490011efbe33cbbba76c38575e98f07e416b8a8ba018d83f7864a",
+      "match": true,
+      "mode": "bytes"
+    },
+    {
+      "path": "details/pixelfx/assets/comparison/refined-8.5s.png",
+      "status": 200,
+      "bytes": 19630,
+      "sha256": "34e987b70c3bb945a3049b6e8083dfc544915fd791b85563037f75c16ba2ab84",
+      "match": true,
+      "mode": "bytes"
+    },
+    {
+      "path": "details/pixelfx/assets/comparison/triptych-4s.jpg",
+      "status": 200,
+      "bytes": 273928,
+      "sha256": "7d3ab3f4c0f409c4227fd71ef46005b454a6704dabec9a0753437c73a5495c56",
+      "match": true,
+      "mode": "bytes"
+    },
+    {
+      "path": "details/pixelfx/assets/comparison/video-labels.png",
+      "status": 200,
+      "bytes": 47273,
+      "sha256": "81058c8b1a0fc6f25fb15fd6539308bd35b17b1ec1474e47ecfe8c4be985704d",
+      "match": true,
+      "mode": "bytes"
+    },
+    {
+      "path": "details/pixelfx/assets/moon.png",
+      "status": 200,
+      "bytes": 29932,
+      "sha256": "8cd848f72204fce691adee029cacbaa8d213e919d4eb1c6464295a17a7504300",
+      "match": true,
+      "mode": "bytes"
+    },
+    {
+      "path": "details/pixelfx/assets/night.png",
+      "status": 200,
+      "bytes": 28486,
+      "sha256": "76a5a59b84dfe5423e4769ff6fecd3a0f7e33b6356df7ef34e3b38278d4d6bda",
+      "match": true,
+      "mode": "bytes"
+    },
+    {
+      "path": "details/pixelfx/assets/original-bloom.png",
+      "status": 200,
+      "bytes": 9077,
+      "sha256": "2c06af3fa1bf7272d8ad82d7e7f448b0d8f7255e0b6315e268ecc2af159809b9",
+      "match": true,
+      "mode": "bytes"
+    },
+    {
+      "path": "details/pixelfx/assets/original-campfire.png",
+      "status": 200,
+      "bytes": 11761,
+      "sha256": "6edee809c1bad0490da0a0fecbf43aa83a1c84076058391592e63f3c78da75e3",
+      "match": true,
+      "mode": "bytes"
+    },
+    {
+      "path": "details/pixelfx/assets/original-effects.jpg",
+      "status": 200,
+      "bytes": 137226,
+      "sha256": "60aaaf0d0287c359f138f8d3fdbf136044128af1a752d303028903f6486f2a16",
+      "match": true,
+      "mode": "bytes"
+    },
+    {
+      "path": "details/pixelfx/assets/original-fireflies.png",
+      "status": 200,
+      "bytes": 12269,
+      "sha256": "4fe7eb6faf2400bb9b3c25aa0c6923a74cf342bde8fd64ea9ebbc5ae4f8e3cb0",
+      "match": true,
+      "mode": "bytes"
+    },
+    {
+      "path": "details/pixelfx/assets/original-petals.png",
+      "status": 200,
+      "bytes": 14241,
+      "sha256": "608d9f0cda41cdbc10e7966817161b1a1fc0a507d2579c1073667b6e8c0db2d8",
+      "match": true,
+      "mode": "bytes"
+    },
+    {
+      "path": "details/pixelfx/assets/original-rain.png",
+      "status": 200,
+      "bytes": 16933,
+      "sha256": "50106bd9baffb575c7f33247c3b2f0c2c2f5f95df2f9a2ed38c737b312830fc9",
+      "match": true,
+      "mode": "bytes"
+    },
+    {
+      "path": "details/pixelfx/assets/original-ripples.png",
+      "status": 200,
+      "bytes": 5010,
+      "sha256": "ff2b7ac19c52494fab0215b46705bf8ac6b3ddf702216948ab432e14cd3da2f8",
+      "match": true,
+      "mode": "bytes"
+    },
+    {
+      "path": "details/pixelfx/assets/overview.png",
+      "status": 200,
+      "bytes": 45876,
+      "sha256": "0fd34a0b39ec606517b7c49dbacc8920e1e82dac655615d0516b91c8faf860ca",
+      "match": true,
+      "mode": "bytes"
+    },
+    {
+      "path": "details/pixelfx/assets/petals.png",
+      "status": 200,
+      "bytes": 19730,
+      "sha256": "2012a2e08ba0072578c00bc796de081634bb9d2af356e3e2b78243261040ae66",
+      "match": true,
+      "mode": "bytes"
+    },
+    {
+      "path": "details/pixelfx/assets/rain.png",
+      "status": 200,
+      "bytes": 28467,
+      "sha256": "8830b1bef143a20d8f3700794b7434418f68968aeaa9314ab74a4ac0198d6544",
+      "match": true,
+      "mode": "bytes"
+    },
+    {
+      "path": "details/pixelfx/assets/world-210.png",
+      "status": 200,
+      "bytes": 30120,
+      "sha256": "790fd44e3c7c2fd03ef4c541e02917612e4804dcedd1aa7984d77ea3972f1118",
+      "match": true,
+      "mode": "bytes"
+    },
+    {
+      "path": "details/pixelfx/assets/world-390.png",
+      "status": 200,
+      "bytes": 29137,
+      "sha256": "e87dc7052d55d5f4e5c9aaa713bf50754034392fd7a13ef63b46da34bb9d94c7",
+      "match": true,
+      "mode": "bytes"
+    },
+    {
+      "path": "details/pixelfx/assets/world-600.png",
+      "status": 200,
+      "bytes": 25447,
+      "sha256": "f95d43f963bcf447b02ea5afa5c04276d4b352c4c838bf9b3f2b9d838968f0b0",
+      "match": true,
+      "mode": "bytes"
+    },
+    {
+      "path": "details/pixelfx/assets/world-840.png",
+      "status": 200,
+      "bytes": 31045,
+      "sha256": "5e570f2763b8fdb2ae837a8050d53307545e5f72bb89ee0f8c10988b785265af",
+      "match": true,
+      "mode": "bytes"
+    },
+    {
+      "path": "details/pixelfx/assets/world-899.png",
+      "status": 200,
+      "bytes": 26803,
+      "sha256": "9f1e4023f5d752d6bda5becee384d1b6df8acd6090d86af8a236f40898da761a",
+      "match": true,
+      "mode": "bytes"
+    },
+    {
+      "path": "details/pixelfx/assets/world-arrival.png",
+      "status": 200,
+      "bytes": 21994,
+      "sha256": "d6cfbd1a2672feb5c7f686516a295776e1270201745d9b332ad87714d0ac5864",
+      "match": true,
+      "mode": "bytes"
+    },
+    {
+      "path": "details/pixelfx/assets/world-map.png",
+      "status": 200,
+      "bytes": 71520,
+      "sha256": "82639dc4814b3e63b5b6b51ae17df0254c64bf9b4a10719beaad26305cbe5814",
+      "match": true,
+      "mode": "bytes"
+    },
+    {
+      "path": "details/pixelfx/comparison-record.json",
+      "status": 200,
+      "bytes": 9090,
+      "sha256": "6e0c31831f8f53ade3958c599b5da4f7640efdd780c9e0814597965605547360",
+      "match": true,
+      "mode": "bytes"
+    },
+    {
+      "path": "details/pixelfx/documents.html",
+      "status": 200,
+      "bytes": 3505,
+      "sha256": "09f4fe23607c23bbe8575735e22d3e7fcb149299fcca67016576724fb57275e9",
+      "match": true,
+      "mode": "bytes"
+    },
+    {
+      "path": "details/pixelfx/render-record.json",
+      "status": 200,
+      "bytes": 377,
+      "sha256": "bc6ab516751140171c079736501bfdf79f21c8b2b4c0096044471ce3728c4c94",
+      "match": true,
+      "mode": "bytes"
+    },
+    {
+      "path": "details/pixelfx/renders/comparison/current.mp4",
+      "status": 200,
+      "bytes": 1700796,
+      "sha256": "099d521ad6bbe0f6bf32d6ee948a996a20e26a6432cdf986d15faf192bcace54",
+      "match": true,
+      "mode": "bytes"
+    },
+    {
+      "path": "details/pixelfx/renders/comparison/off.mp4",
+      "status": 200,
+      "bytes": 102297,
+      "sha256": "83b38e6f3825d5b20a814fa0e5e0faf92b2f209b1f4cd3d6431b8064e5763c73",
+      "match": true,
+      "mode": "bytes"
+    },
+    {
+      "path": "details/pixelfx/renders/comparison/refined.mp4",
+      "status": 200,
+      "bytes": 859828,
+      "sha256": "e65baad3db61998f327a506b4c1559a4df01769efc445c2d38343c8d8e3b8be7",
+      "match": true,
+      "mode": "bytes"
+    },
+    {
+      "path": "details/pixelfx/renders/pixelfx-garden-preview.mp4",
+      "status": 200,
+      "bytes": 4090850,
+      "sha256": "a7152312523963e0a499f19b7a141b5df802bb4c652d772d354c24f5a8c0c974",
+      "match": true,
+      "mode": "bytes"
+    },
+    {
+      "path": "details/pixelfx/renders/world-walk.mp4",
+      "status": 200,
+      "bytes": 6345869,
+      "sha256": "1232b91542fa855f3cc4b0bd1339aedc6f4eec2585c550a9de6625fec459b2f4",
+      "match": true,
+      "mode": "bytes"
+    },
+    {
+      "path": "details/pixelfx/source-manifest.json",
+      "status": 200,
+      "bytes": 4304,
+      "sha256": "95ed8cfa98e0ecc72990ecf3e379b439d3e72a79a89b636d18b8b2263221bcf3",
+      "match": true,
+      "mode": "bytes"
+    },
+    {
+      "path": "details/pixelfx/verification.json",
+      "status": 200,
+      "bytes": 2584,
+      "sha256": "c1fbf3f036a40cfd0061de4d6813b7fcb4d2f2efb0204b4b109c8116e585243a",
+      "match": true,
+      "mode": "bytes"
+    },
+    {
+      "path": "details/pixelfx/web/NOTICE.txt",
+      "status": 200,
+      "bytes": 1350,
+      "sha256": "da0bcaacfb01ca924ab8913383315172e634c7b94cdf29337d92a763f299fa19",
+      "match": true,
+      "mode": "LF-text"
+    },
+    {
+      "path": "details/pixelfx/web/app.mjs",
+      "status": 200,
+      "bytes": 5696,
+      "sha256": "c15f7d967edd0b16d1246ceda5b454a591ccacd2cf1bf3c4a39a973246163efc",
+      "match": true,
+      "mode": "LF-text"
+    },
+    {
+      "path": "details/pixelfx/web/comparison-app.mjs",
+      "status": 200,
+      "bytes": 1919,
+      "sha256": "0d43f9aa57ae9906b2f615eb9ba9cd9dae5422d37a6268341160c5144743152a",
+      "match": true,
+      "mode": "LF-text"
+    },
+    {
+      "path": "details/pixelfx/web/comparison.css",
+      "status": 200,
+      "bytes": 5235,
+      "sha256": "f2c2d538135e673224b7d2baba7cf10765f7d01095ed4d11a5baf9ed91839ffd",
+      "match": true,
+      "mode": "LF-text"
+    },
+    {
+      "path": "details/pixelfx/web/comparison.html",
+      "status": 200,
+      "bytes": 5224,
+      "sha256": "c2b879262e5474a0058b845c77983ebecc32151603f80ad3fd1746e5ec318c62",
+      "match": true,
+      "mode": "LF-text"
+    },
+    {
+      "path": "details/pixelfx/web/effect-comparison.mjs",
+      "status": 200,
+      "bytes": 3397,
+      "sha256": "15f07323b814a9bde991dd250444c09804ab8bde96d3d56ef4e0f56ebbd4b42a",
+      "match": true,
+      "mode": "LF-text"
+    },
+    {
+      "path": "details/pixelfx/web/garden.mjs",
+      "status": 200,
+      "bytes": 10333,
+      "sha256": "3941cc64dd404711184c661de7405a385e6e729930918870df174028fedd81f7",
+      "match": true,
+      "mode": "LF-text"
+    },
+    {
+      "path": "details/pixelfx/web/index.html",
+      "status": 200,
+      "bytes": 5969,
+      "sha256": "29aa3376deb66678b106dfda654d796686a61e691240bdbbaf86c4f50e951c5f",
+      "match": true,
+      "mode": "LF-text"
+    },
+    {
+      "path": "details/pixelfx/web/lab.html",
+      "status": 200,
+      "bytes": 5200,
+      "sha256": "4f85156e7113be4bbcacf596331968fe3d5af0eb90250d66ffe5ca56d2635456",
+      "match": true,
+      "mode": "LF-text"
+    },
+    {
+      "path": "details/pixelfx/web/package.json",
+      "status": 200,
+      "bytes": 346,
+      "sha256": "1e643203b2bdfe26357f8d2c5779ec79282149e04e16576f05ba6403373b9145",
+      "match": true,
+      "mode": "bytes"
+    },
+    {
+      "path": "details/pixelfx/web/server.mjs",
+      "status": 200,
+      "bytes": 1025,
+      "sha256": "11e414f54a544a47ae8ec94285211ccbeeebe79fbe27639be4e25bb317cba4da",
+      "match": true,
+      "mode": "LF-text"
+    },
+    {
+      "path": "details/pixelfx/web/start.cmd",
+      "status": 200,
+      "bytes": 40,
+      "sha256": "3447420c41b4abac09e392ea63d0a8438f690980fc95f79f5967348f360221c6",
+      "match": true,
+      "mode": "LF-text"
+    },
+    {
+      "path": "details/pixelfx/web/style.css",
+      "status": 200,
+      "bytes": 6749,
+      "sha256": "5529f0ff21a6e5c27645331a58fecffacef75b08aa04786dcb7720457df2d1e3",
+      "match": true,
+      "mode": "LF-text"
+    },
+    {
+      "path": "details/pixelfx/web/vendor/pixelfx/LICENSE",
+      "status": 200,
+      "bytes": 1093,
+      "sha256": "0a77565a50c3462831244452f129c38d2adc4fd07897cbeba8adc943f958604e",
+      "match": true,
+      "mode": "LF-text"
+    },
+    {
+      "path": "details/pixelfx/web/vendor/pixelfx/NOTICE.html",
+      "status": 200,
+      "bytes": 2749,
+      "sha256": "fe082ed93ad059582794cc7b1b4b9a4041d53917990f0719fb6160cce68ae0e9",
+      "match": true,
+      "mode": "bytes"
+    },
+    {
+      "path": "details/pixelfx/web/vendor/pixelfx/NOTICE.md",
+      "status": 200,
+      "bytes": 620,
+      "sha256": "d12932473f98b1a3f0b5820ae23d568b52e39294ba7c2d60c0649a93a808af3b",
+      "match": true,
+      "mode": "bytes"
+    },
+    {
+      "path": "details/pixelfx/web/vendor/pixelfx/core/act.js",
+      "status": 200,
+      "bytes": 24016,
+      "sha256": "b4fdeaf8af30c709748bb221c3b3854cc0438f2ce6c6d99f0324e3b3701b9f71",
+      "match": true,
+      "mode": "LF-text"
+    },
+    {
+      "path": "details/pixelfx/web/vendor/pixelfx/core/actor.js",
+      "status": 200,
+      "bytes": 4375,
+      "sha256": "5c867a24a88e93520d020b77190f12db265eb8fc357136ce3d92de05e19e63c2",
+      "match": true,
+      "mode": "LF-text"
+    },
+    {
+      "path": "details/pixelfx/web/vendor/pixelfx/core/chain.js",
+      "status": 200,
+      "bytes": 2137,
+      "sha256": "5014a0eae326f1855f5e320308ad370dbc342d2f1051df3665866401956bfef9",
+      "match": true,
+      "mode": "LF-text"
+    },
+    {
+      "path": "details/pixelfx/web/vendor/pixelfx/core/color.js",
+      "status": 200,
+      "bytes": 5283,
+      "sha256": "4e63f3074df7c1e138f721959858d12e4f6ccc2bf4f8e98c576efbae51241e54",
+      "match": true,
+      "mode": "LF-text"
+    },
+    {
+      "path": "details/pixelfx/web/vendor/pixelfx/core/font.js",
+      "status": 200,
+      "bytes": 5399,
+      "sha256": "c094f1d3a9f94478a255f1cc81aa7ccd2c2ba7a97fc1227a29d268acc1f2ec7c",
+      "match": true,
+      "mode": "LF-text"
+    },
+    {
+      "path": "details/pixelfx/web/vendor/pixelfx/core/fx.js",
+      "status": 200,
+      "bytes": 5107,
+      "sha256": "a959c5f7b1c15ba8e07cb26e5b1ccc0bce0aef54ca14cf01f9d6e794cf4e5a0b",
+      "match": true,
+      "mode": "LF-text"
+    },
+    {
+      "path": "details/pixelfx/web/vendor/pixelfx/core/index.js",
+      "status": 200,
+      "bytes": 908,
+      "sha256": "ef5966a6365dbbe8a990867b6c7f3fc61922428e5f2e61262a3a430c119bf02d",
+      "match": true,
+      "mode": "LF-text"
+    },
+    {
+      "path": "details/pixelfx/web/vendor/pixelfx/core/math.js",
+      "status": 200,
+      "bytes": 6102,
+      "sha256": "da45e1ed43f7d119dd80fbe97c7de2b35b4ea95dea8781671c296ee5942ac0bc",
+      "match": true,
+      "mode": "LF-text"
+    },
+    {
+      "path": "details/pixelfx/web/vendor/pixelfx/core/painter.js",
+      "status": 200,
+      "bytes": 16717,
+      "sha256": "5b8ada6a25cdf1e63ae3684cc56276c61306558dc0a3a827a6a39ab038f74681",
+      "match": true,
+      "mode": "LF-text"
+    },
+    {
+      "path": "details/pixelfx/web/vendor/pixelfx/core/particles.js",
+      "status": 200,
+      "bytes": 3242,
+      "sha256": "867e58baf522278b4aad383c7224c599cff9ba93268b5eac9485a39a3809477b",
+      "match": true,
+      "mode": "LF-text"
+    },
+    {
+      "path": "details/pixelfx/web/vendor/pixelfx/core/poses.js",
+      "status": 200,
+      "bytes": 2236,
+      "sha256": "829f9b59ac883061afb9e952d6b608363ec7678bd00b026c538046685af88139",
+      "match": true,
+      "mode": "LF-text"
+    },
+    {
+      "path": "details/pixelfx/web/vendor/pixelfx/core/rig.js",
+      "status": 200,
+      "bytes": 28452,
+      "sha256": "5af3f455b18f9feb9f060732fb457529c6c76975a309c72171aa4e88b31aa70c",
+      "match": true,
+      "mode": "LF-text"
+    },
+    {
+      "path": "details/pixelfx/web/vendor/pixelfx/core/scene.js",
+      "status": 200,
+      "bytes": 1683,
+      "sha256": "520a465f771829162dde114880224eb30efbab3cff859cb8a24a28e49d8e198c",
+      "match": true,
+      "mode": "LF-text"
+    },
+    {
+      "path": "details/pixelfx/web/vendor/pixelfx/core/shapes.js",
+      "status": 200,
+      "bytes": 2225,
+      "sha256": "3e28f77e25b3083949f083c74304ead6826b7b1da20a658ccb114ab531fc8898",
+      "match": true,
+      "mode": "LF-text"
+    },
+    {
+      "path": "details/pixelfx/web/vendor/pixelfx/core/sim.js",
+      "status": 200,
+      "bytes": 19530,
+      "sha256": "517febe05b72de9d07e3596c019b9bb01e1f97a74089a30fa80e9e98849ba4b0",
+      "match": true,
+      "mode": "LF-text"
+    },
+    {
+      "path": "details/pixelfx/web/vendor/pixelfx/fx/fire/_lib.js",
+      "status": 200,
+      "bytes": 17250,
+      "sha256": "ffa1d5e92b65c7bbac94baa63a0f1dff9feb249c084552ed149876bcf42191da",
+      "match": true,
+      "mode": "LF-text"
+    },
+    {
+      "path": "details/pixelfx/web/vendor/pixelfx/fx/fire/campfire.js",
+      "status": 200,
+      "bytes": 10240,
+      "sha256": "9e406f69bac94a7a81ebe37fb09860b909807b05be0d2fa562b65afcb213103b",
+      "match": true,
+      "mode": "LF-text"
+    },
+    {
+      "path": "details/pixelfx/web/vendor/pixelfx/fx/nature/_lib.js",
+      "status": 200,
+      "bytes": 15435,
+      "sha256": "680109e1707dea41439ee1a632dc983336227c7834a83571452c124e0b37d322",
+      "match": true,
+      "mode": "LF-text"
+    },
+    {
+      "path": "details/pixelfx/web/vendor/pixelfx/fx/nature/healing-bloom.js",
+      "status": 200,
+      "bytes": 10106,
+      "sha256": "ae8d43690d723de9ce4a88211591a4de2c016ef6eee116638bb515dffc5cf013",
+      "match": true,
+      "mode": "LF-text"
+    },
+    {
+      "path": "details/pixelfx/web/vendor/pixelfx/fx/water/_lib.js",
+      "status": 200,
+      "bytes": 9701,
+      "sha256": "367d4014ef7c173a722cde22b9a132e61b39e5942e5cee6fa0a7737beaa4fd2a",
+      "match": true,
+      "mode": "LF-text"
+    },
+    {
+      "path": "details/pixelfx/web/vendor/pixelfx/fx/water/ripples.js",
+      "status": 200,
+      "bytes": 3940,
+      "sha256": "2a4fbf4544d03947b185cd7888b78f15fd89b67fe3f6aa98426e1f577a97a9ed",
+      "match": true,
+      "mode": "LF-text"
+    },
+    {
+      "path": "details/pixelfx/web/vendor/pixelfx/fx/weather/_lib.js",
+      "status": 200,
+      "bytes": 14751,
+      "sha256": "21ef7ecb43876b21d64e12126db7735d879ed6cdf119a8b17ce1cc0970ce8b84",
+      "match": true,
+      "mode": "LF-text"
+    },
+    {
+      "path": "details/pixelfx/web/vendor/pixelfx/fx/weather/cherry-blossoms.js",
+      "status": 200,
+      "bytes": 5686,
+      "sha256": "166990d4ff54ae2f7cd8e207b34d6a33be59bf75ccfe0fad9c9e4b0be891f08a",
+      "match": true,
+      "mode": "LF-text"
+    },
+    {
+      "path": "details/pixelfx/web/vendor/pixelfx/fx/weather/fireflies.js",
+      "status": 200,
+      "bytes": 5799,
+      "sha256": "74523c433c175c9a800076fde7ad71d8d50bebc29b13fd79170a0f152bd577f6",
+      "match": true,
+      "mode": "LF-text"
+    },
+    {
+      "path": "details/pixelfx/web/vendor/pixelfx/fx/weather/rain.js",
+      "status": 200,
+      "bytes": 7190,
+      "sha256": "2cc85e83ba10b2054c5340f78b446533b9b719633d861f73698567b66975a39c",
+      "match": true,
+      "mode": "LF-text"
+    },
+    {
+      "path": "details/pixelfx/web/world-app.mjs",
+      "status": 200,
+      "bytes": 8554,
+      "sha256": "762fda2e04b2dbf9acb0dff8d8a9b2d9620fb649ba88463a37f12ad7b4819f24",
+      "match": true,
+      "mode": "LF-text"
+    },
+    {
+      "path": "details/pixelfx/web/world.css",
+      "status": 200,
+      "bytes": 11616,
+      "sha256": "aa0e7ad933f0c66c4a9942ac26c61874a533181e67bd87af16c7619961b85563",
+      "match": true,
+      "mode": "LF-text"
+    },
+    {
+      "path": "details/pixelfx/web/world.mjs",
+      "status": 200,
+      "bytes": 29855,
+      "sha256": "5ab38cea6294ed16dc6e7514d7535b9cbd848972ef3ba241fd507d5e0b7d2866",
+      "match": true,
+      "mode": "LF-text"
+    },
+    {
+      "path": "details/pixelfx/world-render-record.json",
+      "status": 200,
+      "bytes": 1393,
+      "sha256": "a8f37aa0bd1ce1ed3634f4d423c4b3957aaf6308421f0079bbec5c859090cd78",
+      "match": true,
+      "mode": "bytes"
+    },
+    {
+      "path": "details/pixelfx/world-verification.json",
+      "status": 200,
+      "bytes": 2763,
+      "sha256": "88edcc524c77049928c480da2bcb8075b074222ec68881f9681903843b4727f6",
+      "match": true,
+      "mode": "bytes"
+    },
+    {
+      "path": "details/rea/OUR_BRIEF.html",
+      "status": 200,
+      "bytes": 3843,
+      "sha256": "e01327032ebcb30d1cfc25cdd41a70fd532a1b4e92e577dae6b671dd928f5b57",
+      "match": true,
+      "mode": "bytes"
+    },
+    {
+      "path": "details/rea/OUR_BRIEF.md",
+      "status": 200,
+      "bytes": 1796,
+      "sha256": "f5c85d2ea195a812df636f3d38acc4e002f5e2e69a24b080c1ed028d289245ab",
+      "match": true,
+      "mode": "bytes"
+    },
+    {
+      "path": "details/rea/README.html",
+      "status": 200,
+      "bytes": 7405,
+      "sha256": "a6f525164edb1db9e6d76cb4c1b5f219ddd645ee88f9793d7e27ba472a4bc044",
+      "match": true,
+      "mode": "bytes"
+    },
+    {
+      "path": "details/rea/README.md",
+      "status": 200,
+      "bytes": 4888,
+      "sha256": "b9e4b3a81d500b4a7013428229ec642698ab9fe4530cfef8e46f54cdec834220",
+      "match": true,
+      "mode": "bytes"
+    },
+    {
+      "path": "details/rea/UPSTREAM-LICENSE.txt",
+      "status": 200,
+      "bytes": 11341,
+      "sha256": "bd24cc30084f8a9474390317c50428f7209f422ac9828bebdd23dee4549768b4",
+      "match": true,
+      "mode": "LF-text"
+    },
+    {
+      "path": "details/rea/UPSTREAM-NOTICE.txt",
+      "status": 200,
+      "bytes": 85,
+      "sha256": "e17c52cf49140555614e6524b85c406269e9ca63bd8e9a20677c9e30c559769a",
+      "match": true,
+      "mode": "LF-text"
+    },
+    {
+      "path": "details/rea/assets/SOURCES.html",
+      "status": 200,
+      "bytes": 2315,
+      "sha256": "aa2bc5a5d6b3b6ad1c3cb2d15b681636cabca2f8782c983b289c029d58b677f1",
+      "match": true,
+      "mode": "bytes"
+    },
+    {
+      "path": "details/rea/assets/SOURCES.md",
+      "status": 200,
+      "bytes": 319,
+      "sha256": "8d107e16a04967d4efa49f58ea5d9861c53fcb8a18b596cdb46356fe486fa218",
+      "match": true,
+      "mode": "bytes"
+    },
+    {
+      "path": "details/rea/assets/overview.svg",
+      "status": 200,
+      "bytes": 3850,
+      "sha256": "569e26e35e72cf6624bb1e75753ae77872317aee9e16e4580040848a7c24aa3e",
+      "match": true,
+      "mode": "bytes"
+    },
+    {
+      "path": "details/rea/documents.html",
+      "status": 200,
+      "bytes": 2787,
+      "sha256": "c56676ba901280f9659054c1eb3274111c1d1341b471363b4075468849594a77",
+      "match": true,
+      "mode": "bytes"
+    },
+    {
+      "path": "details/rea/page-data.json",
+      "status": 200,
+      "bytes": 6071,
+      "sha256": "b6fcf8be73eecdac61a45e9ca4caf8cc4f0558282939bb80377297f7fcad419c",
+      "match": true,
+      "mode": "bytes"
+    },
+    {
+      "path": "details/rea/source-notes.json",
+      "status": 200,
+      "bytes": 3601,
+      "sha256": "bf253297b776b0e61f6eb936fe85523eddf169cae1d620dba75f3461b784e12e",
+      "match": true,
+      "mode": "bytes"
+    },
+    {
+      "path": "details/rea/verification.json",
+      "status": 200,
+      "bytes": 1866,
+      "sha256": "eaa902efe2d67debee5a190a6d284bf923999cc95ac5899a778556485b1ce8b2",
+      "match": true,
+      "mode": "bytes"
+    },
+    {
+      "path": "details/rea/web/index.html",
+      "status": 200,
+      "bytes": 22136,
+      "sha256": "2bc3df9e90a83df6dc7cdbeb3b579a33a87a125c6f2dd21397835124393f4207",
+      "match": true,
+      "mode": "LF-text"
+    },
+    {
+      "path": "details/rea/web/styles.css",
+      "status": 200,
+      "bytes": 10496,
+      "sha256": "eb58421b34e707eba17562e8d77ab802ab703e41d80c6aff5ef05a783d58e5de",
+      "match": true,
+      "mode": "LF-text"
+    },
+    {
+      "path": "details/remotion-skills/documents.html",
+      "status": 200,
+      "bytes": 2593,
+      "sha256": "b878609b25479e7de1251dd4797102b4c6c77fc86adb04ccd1c6f5713e928176",
+      "match": true,
+      "mode": "bytes"
+    },
+    {
+      "path": "details/remotion/documents.html",
+      "status": 200,
+      "bytes": 2986,
+      "sha256": "14755cd4d9fa61bec4e19656c50ceba8db02ec64a29227bb666e5e5d0ba5eab3",
+      "match": true,
+      "mode": "bytes"
+    },
+    {
+      "path": "details/three/documents.html",
+      "status": 200,
+      "bytes": 2736,
+      "sha256": "7a52d18f5ada896e7c5d9926026d85cb13f61dd66951143a373b14fe2f25f61c",
+      "match": true,
+      "mode": "bytes"
+    },
+    {
+      "path": "details/unslop/OUR_BRIEF.html",
+      "status": 200,
+      "bytes": 3633,
+      "sha256": "2b96be74ca5b31450ab80586bc6039cb0c73d44fe619576e018eb97935c578d6",
+      "match": true,
+      "mode": "bytes"
+    },
+    {
+      "path": "details/unslop/OUR_BRIEF.md",
+      "status": 200,
+      "bytes": 1600,
+      "sha256": "ddd6d08cc740de916f2f0ce5a2b6624565d2fdb85af2311d3dfb34c624da69e0",
+      "match": true,
+      "mode": "bytes"
+    },
+    {
+      "path": "details/unslop/README.html",
+      "status": 200,
+      "bytes": 8606,
+      "sha256": "0831309f9e740404c61bb64fb82fb94830092cbf394cfaf9afce7db631b96be8",
+      "match": true,
+      "mode": "bytes"
+    },
+    {
+      "path": "details/unslop/README.md",
+      "status": 200,
+      "bytes": 5920,
+      "sha256": "256a221982a0cc102b8bd191893686b9928dc3af7ac0a05683b007cd090dc1b6",
+      "match": true,
+      "mode": "bytes"
+    },
+    {
+      "path": "details/unslop/UPSTREAM-LICENSE.txt",
+      "status": 200,
+      "bytes": 18658,
+      "sha256": "b0795076b6787cb92063ffd73df82a6930705dca321b249e10a9ad5175428fff",
+      "match": true,
+      "mode": "LF-text"
+    },
+    {
+      "path": "details/unslop/UPSTREAM-NOTICE.html",
+      "status": 200,
+      "bytes": 3274,
+      "sha256": "46f3e2cad23bf25141e1d91c840a69243a08bdc758a6db58fbeafd3521e073ab",
+      "match": true,
+      "mode": "bytes"
+    },
+    {
+      "path": "details/unslop/UPSTREAM-NOTICE.md",
+      "status": 200,
+      "bytes": 1220,
+      "sha256": "217895dd0883e27248ace30be618c9d0740cd7c93b6d159cd387f4b3485547fb",
+      "match": true,
+      "mode": "bytes"
+    },
+    {
+      "path": "details/unslop/assets/SOURCES.html",
+      "status": 200,
+      "bytes": 3173,
+      "sha256": "ec6e098b0fa5816d70b136466b1400f2314424d5d50681de615378a103985c85",
+      "match": true,
+      "mode": "bytes"
+    },
+    {
+      "path": "details/unslop/assets/SOURCES.md",
+      "status": 200,
+      "bytes": 1057,
+      "sha256": "acdf84d4723d9fc507d4780122c6dfb82ac7bf65728d775c0fa8038d6f509e02",
+      "match": true,
+      "mode": "bytes"
+    },
+    {
+      "path": "details/unslop/assets/overview.svg",
+      "status": 200,
+      "bytes": 2465,
+      "sha256": "2000ebac031b4cc91a800a307a342cd2febbb28fa4127848465e270e66ef3c61",
+      "match": true,
+      "mode": "bytes"
+    },
+    {
+      "path": "details/unslop/documents.html",
+      "status": 200,
+      "bytes": 2854,
+      "sha256": "b6da1140587e724173635a67aa767d19fc5678478d147ab72664aa2041da8654",
+      "match": true,
+      "mode": "bytes"
+    },
+    {
+      "path": "details/unslop/source-notes.json",
+      "status": 200,
+      "bytes": 3450,
+      "sha256": "0972544bc744f34c585dd011b8b6c85246d0344705c0346ed4f45fe80075be7f",
+      "match": true,
+      "mode": "bytes"
+    },
+    {
+      "path": "details/unslop/verification.json",
+      "status": 200,
+      "bytes": 2685,
+      "sha256": "2cdd2b1a95eb934b4962f2f152e3b3bf3493f6f40f55abce3f81794d7d433a43",
+      "match": true,
+      "mode": "bytes"
+    },
+    {
+      "path": "details/unslop/web/app.js",
+      "status": 200,
+      "bytes": 7125,
+      "sha256": "d6d0c795a703093fc725c9dfcf05daef673c4ce6447b2ad400e5b42c8ffacc7f",
+      "match": true,
+      "mode": "LF-text"
+    },
+    {
+      "path": "details/unslop/web/index.html",
+      "status": 200,
+      "bytes": 14248,
+      "sha256": "37d38d263a9771b5a74f62753fa5cb6cf227e347b0a93b38d51336ff22906bd3",
+      "match": true,
+      "mode": "LF-text"
+    },
+    {
+      "path": "details/unslop/web/styles.css",
+      "status": 200,
+      "bytes": 9641,
+      "sha256": "7ecc2be884f437493980ffbaf0e37d876150c818d94d1547a2cd1850bac0797c",
+      "match": true,
+      "mode": "LF-text"
+    },
+    {
+      "path": "index.html",
+      "status": 200,
+      "bytes": 83659,
+      "sha256": "15c7a9c9ac71cd36770631e4e779e8706a6ec85af07f7cf7b2517bbc0178c2bf",
+      "match": true,
+      "mode": "LF-text"
+    },
+    {
+      "path": "licenses/0010-CREDITS",
+      "status": 200,
+      "bytes": 1652,
+      "sha256": "2b6a54edc2409d44a5d1ddee9e6190625f26d7c2f7b39b72d6d21f1c7ad515aa",
+      "match": true,
+      "mode": "LF-text"
+    },
+    {
+      "path": "licenses/0013-NOTICE.txt",
+      "status": 200,
+      "bytes": 1350,
+      "sha256": "da0bcaacfb01ca924ab8913383315172e634c7b94cdf29337d92a763f299fa19",
+      "match": true,
+      "mode": "LF-text"
+    },
+    {
+      "path": "licenses/0015-UPSTREAM-LICENSE.txt",
+      "status": 200,
+      "bytes": 1066,
+      "sha256": "0adca04960d4c36b2524d26a400b790c28e583ce019635ab2d3a9ba3dc9dda7f",
+      "match": true,
+      "mode": "LF-text"
+    },
+    {
+      "path": "licenses/0027-UPSTREAM-LICENSE.txt",
+      "status": 200,
+      "bytes": 18656,
+      "sha256": "9e5f1b3c610b9c2da5c313bf81d577a7d1acec686bdb0384edefa6df0f90cd94",
+      "match": true,
+      "mode": "LF-text"
+    },
+    {
+      "path": "licenses/0027-UPSTREAM-NOTICE.md",
+      "status": 200,
+      "bytes": 1220,
+      "sha256": "217895dd0883e27248ace30be618c9d0740cd7c93b6d159cd387f4b3485547fb",
+      "match": true,
+      "mode": "bytes"
+    },
+    {
+      "path": "map.html",
+      "status": 200,
+      "bytes": 2351,
+      "sha256": "dd5c4fdd65c94f21b1ee7b5a9ed3f5e18a2a38381d19cf840cfa24ba9b354bc3",
+      "match": true,
+      "mode": "LF-text"
+    },
+    {
+      "path": "map.js",
+      "status": 200,
+      "bytes": 770,
+      "sha256": "e4150e3120119d89cd273589a1c0804518ba0069e034f701197d75d411acbc1e",
+      "match": true,
+      "mode": "LF-text"
+    },
+    {
+      "path": "media/effectcraft-v1.mp4",
+      "status": 200,
+      "bytes": 1328388,
+      "sha256": "20ab51af6d9bf73ccb329d2bd7f24263ad3178041383ed60d69e78a114cd13e7",
+      "match": true,
+      "mode": "bytes"
+    },
+    {
+      "path": "media/effectcraft-v2.mp4",
+      "status": 200,
+      "bytes": 1328439,
+      "sha256": "d0d5e000729ee7f95d7ed4163d94b4b47d779132ca1782269bb02afb97692f25",
+      "match": true,
+      "mode": "bytes"
+    },
+    {
+      "path": "media/lemo-v1.mp4",
+      "status": 200,
+      "bytes": 12037479,
+      "sha256": "0a4d3a20d479e6e336c5c8ea92c1c283e5ca28449b955bb7e8261787a5908117",
+      "match": true,
+      "mode": "bytes"
+    },
+    {
+      "path": "media/lemo-v2.mp4",
+      "status": 200,
+      "bytes": 10034295,
+      "sha256": "50530d3fa937df2f39aa11e052a54a6fe117a3d3f436d8c6a0ffb4dbdbb460c2",
+      "match": true,
+      "mode": "bytes"
+    },
+    {
+      "path": "media/pixelfx-abc.mp4",
+      "status": 200,
+      "bytes": 2339089,
+      "sha256": "24a37d407ab3492c5979ea1a3c78f9b7def846853b65a11997be79be09e58c08",
+      "match": true,
+      "mode": "bytes"
+    },
+    {
+      "path": "notes/anthropic.md",
+      "status": 200,
+      "bytes": 4746,
+      "sha256": "8fb9bd282f983a8e0799cb230347b17ab76664d8675c71261693f84b4577ab6d",
+      "match": true,
+      "mode": "bytes"
+    },
+    {
+      "path": "notes/blender.md",
+      "status": 200,
+      "bytes": 4680,
+      "sha256": "369001568aa8de586133665283990cd0a3dda73bcac38fa452ca5aeabad4c054",
+      "match": true,
+      "mode": "bytes"
+    },
+    {
+      "path": "notes/comfyui.md",
+      "status": 200,
+      "bytes": 5818,
+      "sha256": "b0a25b7c0ada23fe92d4fcd02de3a99209fd2f3b3d97609f9bbfb0dc4cf2b48f",
+      "match": true,
+      "mode": "bytes"
+    },
+    {
+      "path": "notes/effectcraft.md",
+      "status": 200,
+      "bytes": 5886,
+      "sha256": "c71ab507aeb391dfa71a91693a37686497cbd40c88df9665164bc8fee4be0379",
+      "match": true,
+      "mode": "bytes"
+    },
+    {
+      "path": "notes/gsap.md",
+      "status": 200,
+      "bytes": 5629,
+      "sha256": "38dcb53469965234c5ebe2cff9c880642db64e78fec0088f7be1329f4f7204ca",
+      "match": true,
+      "mode": "bytes"
+    },
+    {
+      "path": "notes/hyperframes.md",
+      "status": 200,
+      "bytes": 5430,
+      "sha256": "fe3b8f8180be61da02581cf0f690d6dcd1ce0d32685ff8f5891ca87b66a02878",
+      "match": true,
+      "mode": "bytes"
+    },
+    {
+      "path": "notes/impeccable.md",
+      "status": 200,
+      "bytes": 6744,
+      "sha256": "7d5044599ca4d4ed76d39134be48623dd92ef998b08ad71974c97c2b36f8f339",
+      "match": true,
+      "mode": "bytes"
+    },
+    {
+      "path": "notes/lemo.md",
+      "status": 200,
+      "bytes": 7601,
+      "sha256": "acfb93b323583569bc0ebabe79fbb6a189adf1483598c983cb1a608a01fe982a",
+      "match": true,
+      "mode": "bytes"
+    },
+    {
+      "path": "notes/opus.md",
+      "status": 200,
+      "bytes": 5861,
+      "sha256": "22cc760e0e14805e454c182a364859a8afd2252795f6f6cd7a2dca6de839bced",
+      "match": true,
+      "mode": "bytes"
+    },
+    {
+      "path": "notes/pixelfx.md",
+      "status": 200,
+      "bytes": 10024,
+      "sha256": "7479c75fb85537413060ad120190ce10c55425857d5071358bb18ec914700191",
+      "match": true,
+      "mode": "bytes"
+    },
+    {
+      "path": "notes/rea.md",
+      "status": 200,
+      "bytes": 5163,
+      "sha256": "80628a3383be648590a1eb57c2753010db75c7066097e4a426214a8c66cecc9c",
+      "match": true,
+      "mode": "bytes"
+    },
+    {
+      "path": "notes/remotion-skills.md",
+      "status": 200,
+      "bytes": 762,
+      "sha256": "5ccb07409b6ada5ffdcf86ee35a5489b9c0f6dcc7a1cdd53c0bcf893909a137c",
+      "match": true,
+      "mode": "bytes"
+    },
+    {
+      "path": "notes/remotion.md",
+      "status": 200,
+      "bytes": 748,
+      "sha256": "6262c8a84977a398084601f49b1b961299c978fcc3db7d59f2c27e70af88af06",
+      "match": true,
+      "mode": "bytes"
+    },
+    {
+      "path": "notes/three.md",
+      "status": 200,
+      "bytes": 779,
+      "sha256": "f828b9ba37c2ae606c97888f4d2bb95444a6b61aa102d02c07f5ffc71ec5bff8",
+      "match": true,
+      "mode": "bytes"
+    },
+    {
+      "path": "notes/unslop.md",
+      "status": 200,
+      "bytes": 6118,
+      "sha256": "0985fcd3be0ea8d22863b6f29e3f76a4e7035e03b91ff6e66098a737b4f27624",
+      "match": true,
+      "mode": "bytes"
+    },
+    {
+      "path": "online-verification.json",
+      "status": 200,
+      "bytes": 21781,
+      "sha256": "528f1287846ba85c80184471576ee5aa9c089035bca95756cc3ffe45dfd0ebb3",
+      "match": true,
+      "mode": "bytes"
+    },
+    {
+      "path": "publication-media.json",
+      "status": 200,
+      "bytes": 885,
+      "sha256": "0aef9cb0b302d611d4a693acda96afcc0a57f0dad7dc832e955a57b94df1a333",
+      "match": true,
+      "mode": "bytes"
+    },
+    {
+      "path": "publication.html",
+      "status": 200,
+      "bytes": 8693,
+      "sha256": "ed99b0984aadcf27403fab39c30b6e4f5e4df07446b575561a0ea9ead9f75602",
+      "match": true,
+      "mode": "bytes"
+    },
+    {
+      "path": "publication.md",
+      "status": 200,
+      "bytes": 6290,
+      "sha256": "81a052b59993cf5f4f724008a6418354584479d612f563791609f5ffa9f787ac",
+      "match": true,
+      "mode": "bytes"
+    },
+    {
+      "path": "research-coverage.json",
+      "status": 200,
+      "bytes": 105692,
+      "sha256": "132bbd3c1202597a3300348cc21c6988f3e0b3812c2ef4d987c0b6f90df5a7f9",
+      "match": true,
+      "mode": "LF-text"
+    },
+    {
+      "path": "research.json",
+      "status": 200,
+      "bytes": 34191,
+      "sha256": "ab0ce680e4ccdb66c146576939e1cba5ed1da88b904a94ad9041aea00ff96b6b",
+      "match": true,
+      "mode": "LF-text"
+    },
+    {
+      "path": "source-manifest.json",
+      "status": 200,
+      "bytes": 18498,
+      "sha256": "be3abbbf709b2219bd032edebc68e10a205fcca43d55e1730df953fd8c8d0628",
+      "match": true,
+      "mode": "bytes"
+    },
+    {
+      "path": "studies/anthropic.html",
+      "status": 200,
+      "bytes": 12410,
+      "sha256": "1f07a9487ea4746da69c0dccfad6c1d639fbf21959d865af2597adad0370e378",
+      "match": true,
+      "mode": "LF-text"
+    },
+    {
+      "path": "studies/blender.html",
+      "status": 200,
+      "bytes": 17430,
+      "sha256": "8c296fb233a32bf3e885ee2b77151366ce99552ddc4a00d4504027bd071e27cb",
+      "match": true,
+      "mode": "LF-text"
+    },
+    {
+      "path": "studies/comfyui.html",
+      "status": 200,
+      "bytes": 15173,
+      "sha256": "e3aee24cbb935e2a9450ffa2b81c10651b3727ddd7b2bfe0795b1eb9e26f4c02",
+      "match": true,
+      "mode": "LF-text"
+    },
+    {
+      "path": "studies/effectcraft.html",
+      "status": 200,
+      "bytes": 3377,
+      "sha256": "e11c4399f9e4dca3d8c8e321318de118525bf3193528bc42e1214a6be37f83df",
+      "match": true,
+      "mode": "bytes"
+    },
+    {
+      "path": "studies/gsap.html",
+      "status": 200,
+      "bytes": 15031,
+      "sha256": "cae1e9d2622f797e29d37738ac43a10488fe369186ef72c4d7220fb336a40718",
+      "match": true,
+      "mode": "LF-text"
+    },
+    {
+      "path": "studies/hyperframes.html",
+      "status": 200,
+      "bytes": 24663,
+      "sha256": "2940f55091b064ff94843cdab9fbc7bb747672f251b127482fc024bb6d35e30b",
+      "match": true,
+      "mode": "LF-text"
+    },
+    {
+      "path": "studies/impeccable.html",
+      "status": 200,
+      "bytes": 13799,
+      "sha256": "73d8a8dcc0c4b175d51889df84c68ea8aba741f3df26334eff87f4774690d8a3",
+      "match": true,
+      "mode": "LF-text"
+    },
+    {
+      "path": "studies/lemo.html",
+      "status": 200,
+      "bytes": 3652,
+      "sha256": "bb907b9b3234ac5735232784e9be72886ac6e2bbbde2ef6d2a21cde8c0910adb",
+      "match": true,
+      "mode": "LF-text"
+    },
+    {
+      "path": "studies/opus.html",
+      "status": 200,
+      "bytes": 30023,
+      "sha256": "74db20079bd22048684f303d199656c2473295350a9398842b9adaa8236d0957",
+      "match": true,
+      "mode": "LF-text"
+    },
+    {
+      "path": "studies/pixelfx.html",
+      "status": 200,
+      "bytes": 6006,
+      "sha256": "9323d1616a7c417e069200dc1bea77000ba8ca45c7162e97e49d91a5855441c8",
+      "match": true,
+      "mode": "LF-text"
+    },
+    {
+      "path": "studies/rea.html",
+      "status": 200,
+      "bytes": 22169,
+      "sha256": "19be8270d33de2240b1eba6ed4f14b38012973158a2788cf82e25a63342240d2",
+      "match": true,
+      "mode": "LF-text"
+    },
+    {
+      "path": "studies/remotion-skills.html",
+      "status": 200,
+      "bytes": 2606,
+      "sha256": "57994ef0160dc312ba0368007382fbe25cddb8a1d0ddc2cee121414c7f99f797",
+      "match": true,
+      "mode": "bytes"
+    },
+    {
+      "path": "studies/remotion.html",
+      "status": 200,
+      "bytes": 2992,
+      "sha256": "c779b8565ec9708b8e603fa597fec4e91f2ed355fe220c38183ea35819f58dd2",
+      "match": true,
+      "mode": "bytes"
+    },
+    {
+      "path": "studies/three.html",
+      "status": 200,
+      "bytes": 2739,
+      "sha256": "bfcf7fd4c9aa6d8e4407ffad90ac1b0b935fea08f396433b54a95b894af900ce",
+      "match": true,
+      "mode": "bytes"
+    },
+    {
+      "path": "studies/unslop.html",
+      "status": 200,
+      "bytes": 14284,
+      "sha256": "81db615de01cf67ba726b17295df11a0cf23268ff836afd1621172a48128d3c4",
+      "match": true,
+      "mode": "LF-text"
+    },
+    {
+      "path": "styles.css",
+      "status": 200,
+      "bytes": 9882,
+      "sha256": "5f6d27619b465f8ab28e4be82f7e7bf719a97cbe01396bc8769f0cf085b06459",
+      "match": true,
+      "mode": "LF-text"
+    },
+    {
+      "path": "verification.json",
+      "status": 200,
+      "bytes": 4905,
+      "sha256": "4de334128e500144c572ec4b518f7f70f52ba8078d70f45644ce14741a884ba0",
+      "match": true,
+      "mode": "bytes"
+    }
+  ],
+  "resource_count": 378,
+  "reused_public_pages": [
+    {
+      "title": "六片V1/V2与同帧对照",
+      "url": "https://yydshly.github.io/20261115_codex_project/demos/0001-animation-skills-atlas/compare.html",
+      "status": 200
+    },
+    {
+      "title": "整体理解与分工",
+      "url": "https://yydshly.github.io/20261115_codex_project/demos/0001-animation-skills-atlas/summary.html",
+      "status": 200
+    },
+    {
+      "title": "作品与案例",
+      "url": "https://yydshly.github.io/20261115_codex_project/demos/0001-animation-skills-atlas/cases.html",
+      "status": 200
+    },
+    {
+      "title": "作者效果展示",
+      "url": "https://yydshly.github.io/20261115_codex_project/demos/0001-animation-skills-atlas/showcase.html",
+      "status": 200
+    },
+    {
+      "title": "交互实验",
+      "url": "https://yydshly.github.io/20261115_codex_project/demos/0001-animation-skills-atlas/lab.html",
+      "status": 200
+    },
+    {
+      "title": "来源与许可",
+      "url": "https://yydshly.github.io/20261115_codex_project/demos/0001-animation-skills-atlas/sources.html",
+      "status": 200
+    },
+    {
+      "title": "13个官方任务入口",
+      "url": "https://yydshly.github.io/20261115_codex_project/demos/0001-animation-skills-atlas/index.html#skills",
+      "status": 200
+    },
+    {
+      "title": "运行库与指南分工",
+      "url": "https://yydshly.github.io/20261115_codex_project/demos/0001-animation-skills-atlas/summary.html",
+      "status": 200
+    },
+    {
+      "title": "应用的共享样片",
+      "url": "https://yydshly.github.io/20261115_codex_project/demos/0001-animation-skills-atlas/compare.html",
+      "status": 200
+    },
+    {
+      "title": "当前世界研究总览",
+      "url": "https://yydshly.github.io/20261115_codex_project/demos/0012-world-building-lab/world-report.html",
+      "status": 200
+    },
+    {
+      "title": "世界导览",
+      "url": "https://yydshly.github.io/20261115_codex_project/demos/0012-world-building-lab/journey.html",
+      "status": 200
+    },
+    {
+      "title": "连续主线与生活线",
+      "url": "https://yydshly.github.io/20261115_codex_project/demos/0012-world-building-lab/expedition.html",
+      "status": 200
+    },
+    {
+      "title": "环境图谱与未完成项",
+      "url": "https://yydshly.github.io/20261115_codex_project/demos/0012-world-building-lab/environment.html",
+      "status": 200
+    }
+  ],
+  "media_ranges": [
+    {
+      "path": "details/lemo/episodes/wind-in-the-garden/renders/comparison.mp4",
+      "status": 206,
+      "bytes": 1024,
+      "content_range": "bytes 0-1023/3741124"
+    },
+    {
+      "path": "details/lemo/episodes/wind-in-the-garden/renders/reference-comparison/paint-in.mp4",
+      "status": 206,
+      "bytes": 1024,
+      "content_range": "bytes 0-1023/947366"
+    },
+    {
+      "path": "details/lemo/episodes/wind-in-the-garden/renders/reference-comparison/spatial.mp4",
+      "status": 206,
+      "bytes": 1024,
+      "content_range": "bytes 0-1023/1810288"
+    },
+    {
+      "path": "details/pixelfx/renders/pixelfx-garden-preview.mp4",
+      "status": 206,
+      "bytes": 1024,
+      "content_range": "bytes 0-1023/4090850"
+    },
+    {
+      "path": "details/pixelfx/renders/world-walk.mp4",
+      "status": 206,
+      "bytes": 1024,
+      "content_range": "bytes 0-1023/6345869"
+    },
+    {
+      "path": "details/pixelfx/renders/comparison/current.mp4",
+      "status": 206,
+      "bytes": 1024,
+      "content_range": "bytes 0-1023/1700796"
+    },
+    {
+      "path": "details/pixelfx/renders/comparison/off.mp4",
+      "status": 206,
+      "bytes": 1024,
+      "content_range": "bytes 0-1023/102297"
+    },
+    {
+      "path": "details/pixelfx/renders/comparison/refined.mp4",
+      "status": 206,
+      "bytes": 1024,
+      "content_range": "bytes 0-1023/859828"
+    },
+    {
+      "path": "media/effectcraft-v1.mp4",
+      "status": 206,
+      "bytes": 1024,
+      "content_range": "bytes 0-1023/1328388"
+    },
+    {
+      "path": "media/effectcraft-v2.mp4",
+      "status": 206,
+      "bytes": 1024,
+      "content_range": "bytes 0-1023/1328439"
+    },
+    {
+      "path": "media/lemo-v1.mp4",
+      "status": 206,
+      "bytes": 1024,
+      "content_range": "bytes 0-1023/12037479"
+    },
+    {
+      "path": "media/lemo-v2.mp4",
+      "status": 206,
+      "bytes": 1024,
+      "content_range": "bytes 0-1023/10034295"
+    },
+    {
+      "path": "media/pixelfx-abc.mp4",
+      "status": 206,
+      "bytes": 1024,
+      "content_range": "bytes 0-1023/2339089"
+    }
+  ],
+  "failures": [],
+  "scope": "Initial completeness deployment, PR28. Later local-startup and evidence-only changes retain the same study/media contents. This is not a new execution of all upstream tools.",
+  "deployment": {
+    "source_commit": "f8811f4ba0a1a2d4f65f2f24fee5654691ff0d8a",
+    "merge_commit": "750920ddd876085a32b47bf742db70c26474d346",
+    "pr": "https://github.com/yydshly/20261115_codex_project/pull/28",
+    "actions": "https://github.com/yydshly/20261115_codex_project/actions/runs/46443368304",
+    "status": "success"
+  },
+  "browser_observations": [
+    {
+      "page": "studies/opus.html",
+      "author": "LexnLin",
+      "duration": 84.096,
+      "initial_ready_state": 4,
+      "observed_time": 2.52288,
+      "result": "The remote three-case page displays the suspended-building original in the native player. Full prompt and attribution present; not full-film review."
+    },
+    {
+      "page": "coverage.html",
+      "libraries": 15,
+      "document_indexes": 15,
+      "horizontal_overflow": false,
+      "result": "Public complete research coverage page loaded."
+    }
+  ]
+}

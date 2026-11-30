@@ -48,3 +48,10 @@
 本地构建检查覆盖所有专题与文件、原数据和案例、原图与13媒体哈希、资料链接与锚点；约65MB，预算96MiB。浏览器已验证三案例切换与复刻展开、原理／设计对照切换、Lemo双版同步播放、PixelFX三版同停、真实GSAP3.15.1时间线及手机覆盖页／Opus页。上游远程媒体保持原站URL与失败回退，不把页面切换测试称为全部模型重跑或全片验片。
 
 补齐内容由[PR #28](https://github.com/yydshly/20261115_codex_project/pull/28)提交。除本机预览，还以`git archive HEAD`导出纯已提交文件的副本重新构建，96页检查通过，未使用未追踪文件；静态代码的必要vendor子集和LICENSE／NOTICE实际进入Git。构建使用干净临时目录，避免历史导出残留掩盖缺件。源资料只读核对231条记录无变更、缺失或未审新增；总库42项测试通过，1项按既有规则跳过。实际远端合并与Pages状态可从该PR及其Actions回查。
+
+
+### 完整研究上线验收
+
+2026-11-30，[PR #28](https://github.com/yydshly/20261115_codex_project/pull/28)合并为`750920ddd876085a32b47bf742db70c26474d346`；[Pages构建与部署](https://github.com/yydshly/20261115_codex_project/actions/runs/46443368304)成功。随后读取378个公开资源，均与纯已提交文件导出的预期内容一致（二进制原字节、文字只归一LF）；所有复用入口可访问，13个研究视频Range请求返回206。
+
+浏览器在正式Opus专题显示@LexnLin原作，元数据84.096秒，三案例、署名、完整目标与任务可见；覆盖页有15项和15份完整资料目录，无页面横向溢出。具体首次完整性部署记录见[complete-online-verification.json](complete-online-verification.json)。本地start.cmd同步调整为先构建和检查、再服务dist，避免直接打开旧模板；网页验收不代表重新运行全部上游模型或审核每部影片全部画面。

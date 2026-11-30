@@ -53,6 +53,8 @@ HyperFrames缩图取自官方讲解片42.6秒；GSAP和Blender图继续明确标
 
 ## 构建与复核
 
+Windows可双击本项目`start.cmd`：先构建并检查完整静态页，再从`dist/`启动本机阅读服务。首次启动恢复带哈希校验的媒体归档，本地与远端使用同一套完整入口；不要把开发模板当作已构建的完整站点。
+
 `scripts/build.py --publication`使用Python标准库导出静态站点，从带包级和逐文件SHA-256的两份Release归档恢复13个研究视频文件。`scripts/build_details.py`按`research-coverage.json`逐项校验并保留原专题，生成研究全文、资料目录和覆盖清单。不会安装Pillow、调用模型、运行上游技能或重绘引导图。
 
 ```powershell
