@@ -90,7 +90,7 @@ def main():
             legacy=(site/'studies'/(bundle['id']+'.html')).read_text(encoding='utf-8')
             if re.sub(r'<base href="[^"]*">','',legacy,count=1)!=native:failures.append([bundle['id'],"full native study was replaced by an abridged page"])
     for p in site.rglob("*"):
-        if p.is_file() and any(x in p.parts for x in [".local",".cache","node_modules","__pycache__"]):failures.append([str(p.relative_to(site)),"excluded folder"])
+        if p.is_file() and any(x in p.relative_to(site).parts for x in [".local",".cache","node_modules","__pycache__"]):failures.append([str(p.relative_to(site)),"excluded folder"])
     report={"tools":15,"source_projects":14,"routes":5,"pages":len(pages),"opus_cases":len(opus_cases),"captured_source_files":coverage["source_files"],"references":references,"guide_sha256":GUIDE,"dimensions":[3200,10440],"media_files":len(media["files"]),"total_bytes":total,"failures":failures}
     (ROOT/"publication-checks.json").write_text(json.dumps(report,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
     print(json.dumps(report,ensure_ascii=False))
