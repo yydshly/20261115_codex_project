@@ -30,8 +30,8 @@
           "path": "details/rea/assets/overview.svg",
           "source": "0024-rea-video-value-guide/assets/overview.svg",
           "source_sha256": "e490e361cd9829ed36d768d69f2639229f2c65f1e7bc14f705e7951af24f0727",
-          "sha256": "e490e361cd9829ed36d768d69f2639229f2c65f1e7bc14f705e7951af24f0727",
-          "comparison": "exact",
+          "sha256": "569e26e35e72cf6624bb1e75753ae77872317aee9e16e4580040848a7c24aa3e",
+          "comparison": "LF-text",
           "bytes": 3888
         },
         {
@@ -967,7 +967,7 @@
           "source": "0013-pixelfx-garden-trial/web/start.cmd",
           "source_sha256": "3447420c41b4abac09e392ea63d0a8438f690980fc95f79f5967348f360221c6",
           "sha256": "3447420c41b4abac09e392ea63d0a8438f690980fc95f79f5967348f360221c6",
-          "comparison": "exact",
+          "comparison": "LF-text",
           "bytes": 40
         },
         {
@@ -1272,7 +1272,7 @@
           "source": "0026-comfyui-value-guide/assets/overview.svg",
           "source_sha256": "794cf39cbafc07c798361fc7d9e5f01dc575aadb06038458754f2ec2daeaaa62",
           "sha256": "794cf39cbafc07c798361fc7d9e5f01dc575aadb06038458754f2ec2daeaaa62",
-          "comparison": "exact",
+          "comparison": "LF-text",
           "bytes": 2399
         },
         {
@@ -1686,7 +1686,7 @@
           "source": "0025-gsap-value-guide/assets/overview.svg",
           "source_sha256": "33cac74ed594043939d24e16f4b80c8a800d72ff2b23a536bf76af182cb460e1",
           "sha256": "33cac74ed594043939d24e16f4b80c8a800d72ff2b23a536bf76af182cb460e1",
-          "comparison": "exact",
+          "comparison": "LF-text",
           "bytes": 2396
         },
         {
@@ -1785,8 +1785,8 @@
           "path": "details/blender/assets/overview.svg",
           "source": "0023-blender-mcp-value-guide/assets/overview.svg",
           "source_sha256": "11b1eba380edbece340c0f722f8f158d458dcae63444f2692804a9dface68494",
-          "sha256": "11b1eba380edbece340c0f722f8f158d458dcae63444f2692804a9dface68494",
-          "comparison": "exact",
+          "sha256": "e0195b0c19d822ed9ec068966e08d7c5410ff06d1c0a1889dbf6da1f40172b01",
+          "comparison": "LF-text",
           "bytes": 3503
         },
         {
@@ -1923,7 +1923,7 @@
           "source": "0027-unslop-value-guide/assets/overview.svg",
           "source_sha256": "2000ebac031b4cc91a800a307a342cd2febbb28fa4127848465e270e66ef3c61",
           "sha256": "2000ebac031b4cc91a800a307a342cd2febbb28fa4127848465e270e66ef3c61",
-          "comparison": "exact",
+          "comparison": "LF-text",
           "bytes": 2465
         },
         {
@@ -2032,7 +2032,7 @@
           "source": "0029-impeccable-value-guide/assets/overview.svg",
           "source_sha256": "a3a2a27f6647149c5fe6548c1d1f7f2017e2ef7de1a3413d9f90c0821a170319",
           "sha256": "a3a2a27f6647149c5fe6548c1d1f7f2017e2ef7de1a3413d9f90c0821a170319",
-          "comparison": "exact",
+          "comparison": "LF-text",
           "bytes": 2390
         },
         {
@@ -2140,7 +2140,7 @@
           "source": "0030-anthropic-skills-value-guide/assets/overview.svg",
           "source_sha256": "14bee47207618e7b9997b448c84fa88e039147f705820e7b32eef6ccf79fbcb2",
           "sha256": "14bee47207618e7b9997b448c84fa88e039147f705820e7b32eef6ccf79fbcb2",
-          "comparison": "exact",
+          "comparison": "LF-text",
           "bytes": 1839
         },
         {
