@@ -38,7 +38,7 @@ def main():
         if len(page.ids)!=len(set(page.ids)):failures.append([str(p.relative_to(site)),"duplicate ids"])
     main_page=pages[site/"index.html"]
     opus_page=pages[site/"studies/opus.html"]
-    opus_cases=json.loads((site/"opus/selected-cases.json").read_text(encoding="utf-8"))
+    opus_cases=json.loads((site/"details/opus/selected-cases.json").read_text(encoding="utf-8"))
     if not opus_page.case_data:failures.append(["studies/opus.html","complete three-case player missing"])
     elif json.loads(opus_page.case_data)!=opus_cases:failures.append(["studies/opus.html","embedded case data differs"])
     if [c["slug"] for c in opus_cases]!=["lexnlin-241739","anduraio-570761","nathanwilbanks-981110"]:failures.append(["opus","three-case coverage differs"])

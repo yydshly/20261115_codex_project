@@ -1,6 +1,7 @@
 /dist/
 /publication-build.json
 /publication-checks.json
+/.publication-*/
 __pycache__/
 *.log
 !details/lemo/episodes/wind-in-the-garden/vendor/

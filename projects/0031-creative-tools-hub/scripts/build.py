@@ -1,6 +1,6 @@
 """Export the15-library research hub. Standard library only; never redraw the guide."""
 from pathlib import Path, PurePosixPath
-import argparse, copy, hashlib, html, json, re, shutil, urllib.request, zipfile
+import argparse, copy, hashlib, html, json, re, shutil, stat, tempfile, urllib.request, zipfile
 ROOT=Path(__file__).resolve().parents[1]
 REPO=ROOT.parents[1]
 GUIDE="e41c8fdbdf549304220d70487aa102d532c85ca87bc9f52538c721a221ae7c7f"
@@ -77,13 +77,13 @@ def main():
     parser=argparse.ArgumentParser();parser.add_argument("--publication",action="store_true");parser.add_argument("--media-archive");parser.add_argument("--detail-media-archive");args=parser.parse_args()
     if digest(ROOT/"assets/creative-tools-overview.png")!=GUIDE:raise ValueError("User-selected guide changed; publication must preserve original bytes")
     data=json.loads((ROOT/"research.json").read_text(encoding="utf-8"));pub_data=public_data(data)
-    out=ROOT/"dist";out.mkdir(exist_ok=True)
+    out=Path(tempfile.mkdtemp(prefix=".publication-",dir=ROOT))
     asset_files=["creative-tools-overview.png","creative-tools-overview.svg","creative-tools-overview-preview.jpg","overview-cover.jpg","mark.svg","SOURCES.md"]
     for name in asset_files:
         target=out/"assets"/name;target.parent.mkdir(parents=True,exist_ok=True);shutil.copyfile(ROOT/"assets"/name,target)
     for name in sorted({t["media"]+".jpg" for t in data["tools"]}):
         target=out/"assets/thumbs"/name;target.parent.mkdir(parents=True,exist_ok=True);shutil.copyfile(ROOT/"assets/thumbs"/name,target)
-    for folder in ["licenses","notes","opus"]:
+    for folder in ["licenses","notes"]:
         for source in (ROOT/folder).glob("*"):
             if source.is_file():
                 target=out/folder/source.name;target.parent.mkdir(parents=True,exist_ok=True);shutil.copyfile(source,target)
@@ -126,6 +126,12 @@ def main():
     from build_details import build as build_details
     details=build_details(out)
     assert digest(out/"assets/creative-tools-overview.png")==GUIDE
+    final=(ROOT/"dist").absolute()
+    if final.exists():
+        info=final.lstat()
+        if final.resolve().parent!=ROOT.resolve() or not final.is_dir() or final.is_symlink() or getattr(info,'st_file_attributes',0)&getattr(stat,'FILE_ATTRIBUTE_REPARSE_POINT',0):raise ValueError("Build output must be an ordinary project-local directory")
+        shutil.rmtree(final)
+    out.rename(final);out=final
     (ROOT/"publication-build.json").write_text(json.dumps({"guide_sha256":GUIDE,"tools":15,"study_pages":15,"bytes":sum(p.stat().st_size for p in out.rglob("*") if p.is_file()),"mode":"static-publication","drawing_executed":False},ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
     print(json.dumps({"project":ROOT.name,"tools":15,"guide_sha256":GUIDE,"output":"dist","redrawn":False,"details":details}))
 if __name__=="__main__":main()
